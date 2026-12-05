@@ -1,4 +1,4 @@
-# EDA - Commercial Data Analyst portfolio
+# EDA - Commercial Data Analyst portfolio for three different projects
 
 Three independent, reproducible commercial-insurance analytics projects built on one **fictional, synthetic** data model (fixed seed 20260131). Each folder is self-contained (README, requirements, SQL, Python, Excel, Power BI package, executive deck, docs, tests).
 
