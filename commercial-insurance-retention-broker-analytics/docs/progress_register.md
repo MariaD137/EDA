@@ -19,4 +19,4 @@ Last updated 2026-12-05. Status values: DONE (built and verified in this environ
 | Public data source register | DONE (no external data used) | `docs/public_data_sources.md`: hosts were blocked, nothing fabricated |
 | Automated tests | DONE | 24 passed, 0 failed (`reports/test_results.txt`) |
 | README case study | DONE | `README.md` |
-| GitHub publication | see `docs/blocker_register.md` | pushed to branch `claude/sharp-wright-euekc2` of the existing EDA repository only if the push succeeded |
+| GitHub publication | see `docs/blocker_register.md` | committed locally (198707c) on branch `claude/sharp-wright-euekc2`; push FAILED with HTTP 403 (Claude GitHub App not authorised for MariaD137/EDA), so it is NOT yet on GitHub |
