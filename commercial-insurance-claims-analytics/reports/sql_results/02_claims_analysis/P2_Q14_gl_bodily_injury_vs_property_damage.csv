@@ -1,0 +1,4 @@
+coverage_part,claims,avg_severity,incurred,avg_report_lag,open_rate
+Bodily Injury,2699,25765.0,69540874.0,42.2,0.3709
+Property Damage,1886,7304.0,13774831.0,40.0,0.3006
+Personal & Advertising Injury,209,12113.0,2531716.0,33.9,0.2919

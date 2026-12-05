@@ -1,0 +1,5 @@
+risk_tier,earned_premium,incurred_loss,loss_ratio,avg_earned_premium_per_policy_year,claim_frequency_per_policy_year
+High Hazard,98890387.0,92117190.0,0.9315,15281.0,0.7819
+Select,87564268.0,57956716.0,0.6619,11717.0,0.4958
+Standard,203100385.0,120117117.0,0.5914,10498.0,0.4064
+Preferred,94290801.0,43477362.0,0.4611,7461.0,0.2418

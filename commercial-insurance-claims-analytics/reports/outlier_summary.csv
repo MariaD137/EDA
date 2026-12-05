@@ -1,0 +1,6 @@
+product,claims,iqr_threshold_dollars,iqr_flagged,iqr_flagged_share_of_incurred,mad_z_flagged,both,large_loss_ge_100k
+Business Owners Policy (BOP),2456,137019,5,0.1556,3,3,13
+Commercial Auto,12680,176738,169,0.2434,23,23,369
+Commercial Property,4699,438415,12,0.1694,3,3,166
+General Liability,4794,271347,40,0.2297,5,5,132
+Workers' Compensation,10371,255070,61,0.2031,6,6,274

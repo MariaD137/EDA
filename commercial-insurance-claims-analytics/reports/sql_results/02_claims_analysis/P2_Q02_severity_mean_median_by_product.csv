@@ -1,0 +1,6 @@
+product_name,claims,mean_severity,median_severity,mean_to_median,max_claim
+Commercial Property,4699,21810.0,6324.0,3.45,5832467.0
+General Liability,4794,17907.0,5162.0,3.47,1835037.0
+Commercial Auto,12680,17624.0,6611.0,2.67,1143169.0
+Workers' Compensation,10371,14166.0,2388.0,5.93,1584225.0
+Business Owners Policy (BOP),2456,9355.0,3557.0,2.63,1885398.0

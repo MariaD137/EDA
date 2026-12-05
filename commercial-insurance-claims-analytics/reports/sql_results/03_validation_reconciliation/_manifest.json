@@ -1,0 +1,68 @@
+[
+ {
+  "name": "P2_V01_claim_ledger_vs_mart",
+  "question": "V1. Does the claim mart paid + reserve equal the ledger?",
+  "kpi": "Reconciliation",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_V02_snapshot_reconciliation",
+  "question": "V2. Does the 2024-12-31 snapshot equal ledger incurred?",
+  "kpi": "Reconciliation",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P2_V03_closed_claims_with_reserve",
+  "question": "V3. Are there closed claims with a non-zero case reserve?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "closed_with_reserve"
+  ],
+  "seconds": 0.03
+ },
+ {
+  "name": "P2_V04_duplicate_claims",
+  "question": "V4. Are there duplicate claims (same policy, loss date, cause, coverage)?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "duplicate_groups"
+  ],
+  "seconds": 0.03
+ },
+ {
+  "name": "P2_V05_loss_before_policy_or_report_before_loss",
+  "question": "V5. Are there losses outside the policy period or reports before the loss?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "invalid_dates"
+  ],
+  "seconds": 0.02
+ },
+ {
+  "name": "P2_V06_status_consistency",
+  "question": "V6. Do status, closed date and reserve agree?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "inconsistent"
+  ],
+  "seconds": 0.0
+ }
+]

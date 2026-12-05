@@ -1,0 +1,3 @@
+coverage_part,claims,claim_share,avg_severity,incurred,incurred_share
+Lost Time,3206,0.3091,39538.0,126758890.0,0.8628
+Medical Only,7165,0.6909,2813.0,20154695.0,0.1372

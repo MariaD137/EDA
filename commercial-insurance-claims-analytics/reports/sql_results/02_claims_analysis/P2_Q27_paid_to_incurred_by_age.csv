@@ -1,0 +1,5 @@
+claim_age,claims,paid_to_incurred
+0-180 days,6729,0.2327
+181-365 days,5684,0.6294
+366-730 days,8950,0.883
+731+ days,13637,0.9805

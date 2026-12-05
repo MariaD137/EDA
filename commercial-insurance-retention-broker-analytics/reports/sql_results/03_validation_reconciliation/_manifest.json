@@ -1,0 +1,71 @@
+[
+ {
+  "name": "P3_V01_renewal_outcome_consistency",
+  "question": "V1. Do renewed outcomes have a renewed policy (and others none)?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "inconsistent"
+  ],
+  "seconds": 0.01
+ },
+ {
+  "name": "P3_V02_eligible_denominator",
+  "question": "V2. Does eligible = renewed + insured declined + carrier non-renewed (Pending excluded)?",
+  "kpi": "Denominator integrity",
+  "action": "Difference must be zero.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.16
+ },
+ {
+  "name": "P3_V03_broker_year_conserves_totals",
+  "question": "V3. Does broker_year conserve written premium, incurred, commissions and quotes?",
+  "kpi": "Reconciliation",
+  "action": "All differences must be zero.",
+  "rows": 1,
+  "columns": [
+   "written_diff",
+   "incurred_diff",
+   "commission_diff",
+   "quotes_diff"
+  ],
+  "seconds": 6.29
+ },
+ {
+  "name": "P3_V04_commission_broker_matches_policy_broker",
+  "question": "V4. Does every commission broker equal the policy broker?",
+  "kpi": "Broker relationships",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "mismatches"
+  ],
+  "seconds": 0.01
+ },
+ {
+  "name": "P3_V05_bound_quotes_have_policies",
+  "question": "V5. Do bound quotes reference a policy and unbound quotes not?",
+  "kpi": "Data quality",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "inconsistent"
+  ],
+  "seconds": 0.01
+ },
+ {
+  "name": "P3_V06_customer_fact_conserves_premium",
+  "question": "V6. Does customer lifetime premium sum to total written premium?",
+  "kpi": "Reconciliation",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.66
+ }
+]

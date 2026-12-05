@@ -1,0 +1,31 @@
+product_name,accident_year,paid_loss_ratio,incurred_loss_ratio,case_reserve_share_of_incurred
+Business Owners Policy (BOP),2019,0.4276,0.4276,0.0
+Business Owners Policy (BOP),2020,0.4449,0.4611,0.0352
+Business Owners Policy (BOP),2021,0.5015,0.5064,0.0096
+Business Owners Policy (BOP),2022,0.6345,0.6395,0.0078
+Business Owners Policy (BOP),2023,0.4381,0.442,0.0088
+Business Owners Policy (BOP),2024,0.288,0.6116,0.5291
+Commercial Auto,2019,0.6275,0.6286,0.0017
+Commercial Auto,2020,0.8358,0.8518,0.0189
+Commercial Auto,2021,0.7907,0.7947,0.0051
+Commercial Auto,2022,0.7351,0.7398,0.0063
+Commercial Auto,2023,0.6767,0.7238,0.065
+Commercial Auto,2024,0.3793,0.7237,0.4759
+Commercial Property,2019,0.6115,0.613,0.0025
+Commercial Property,2020,0.5507,0.5529,0.004
+Commercial Property,2021,0.6983,0.7066,0.0118
+Commercial Property,2022,0.6878,0.6962,0.012
+Commercial Property,2023,0.4621,0.4671,0.0106
+Commercial Property,2024,0.2896,0.5827,0.503
+General Liability,2019,0.5217,0.529,0.0137
+General Liability,2020,0.676,0.6977,0.0312
+General Liability,2021,0.5329,0.5652,0.057
+General Liability,2022,0.4768,0.5063,0.0582
+General Liability,2023,0.4352,0.6616,0.3422
+General Liability,2024,0.0848,0.6732,0.8741
+Workers' Compensation,2019,0.6819,0.6942,0.0177
+Workers' Compensation,2020,0.5168,0.5182,0.0027
+Workers' Compensation,2021,0.7147,0.7385,0.0323
+Workers' Compensation,2022,0.6175,0.6454,0.0433
+Workers' Compensation,2023,0.4692,0.5793,0.1902
+Workers' Compensation,2024,0.2237,0.6137,0.6356

@@ -1,0 +1,26 @@
+{
+  "name": "EDA Insurance Theme",
+  "dataColors": [
+    "#1F4E79",
+    "#E07B39",
+    "#2E8B8B",
+    "#8C6BB1",
+    "#B5B5B5",
+    "#C0392B",
+    "#4C9F70"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#222222",
+  "tableAccent": "#1F4E79",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#1F4E79"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10
+    }
+  }
+}

@@ -1,0 +1,89 @@
+// Commercial Insurance Claims Analytics & Risk Intelligence - DAX measures (fictional synthetic data). Paste into a blank measures table named _Measures.
+
+// [Counts] Number of claims  | format: #,##0
+Claim Count =
+    COUNTROWS(fact_claims)
+
+// [Counts] Open + reopened  | format: #,##0
+Open Claims =
+    CALCULATE(COUNTROWS(fact_claims), fact_claims[claim_status] <> "Closed")
+
+// [Counts] Open share  | format: 0.0%
+Open Rate =
+    DIVIDE([Open Claims], [Claim Count])
+
+// [Counts] Ever-reopened share of closed/reopened claims  | format: 0.0%
+Reopen Rate =
+    DIVIDE(CALCULATE(COUNTROWS(fact_claims), fact_claims[reopen_count] > 0), CALCULATE(COUNTROWS(fact_claims), fact_claims[claim_status] <> "Open"))
+
+// [Dollars] Cumulative payments  | format: $#,##0
+Paid Loss =
+    SUM(fact_claims[paid_loss])
+
+// [Dollars] Outstanding case reserve  | format: $#,##0
+Case Reserve =
+    SUM(fact_claims[case_reserve])
+
+// [Dollars] Case-incurred  | format: $#,##0
+Incurred Loss =
+    [Paid Loss] + [Case Reserve]
+
+// [Dollars] Unpaid share of incurred  | format: 0.0%
+Reserve Share =
+    DIVIDE([Case Reserve], [Incurred Loss])
+
+// [Severity] Average incurred per claim  | format: $#,##0
+Mean Severity =
+    DIVIDE([Incurred Loss], [Claim Count])
+
+// [Severity] Median incurred  | format: $#,##0
+Median Severity =
+    MEDIANX(fact_claims, fact_claims[incurred_loss])
+
+// [Severity] Tail heaviness  | format: 0.00
+Mean to Median =
+    DIVIDE([Mean Severity], [Median Severity])
+
+// [Frequency] Exposure  | format: #,##0
+Earned Policy-Years =
+    SUM(fact_exposure[earned_policy_years])
+
+// [Frequency] Claims per earned policy-year  | format: 0.000
+Claim Frequency =
+    DIVIDE(CALCULATE(COUNTROWS(fact_claims)), [Earned Policy-Years])
+
+// [Frequency] Frequency x severity  | format: $#,##0
+Loss Cost per Policy-Year =
+    DIVIDE([Incurred Loss], [Earned Policy-Years])
+
+// [Large Loss] Claims >= $100K incurred  | format: #,##0
+Large Losses =
+    CALCULATE(COUNTROWS(fact_claims), fact_claims[is_large_loss] = 1)
+
+// [Large Loss] Dollar share  | format: 0.0%
+Large Loss Share =
+    DIVIDE(CALCULATE([Incurred Loss], fact_claims[is_large_loss] = 1), [Incurred Loss])
+
+// [Large Loss] Catastrophe-tagged  | format: $#,##0
+Cat Incurred =
+    CALCULATE([Incurred Loss], fact_claims[is_cat] = 1)
+
+// [Timing] Days from loss to report  | format: 0.0
+Avg Report Lag =
+    AVERAGE(fact_claims[report_lag_days])
+
+// [Timing] Closed claims only  | format: 0
+Avg Days to Close =
+    CALCULATE(AVERAGE(fact_claims[days_to_close]), fact_claims[claim_status] = "Closed")
+
+// [Line Mix] Use with product = WC  | format: 0.0%
+WC Medical Share =
+    VAR m = SUM(fact_claims[medical_paid]) VAR i = SUM(fact_claims[indemnity_paid]) RETURN DIVIDE(m, m + i)
+
+// [Development] Case-incurred at evaluation date  | format: $#,##0
+Development Incurred =
+    SUM(fact_development[incurred])
+
+// [Development] Successive incurred ratio  | format: 0.000
+Link Ratio =
+    VAR ev = MAX(fact_development[evaluation_year]) VAR cur = [Development Incurred] VAR prev = CALCULATE([Development Incurred], fact_development[evaluation_year] = ev - 1) RETURN DIVIDE(cur, prev)

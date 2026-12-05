@@ -1,0 +1,26 @@
+product_name,lag_bucket,claims,share
+Business Owners Policy (BOP),0-1 days,374,0.1523
+Business Owners Policy (BOP),2-7 days,1316,0.5358
+Business Owners Policy (BOP),31-90 days,88,0.0358
+Business Owners Policy (BOP),8-30 days,675,0.2748
+Business Owners Policy (BOP),91+ days,3,0.0012
+Commercial Auto,0-1 days,6346,0.5005
+Commercial Auto,2-7 days,5306,0.4185
+Commercial Auto,31-90 days,42,0.0033
+Commercial Auto,8-30 days,985,0.0777
+Commercial Auto,91+ days,1,0.0001
+Commercial Property,0-1 days,892,0.1898
+Commercial Property,2-7 days,2364,0.5031
+Commercial Property,31-90 days,128,0.0272
+Commercial Property,8-30 days,1302,0.2771
+Commercial Property,91+ days,13,0.0028
+General Liability,0-1 days,130,0.0271
+General Liability,2-7 days,782,0.1631
+General Liability,31-90 days,1343,0.2801
+General Liability,8-30 days,2004,0.418
+General Liability,91+ days,535,0.1116
+Workers' Compensation,0-1 days,3694,0.3562
+Workers' Compensation,2-7 days,4825,0.4652
+Workers' Compensation,31-90 days,159,0.0153
+Workers' Compensation,8-30 days,1685,0.1625
+Workers' Compensation,91+ days,8,0.0008

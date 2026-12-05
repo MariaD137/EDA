@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+database/*.sqlite
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.~lock*
+.env

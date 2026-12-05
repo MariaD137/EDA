@@ -1,0 +1,5 @@
+claim_flag,price_flag,eligible_terms,renewal_rate
+Had claim,15%+ increase,7565,0.7258
+Had claim,<15% change,8710,0.8292
+No claim,15%+ increase,14291,0.8232
+No claim,<15% change,31272,0.8887

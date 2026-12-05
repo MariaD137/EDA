@@ -1,0 +1,13 @@
+product_name,coverage_part,closed_claims,mean_days_to_close,mean_severity
+Business Owners Policy (BOP),Property,1710,69.0,7394.0
+Business Owners Policy (BOP),Liability,478,68.0,9069.0
+Commercial Auto,Liability - Bodily Injury,2412,154.0,36994.0
+Commercial Auto,Physical Damage,5526,84.0,9225.0
+Commercial Auto,Liability - Property Damage,3205,83.0,10654.0
+Commercial Property,Business Income,361,90.0,48211.0
+Commercial Property,Property Damage,3907,62.0,15783.0
+General Liability,Bodily Injury,1698,256.0,17443.0
+General Liability,Property Damage,1319,188.0,5553.0
+General Liability,Personal & Advertising Injury,148,186.0,9543.0
+Workers' Compensation,Lost Time,2418,196.0,33632.0
+Workers' Compensation,Medical Only,6118,123.0,2499.0

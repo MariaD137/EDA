@@ -1,0 +1,416 @@
+[
+ {
+  "name": "P1_Q01_gwp_by_year",
+  "question": "1. What is gross written premium (GWP) by year, and how fast is it growing?",
+  "kpi": "Gross Written Premium",
+  "action": "Compare growth with rate change to separate rate-driven from exposure-driven growth.",
+  "rows": 6,
+  "columns": [
+   "year",
+   "gwp",
+   "yoy_growth"
+  ],
+  "seconds": 1.13
+ },
+ {
+  "name": "P1_Q02_gwp_by_product_year",
+  "question": "2. How is GWP split by commercial line and how has each line grown?",
+  "kpi": "Gross Written Premium",
+  "action": "Identify lines driving growth and test whether growth is profitable (see Q08).",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "year",
+   "gwp",
+   "yoy_growth"
+  ],
+  "seconds": 1.01
+ },
+ {
+  "name": "P1_Q03_new_vs_renewal_premium",
+  "question": "3. How much written premium is new business versus renewal each year?",
+  "kpi": "New Business Premium / Renewal Premium",
+  "action": "A rising renewal share signals a seasoned book; low new business signals growth risk.",
+  "rows": 11,
+  "columns": [
+   "year",
+   "new_or_renewal",
+   "policies",
+   "gwp",
+   "share_of_year"
+  ],
+  "seconds": 0.23
+ },
+ {
+  "name": "P1_Q04_earned_premium_by_product_year",
+  "question": "4. What is earned premium (EP) by line and year?",
+  "kpi": "Earned Premium",
+  "action": "EP is the correct denominator for every loss, expense and combined ratio.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "year",
+   "earned_premium"
+  ],
+  "seconds": 1.04
+ },
+ {
+  "name": "P1_Q05_loss_ratio_by_product_year",
+  "question": "5. What is the accident-year case-incurred loss ratio by line?",
+  "kpi": "Loss Ratio = Incurred Loss / Earned Premium",
+  "action": "Lines above ~65% need pricing/underwriting action. AY2024 is immature and understated.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "accident_year",
+   "earned_premium",
+   "incurred_loss",
+   "claims",
+   "loss_ratio"
+  ],
+  "seconds": 1.06
+ },
+ {
+  "name": "P1_Q06_paid_vs_incurred_loss_ratio",
+  "question": "6. How different are paid and incurred loss ratios (how much is still in case reserves)?",
+  "kpi": "Paid Loss Ratio, Incurred Loss Ratio",
+  "action": "A wide gap marks immature years and long-tail lines (WC, GL) whose ultimate losses are higher than shown.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "accident_year",
+   "paid_loss_ratio",
+   "incurred_loss_ratio",
+   "case_reserve_share_of_incurred"
+  ],
+  "seconds": 1.05
+ },
+ {
+  "name": "P1_Q07_combined_ratio_by_product",
+  "question": "7. What are the expense, commission and combined ratios by line (AY2019-2023, the more mature years)?",
+  "kpi": "Expense Ratio, Combined Ratio, Underwriting Margin",
+  "action": "Combined ratio above 100% means an underwriting loss before investment income.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "earned_premium",
+   "loss_ratio",
+   "commission_ratio",
+   "other_expense_ratio",
+   "expense_ratio",
+   "combined_ratio",
+   "underwriting_margin"
+  ],
+  "seconds": 0.95
+ },
+ {
+  "name": "P1_Q08_combined_ratio_trend",
+  "question": "8. How has the portfolio combined ratio moved by year?",
+  "kpi": "Combined Ratio (portfolio)",
+  "action": "Track the direction; AY2024 is flagged immature.",
+  "rows": 6,
+  "columns": [
+   "year",
+   "earned_premium",
+   "loss_ratio",
+   "expense_ratio",
+   "combined_ratio",
+   "maturity_note"
+  ],
+  "seconds": 1.06
+ },
+ {
+  "name": "P1_Q09_state_profitability_rank",
+  "question": "9. Which states are most and least profitable (AY2021-2023), ranked by combined ratio?",
+  "kpi": "Combined Ratio by State, Underwriting Margin",
+  "action": "Review appetite and rate adequacy in the worst-ranked states with material premium.",
+  "rows": 20,
+  "columns": [
+   "state_code",
+   "region",
+   "earned_premium",
+   "loss_ratio",
+   "combined_ratio",
+   "underwriting_margin",
+   "worst_rank"
+  ],
+  "seconds": 0.96
+ },
+ {
+  "name": "P1_Q10_industry_loss_ratio",
+  "question": "10. Which industries have the weakest loss ratios (AY2021-2023, minimum earned premium)?",
+  "kpi": "Loss Ratio by Industry",
+  "action": "Tighten appetite or price for hazardous classes that run well above the portfolio average.",
+  "rows": 18,
+  "columns": [
+   "industry_name",
+   "hazard_group",
+   "earned_premium",
+   "claims",
+   "loss_ratio",
+   "vs_portfolio"
+  ],
+  "seconds": 3.02
+ },
+ {
+  "name": "P1_Q11_pricing_adequacy_by_tier",
+  "question": "11. Is premium adequate for each risk tier (loss ratio and rate per exposure unit)?",
+  "kpi": "Pricing Adequacy (Loss Ratio by Risk Tier)",
+  "action": "A High Hazard loss ratio far above Preferred suggests tier relativities are too flat.",
+  "rows": 4,
+  "columns": [
+   "risk_tier",
+   "earned_premium",
+   "incurred_loss",
+   "loss_ratio",
+   "avg_earned_premium_per_policy_year",
+   "claim_frequency_per_policy_year"
+  ],
+  "seconds": 1.44
+ },
+ {
+  "name": "P1_Q12_indicated_rate_change",
+  "question": "12. What rate change would restore a 3% underwriting margin on each line (permissible loss ratio method)?",
+  "kpi": "Permissible Loss Ratio, Indicated Rate Change",
+  "action": "Positive indications flag lines needing rate; read with trend and immaturity caveats (case-incurred, no IBNR).",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "loss_ratio",
+   "expense_ratio",
+   "permissible_loss_ratio",
+   "indicated_rate_change"
+  ],
+  "seconds": 0.9
+ },
+ {
+  "name": "P1_Q13_geographic_concentration",
+  "question": "13. How concentrated is GWP by state (share, cumulative share, HHI)?",
+  "kpi": "State Concentration (Top-5 share, HHI)",
+  "action": "Concentration above internal limits raises cat and regulatory exposure.",
+  "rows": 20,
+  "columns": [
+   "state_code",
+   "gwp_2024",
+   "share",
+   "cumulative_share",
+   "rank_by_gwp",
+   "portfolio_hhi"
+  ],
+  "seconds": 0.9
+ },
+ {
+  "name": "P1_Q14_cat_zone_exposure",
+  "question": "14. How much premium and insured value sits in High catastrophe zones?",
+  "kpi": "Cat-Zone Premium Share, Total Insured Value",
+  "action": "Compare TIV share with premium share to see whether cat exposure is adequately priced.",
+  "rows": 3,
+  "columns": [
+   "cat_zone",
+   "gwp_2024",
+   "gwp_share",
+   "property_policies",
+   "total_insured_value",
+   "tiv_share"
+  ],
+  "seconds": 0.21
+ },
+ {
+  "name": "P1_Q15_broker_channel_mix",
+  "question": "15. How do broker channel types compare on premium and loss ratio?",
+  "kpi": "GWP and Loss Ratio by Broker Type",
+  "action": "Re-balance appointments toward channels that grow at acceptable loss ratios.",
+  "rows": 5,
+  "columns": [
+   "broker_type",
+   "gwp",
+   "share_of_gwp",
+   "loss_ratio"
+  ],
+  "seconds": 1.65
+ },
+ {
+  "name": "P1_Q16_rate_change_vs_premium_change",
+  "question": "16. How much of premium growth on renewals is rate versus exposure?",
+  "kpi": "Average Rate Change, Average Premium Change on Renewal",
+  "action": "Premium change above rate change implies exposure growth; the reverse implies exposure shrinkage.",
+  "rows": 25,
+  "columns": [
+   "product_name",
+   "year",
+   "renewal_policies",
+   "premium_weighted_rate_change",
+   "premium_weighted_premium_change"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P1_Q17_inforce_snapshot",
+  "question": "17. What is in force at the valuation date (policy count, premium, exposure) by line?",
+  "kpi": "In-Force Policies, In-Force Premium",
+  "action": "Baseline for planning and capacity.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "policies_in_force",
+   "in_force_premium",
+   "avg_premium"
+  ],
+  "seconds": 0.06
+ },
+ {
+  "name": "P1_Q18_cancellation_rate",
+  "question": "18. What share of policy terms are cancelled mid-term by line?",
+  "kpi": "Mid-Term Cancellation Rate",
+  "action": "High non-payment cancellations point to credit/payment-plan issues.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "terms_closed_out",
+   "cancelled",
+   "cancellation_rate"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P1_Q19_rolling_12m_earned_premium",
+  "question": "19. What is trailing-12-month earned premium by month-end (window function)?",
+  "kpi": "Trailing 12-Month Earned Premium",
+  "action": "Smooths seasonality when reporting growth to leadership.",
+  "rows": 72,
+  "columns": [
+   "ym",
+   "monthly_earned_premium",
+   "trailing_12m_ep"
+  ],
+  "seconds": 0.87
+ },
+ {
+  "name": "P1_Q20_three_year_rolling_loss_ratio",
+  "question": "20. How does the rolling 3-accident-year loss ratio trend by line?",
+  "kpi": "Rolling 3-Year Loss Ratio",
+  "action": "Rolling windows dampen volatility from single large losses and cat years.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "accident_year",
+   "rolling_3y_loss_ratio"
+  ],
+  "seconds": 1.1
+ },
+ {
+  "name": "P1_Q21_states_worse_than_portfolio",
+  "question": "21. Which states combine above-average loss ratio with above-average share of premium?",
+  "kpi": "Loss Ratio vs Portfolio, GWP Share",
+  "action": "These are the highest-leverage states for corrective action.",
+  "rows": 2,
+  "columns": [
+   "state_code",
+   "earned_premium",
+   "premium_share",
+   "loss_ratio",
+   "portfolio_loss_ratio"
+  ],
+  "seconds": 0.96
+ },
+ {
+  "name": "P1_Q22_customer_premium_pareto",
+  "question": "22. How concentrated is premium among customers (Pareto)?",
+  "kpi": "Top-Customer Premium Share",
+  "action": "Check dependence on a few accounts and consider account-level limits.",
+  "rows": 4,
+  "columns": [
+   "customer_tier",
+   "customers",
+   "premium",
+   "share_of_premium"
+  ],
+  "seconds": 0.2
+ },
+ {
+  "name": "P1_Q23_size_band_profitability",
+  "question": "23. How does profitability differ by customer size band?",
+  "kpi": "Loss Ratio by Size Band",
+  "action": "Micro accounts can be expensive to serve; large accounts volatile.",
+  "rows": 4,
+  "columns": [
+   "size_band",
+   "earned_premium",
+   "loss_ratio",
+   "claim_frequency"
+  ],
+  "seconds": 1.64
+ },
+ {
+  "name": "P1_Q24_industry_state_hotspots",
+  "question": "24. Which industry-by-state cells with material premium run the highest loss ratios?",
+  "kpi": "Loss Ratio hot spots",
+  "action": "Targeted underwriting review rather than blanket action.",
+  "rows": 15,
+  "columns": [
+   "industry_name",
+   "state_code",
+   "earned_premium",
+   "claims",
+   "loss_ratio"
+  ],
+  "seconds": 1.56
+ },
+ {
+  "name": "P1_Q25_premium_per_exposure",
+  "question": "25. What is the average rate per exposure unit by line?",
+  "kpi": "Average Premium per Exposure Unit",
+  "action": "Exposure bases differ by line (payroll, receipts, TIV, vehicles) so compare only within a line over time.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "exposure_basis",
+   "year",
+   "premium_per_exposure_unit"
+  ],
+  "seconds": 0.23
+ },
+ {
+  "name": "P1_Q26_cat_event_losses",
+  "question": "26. How much incurred loss is attributed to (fictional) catastrophe events?",
+  "kpi": "Cat Loss, Cat Loss Ratio Load",
+  "action": "Quantify cat load needed in pricing for exposed states.",
+  "rows": 10,
+  "columns": [
+   "cat_event_code",
+   "event_type",
+   "claims",
+   "incurred_loss",
+   "paid_loss"
+  ],
+  "seconds": 0.04
+ },
+ {
+  "name": "P1_Q27_commission_rate_by_product",
+  "question": "27. What are average commission rates and commission dollars by line?",
+  "kpi": "Commission Ratio",
+  "action": "Commission is the largest controllable acquisition cost.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "effective_commission_rate",
+   "commission_dollars"
+  ],
+  "seconds": 0.06
+ },
+ {
+  "name": "P1_Q28_growth_vs_profitability_by_state",
+  "question": "28. Which states are growing fastest, and is that growth profitable?",
+  "kpi": "GWP Growth vs Loss Ratio",
+  "action": "Fast growth with a high loss ratio is adverse selection risk.",
+  "rows": 20,
+  "columns": [
+   "state_code",
+   "gwp_2024",
+   "growth_2022_to_2024",
+   "loss_ratio",
+   "quadrant"
+  ],
+  "seconds": 2.03
+ }
+]

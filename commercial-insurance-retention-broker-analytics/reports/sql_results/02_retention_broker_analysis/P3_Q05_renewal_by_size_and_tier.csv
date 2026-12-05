@@ -1,0 +1,17 @@
+size_band,risk_tier,eligible_terms,renewal_rate
+Large,High Hazard,37,0.6486
+Large,Preferred,92,0.8261
+Large,Select,63,0.7302
+Large,Standard,111,0.8378
+Medium,High Hazard,911,0.6839
+Medium,Preferred,1858,0.8418
+Medium,Select,1062,0.7976
+Medium,Standard,2934,0.8071
+Micro,High Hazard,2774,0.7055
+Micro,Preferred,5430,0.8506
+Micro,Select,3213,0.8288
+Micro,Standard,8419,0.8349
+Small,High Hazard,3647,0.6792
+Small,Preferred,7505,0.8408
+Small,Select,4451,0.8102
+Small,Standard,11260,0.8232

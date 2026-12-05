@@ -1,0 +1,31 @@
+product_name,accident_year,rolling_3y_loss_ratio
+Business Owners Policy (BOP),2019,0.4276
+Business Owners Policy (BOP),2020,0.453
+Business Owners Policy (BOP),2021,0.4851
+Business Owners Policy (BOP),2022,0.5696
+Business Owners Policy (BOP),2023,0.5144
+Business Owners Policy (BOP),2024,0.5624
+Commercial Auto,2019,0.6286
+Commercial Auto,2020,0.7958
+Commercial Auto,2021,0.7952
+Commercial Auto,2022,0.7774
+Commercial Auto,2023,0.7428
+Commercial Auto,2024,0.7272
+Commercial Property,2019,0.613
+Commercial Property,2020,0.5668
+Commercial Property,2021,0.6496
+Commercial Property,2022,0.6765
+Commercial Property,2023,0.5795
+Commercial Property,2024,0.5671
+General Liability,2019,0.529
+General Liability,2020,0.6582
+General Liability,2021,0.6019
+General Liability,2022,0.5538
+General Liability,2023,0.5954
+General Liability,2024,0.6354
+Workers' Compensation,2019,0.6942
+Workers' Compensation,2020,0.5573
+Workers' Compensation,2021,0.6648
+Workers' Compensation,2022,0.6535
+Workers' Compensation,2023,0.633
+Workers' Compensation,2024,0.6095

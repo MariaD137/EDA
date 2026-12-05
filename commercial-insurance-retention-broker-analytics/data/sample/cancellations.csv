@@ -1,0 +1,37 @@
+cancellation_id,policy_id,cancellation_date,cancellation_reason,initiated_by,return_premium
+64,1708,2020-03-14,Non-Payment,Insured,350.72
+106,3093,2020-07-11,Non-Payment,Insured,717.64
+109,3155,2020-04-08,Non-Payment,Insured,2753.09
+146,4074,2020-07-26,Insured Request,Insured,1887.98
+258,6878,2020-10-26,Insured Request,Insured,65.79
+278,7376,2020-11-17,Non-Payment,Insured,1548.75
+331,8768,2021-02-23,Underwriting Action,Carrier,396.44
+445,12395,2021-05-23,Non-Payment,Insured,3420.22
+489,13388,2021-10-01,Non-Payment,Insured,6076.1
+493,13525,2021-09-29,Non-Payment,Insured,394.04
+637,17519,2022-02-27,Underwriting Action,Carrier,1484.86
+662,18068,2021-12-25,Replaced by Another Carrier,Insured,501.76
+682,18598,2022-01-20,Non-Payment,Insured,223.4
+713,19774,2022-05-25,Non-Payment,Insured,4732.21
+731,20160,2022-07-28,Replaced by Another Carrier,Insured,186.23
+756,20847,2022-05-29,Non-Payment,Insured,727.73
+876,23622,2022-08-27,Non-Payment,Insured,536.97
+1026,27050,2023-01-11,Insured Request,Insured,1557.17
+1108,29339,2022-10-24,Business Closure,Insured,10461.14
+1117,29556,2022-12-05,Non-Payment,Insured,635.97
+1249,32660,2022-10-25,Insured Request,Insured,6374.98
+1302,33918,2023-05-07,Insured Request,Insured,3661.31
+1557,41546,2023-07-17,Replaced by Another Carrier,Insured,894.89
+1863,50004,2024-01-27,Business Closure,Insured,409.57
+1913,51446,2023-07-23,Non-Payment,Insured,2103.8
+1981,52758,2023-10-15,Non-Payment,Insured,2194.68
+2137,56462,2024-03-28,Non-Payment,Insured,477.35
+2165,56993,2024-01-31,Non-Payment,Insured,1909.6
+2207,57912,2024-05-08,Business Closure,Insured,287.49
+2272,59808,2024-07-05,Business Closure,Insured,6704.86
+2294,60500,2024-04-12,Underwriting Action,Carrier,654.84
+2415,63517,2024-02-03,Non-Payment,Insured,30355.53
+2968,78254,2024-09-08,Non-Payment,Insured,11967.26
+3027,80166,2024-08-30,Insured Request,Insured,539.9
+3238,91621,2024-11-27,Non-Payment,Insured,8587.17
+3242,92005,2024-12-03,Non-Payment,Insured,1672.21

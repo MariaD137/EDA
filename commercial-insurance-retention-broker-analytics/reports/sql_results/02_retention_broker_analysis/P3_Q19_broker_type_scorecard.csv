@@ -1,0 +1,6 @@
+broker_type,brokers,gwp,loss_ratio,commission_rate,quote_to_bind,decline_rate
+Independent Agency,1246,356234232.0,0.6639,0.122,0.3225,0.0819
+Wholesale / MGA,212,76555088.0,0.6131,0.1415,0.3223,0.0812
+Regional Brokerage,241,73098148.0,0.6278,0.1218,0.3219,0.0798
+National Brokerage,82,61754060.0,0.6202,0.1317,0.3042,0.0797
+Affinity / Association,117,37291683.0,0.6548,0.1228,0.3512,0.0799

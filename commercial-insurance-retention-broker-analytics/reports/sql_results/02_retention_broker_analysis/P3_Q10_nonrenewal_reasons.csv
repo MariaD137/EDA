@@ -1,0 +1,9 @@
+renewal_outcome,non_renewal_reason,terms,share_of_nonrenewals
+Non-Renewed - Insured Declined,Premium Increase,3802,0.3153
+Non-Renewed - Insured Declined,Moved to Another Carrier,2916,0.2418
+Non-Renewed - Insured Declined,Business Closed / Sold,1714,0.1421
+Non-Renewed - Carrier Action,Adverse Loss Experience,1139,0.0945
+Non-Renewed - Insured Declined,Coverage No Longer Needed,1136,0.0942
+Non-Renewed - Carrier Action,Class Outside Appetite,630,0.0522
+Non-Renewed - Carrier Action,Underwriting Review,362,0.03
+Non-Renewed - Carrier Action,Catastrophe Exposure Reduction,359,0.0298

@@ -1,0 +1,63 @@
+{
+  "gwp_2024": 397480066.0,
+  "gwp_total": 1104275403.0,
+  "combined_by_product": {
+    "Workers' Compensation": 0.9368,
+    "Business Owners Policy (BOP)": 0.9651,
+    "Commercial Property": 0.9718,
+    "General Liability": 1.0171,
+    "Commercial Auto": 1.1513
+  },
+  "combined_by_year": {
+    "2019": 1.1201,
+    "2020": 1.0628,
+    "2021": 1.0956,
+    "2022": 1.0422,
+    "2023": 0.9843,
+    "2024": 1.0109
+  },
+  "worst_states": [
+    {
+      "state_code": "MO",
+      "combined_ratio": 1.2977
+    },
+    {
+      "state_code": "MA",
+      "combined_ratio": 1.2727
+    },
+    {
+      "state_code": "CA",
+      "combined_ratio": 1.1143
+    }
+  ],
+  "tier_lr": {
+    "Preferred": 0.4611,
+    "Standard": 0.5914,
+    "Select": 0.6619,
+    "High Hazard": 0.9315
+  },
+  "top5_state_share": 0.482,
+  "hhi": 0.0687,
+  "indicated_rate": {
+    "Workers' Compensation": -0.0435,
+    "Business Owners Policy (BOP)": -0.0088,
+    "Commercial Property": -0.0029,
+    "General Liability": 0.0622,
+    "Commercial Auto": 0.2946
+  },
+  "corr_growth_lr": 0.3590067574196833,
+  "ttm_ep_2024": 343704112.0,
+  "portfolio_lr_21_23": 0.6482816569903609,
+  "counts": {
+    "customers": 40000,
+    "policies": 100000,
+    "premium_transactions": 100000,
+    "claims": 35000,
+    "claims_transactions": 70000,
+    "locations_exposures": 60000,
+    "brokers": 2000,
+    "renewals": 75000,
+    "quotes": 161725
+  },
+  "portfolio_cr_21_23": 1.023817684692976
+}

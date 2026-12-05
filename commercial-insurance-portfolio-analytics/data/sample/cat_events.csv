@@ -1,0 +1,11 @@
+cat_event_code,event_date,event_type,states_affected,note
+SYN-CAT-2019-A,2019-09-07,Hurricane / Named Windstorm,"FL,GA,NC",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2020-A,2020-08-24,Hurricane / Named Windstorm,"TX,FL",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2021-A,2021-02-14,Winter Storm / Freeze (CAT),"TX,TN,MO",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2021-B,2021-09-03,Flood / Water (CAT),"NY,NJ,PA",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2022-A,2022-09-27,Hurricane / Named Windstorm,"FL,GA",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2022-B,2022-12-22,Winter Storm / Freeze (CAT),"NY,PA,OH,MI,IL",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2023-A,2023-05-09,Hail / Tornado (CAT),"TX,MO,IL,CO",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2023-B,2023-08-16,Wildfire,"CA,WA",FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2024-A,2024-05-14,Hail / Tornado (CAT),TX,FICTIONAL synthetic event; not calibrated to any real event
+SYN-CAT-2024-B,2024-09-25,Hurricane / Named Windstorm,"FL,GA,NC",FICTIONAL synthetic event; not calibrated to any real event

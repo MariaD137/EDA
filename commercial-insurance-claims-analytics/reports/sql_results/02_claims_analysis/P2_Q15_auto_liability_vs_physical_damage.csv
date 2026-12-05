@@ -1,0 +1,4 @@
+coverage_part,claims,avg_severity,incurred,large_loss_frequency
+Liability - Bodily Injury,2937,42432.0,124622594.0,0.1045
+Physical Damage,6175,9615.0,59371840.0,0.0058
+Liability - Property Damage,3568,11063.0,39472132.0,0.0073

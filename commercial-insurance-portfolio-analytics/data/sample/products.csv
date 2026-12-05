@@ -1,0 +1,6 @@
+product_id,product_name,product_code,exposure_basis
+1,Commercial Property,CP,Total insured value ($100s)
+2,General Liability,GL,"Annual revenue ($1,000s)"
+3,Workers' Compensation,WC,Payroll ($100s)
+4,Commercial Auto,CA,Power units (vehicles)
+5,Business Owners Policy (BOP),BOP,Total insured value ($100s)

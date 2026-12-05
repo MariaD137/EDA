@@ -1,0 +1,26 @@
+product_name,cancellation_reason,initiated_by,cancellations,return_premium
+Business Owners Policy (BOP),Non-Payment,Insured,246,442797.0
+Business Owners Policy (BOP),Insured Request,Insured,134,271647.0
+Business Owners Policy (BOP),Business Closure,Insured,66,134322.0
+Business Owners Policy (BOP),Underwriting Action,Carrier,49,72375.0
+Business Owners Policy (BOP),Replaced by Another Carrier,Insured,43,63979.0
+Commercial Auto,Non-Payment,Insured,358,3982864.0
+Commercial Auto,Insured Request,Insured,175,1881443.0
+Commercial Auto,Business Closure,Insured,97,1083110.0
+Commercial Auto,Underwriting Action,Carrier,83,1375158.0
+Commercial Auto,Replaced by Another Carrier,Insured,71,463957.0
+Commercial Property,Non-Payment,Insured,286,1495167.0
+Commercial Property,Insured Request,Insured,170,734488.0
+Commercial Property,Business Closure,Insured,71,388958.0
+Commercial Property,Underwriting Action,Carrier,65,366878.0
+Commercial Property,Replaced by Another Carrier,Insured,60,353778.0
+General Liability,Non-Payment,Insured,270,1309592.0
+General Liability,Insured Request,Insured,145,422316.0
+General Liability,Business Closure,Insured,66,332746.0
+General Liability,Underwriting Action,Carrier,59,172439.0
+General Liability,Replaced by Another Carrier,Insured,45,175360.0
+Workers' Compensation,Non-Payment,Insured,316,1889424.0
+Workers' Compensation,Insured Request,Insured,170,1276125.0
+Workers' Compensation,Business Closure,Insured,90,625993.0
+Workers' Compensation,Underwriting Action,Carrier,73,591072.0
+Workers' Compensation,Replaced by Another Carrier,Insured,52,493342.0

@@ -1,0 +1,11 @@
+cat_event_code,event_type,claims,incurred_loss,paid_loss
+SYN-CAT-2024-B,Hurricane / Named Windstorm,267,6299146.0,3270935.0
+SYN-CAT-2023-A,Hail / Tornado (CAT),106,4128735.0,4127586.0
+SYN-CAT-2022-B,Winter Storm / Freeze (CAT),97,3541542.0,3537617.0
+SYN-CAT-2022-A,Hurricane / Named Windstorm,135,3302811.0,3215086.0
+SYN-CAT-2024-A,Hail / Tornado (CAT),101,1986565.0,1777398.0
+SYN-CAT-2023-B,Wildfire,58,1240061.0,1237939.0
+SYN-CAT-2021-A,Winter Storm / Freeze (CAT),37,1238484.0,1191166.0
+SYN-CAT-2021-B,Flood / Water (CAT),47,1231579.0,1228366.0
+SYN-CAT-2020-A,Hurricane / Named Windstorm,33,771017.0,759762.0
+SYN-CAT-2019-A,Hurricane / Named Windstorm,14,554378.0,554378.0

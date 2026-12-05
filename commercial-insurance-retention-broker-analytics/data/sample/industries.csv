@@ -1,0 +1,19 @@
+industry_id,industry_name,naics_sector,hazard_group
+1,Construction,23,High
+2,Manufacturing,31-33,High
+3,Wholesale Trade,42,Moderate
+4,Retail Trade,44-45,Moderate
+5,Transportation & Warehousing,48-49,High
+6,Accommodation & Food Services,72,Moderate
+7,Health Care & Social Assistance,62,Moderate
+8,"Professional, Scientific & Technical Services",54,Low
+9,Real Estate & Rental,53,Low
+10,Administrative & Waste Services,56,Moderate
+11,Other Services,81,Moderate
+12,"Agriculture, Forestry & Fishing",11,High
+13,Finance & Insurance,52,Low
+14,Educational Services,61,Low
+15,"Arts, Entertainment & Recreation",71,Moderate
+16,Utilities,22,Moderate
+17,Mining & Extraction,21,High
+18,Information,51,Low

@@ -1,0 +1,11 @@
+cat_event_code,event_type,event_date,claims,states,incurred,avg_severity
+SYN-CAT-2024-B,Hurricane / Named Windstorm,2024-09-25,267,3,6299146.0,23592.0
+SYN-CAT-2023-A,Hail / Tornado (CAT),2023-05-09,106,4,4128735.0,38950.0
+SYN-CAT-2022-B,Winter Storm / Freeze (CAT),2022-12-22,97,5,3541542.0,36511.0
+SYN-CAT-2022-A,Hurricane / Named Windstorm,2022-09-27,135,2,3302811.0,24465.0
+SYN-CAT-2024-A,Hail / Tornado (CAT),2024-05-14,101,1,1986565.0,19669.0
+SYN-CAT-2023-B,Wildfire,2023-08-16,58,2,1240061.0,21380.0
+SYN-CAT-2021-A,Winter Storm / Freeze (CAT),2021-02-14,37,3,1238484.0,33473.0
+SYN-CAT-2021-B,Flood / Water (CAT),2021-09-03,47,3,1231579.0,26204.0
+SYN-CAT-2020-A,Hurricane / Named Windstorm,2020-08-24,33,2,771017.0,23364.0
+SYN-CAT-2019-A,Hurricane / Named Windstorm,2019-09-07,14,3,554378.0,39598.0

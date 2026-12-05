@@ -1,0 +1,172 @@
+{
+  "renewal_rate_by_year": {
+    "2021": 0.8201,
+    "2022": 0.821,
+    "2023": 0.7971,
+    "2024": 0.8147
+  },
+  "renewal_by_product": {
+    "Commercial Auto": 0.7127,
+    "Commercial Property": 0.7613,
+    "General Liability": 0.8478,
+    "Workers' Compensation": 0.8661,
+    "Business Owners Policy (BOP)": 0.8665
+  },
+  "renewal_by_price_band": {
+    "1. decrease": 0.9252,
+    "2. 0 to 5%": 0.9061,
+    "3. 5 to 10%": 0.8855,
+    "4. 10 to 20%": 0.8305,
+    "5. 20%+": 0.764
+  },
+  "claim_price": {
+    "Had claim|15%+ increase": 0.7258,
+    "Had claim|<15% change": 0.8292,
+    "No claim|15%+ increase": 0.8232,
+    "No claim|<15% change": 0.8887
+  },
+  "renewal_no_claim": 0.8487,
+  "renewal_one_claim": 0.7378,
+  "premium_increase_share_of_nonrenewals": 0.3153,
+  "cohort_y1_retention": {
+    "2019": 0.8373,
+    "2020": 0.8191,
+    "2021": 0.814,
+    "2022": 0.7863,
+    "2023": 0.7971
+  },
+  "top10_share": 0.09912318631375794,
+  "top100_share": 0.37762074440994015,
+  "top200_share": 0.5302088765443189,
+  "brokers_with_premium": 1899,
+  "broker_credibility": {
+    "portfolio_lr": 0.6483,
+    "K": 1000000.0,
+    "top200_flagged": 45,
+    "flagged_premium_share_of_top200": 0.2236,
+    "sensitivity_flagged_by_K": {
+      "250000": 53,
+      "1000000": 45,
+      "4000000": 23
+    },
+    "note": "Z = EP / (EP + K); credibility-weighted LR = Z x broker LR + (1 - Z) x portfolio LR; K is an assumption (documented), not estimated."
+  },
+  "broker_persistence": {
+    "brokers": 149,
+    "pearson": 0.153,
+    "spearman": 0.301,
+    "note": "Correlation of broker loss ratio in 2019-21 vs 2022-24 (brokers with >= $250K earned premium in both). Positive = persistent broker quality differences, not just noise. AY2024 immature."
+  },
+  "tier_loss_ratio": {
+    "Platinum": 0.7122,
+    "Gold": 0.5936,
+    "Silver": 0.6552,
+    "Bronze": 0.6483
+  },
+  "commission_quartile_lr": [
+    0.6135,
+    0.5561,
+    0.6414,
+    0.6672
+  ],
+  "pending_premium": 128137609.0,
+  "pending_large_increase_premium": 41123394.0,
+  "top_decile_premium_share": 0.5682,
+  "top_two_decile_share": 0.7267,
+  "quote_to_bind_by_type": {
+    "Independent Agency": 0.3225,
+    "Wholesale / MGA": 0.3223,
+    "Regional Brokerage": 0.3219,
+    "National Brokerage": 0.3042,
+    "Affinity / Association": 0.3512
+  },
+  "customers_total": 40000,
+  "segmentation": {
+    "k": 4,
+    "silhouette_by_k": {
+      "3": 0.373,
+      "4": 0.379,
+      "5": 0.325,
+      "6": 0.317
+    },
+    "segments": [
+      {
+        "segment": 0,
+        "customers": 20097,
+        "avg_lifetime_premium": 6998.256,
+        "tenure_years": 1.3821,
+        "claims_per_term": 0.126,
+        "products_held": 1.0011,
+        "active_share": 0.6907,
+        "premium_share": 0.1274,
+        "label": "Low-value, new, single-line, low-claim"
+      },
+      {
+        "segment": 1,
+        "customers": 6918,
+        "avg_lifetime_premium": 43614.1016,
+        "tenure_years": 3.2988,
+        "claims_per_term": 0.3104,
+        "products_held": 2.0882,
+        "active_share": 0.8488,
+        "premium_share": 0.2732,
+        "label": "High-value, long-tenure, multi-line, low-claim"
+      },
+      {
+        "segment": 2,
+        "customers": 3909,
+        "avg_lifetime_premium": 85335.8375,
+        "tenure_years": 1.6892,
+        "claims_per_term": 1.8649,
+        "products_held": 1.046,
+        "active_share": 0.5075,
+        "premium_share": 0.3021,
+        "label": "High-value, established, single-line, claim-heavy"
+      },
+      {
+        "segment": 3,
+        "customers": 9076,
+        "avg_lifetime_premium": 36175.7723,
+        "tenure_years": 3.6328,
+        "claims_per_term": 0.2589,
+        "products_held": 1.0,
+        "active_share": 0.8018,
+        "premium_share": 0.2973,
+        "label": "High-value, long-tenure, single-line, low-claim"
+      }
+    ],
+    "note": "K-means on standardised [log lifetime premium, tenure, claims per term, lines held]; k chosen by silhouette on an 8,000-customer sample; descriptive, not causal."
+  },
+  "renewal_model": {
+    "train_n": 21310,
+    "test_n": 40528,
+    "results": {
+      "baseline (constant)": {
+        "auc": 0.5,
+        "brier": 0.1351
+      },
+      "logistic regression": {
+        "auc": 0.6615,
+        "brier": 0.1294
+      },
+      "gradient boosting": {
+        "auc": 0.6436,
+        "brier": 0.1306
+      },
+      "price change only": {
+        "auc": 0.621
+      }
+    },
+    "note": "EXPLORATORY: features are known at offer time (no leakage); train expiry <= 2022, test expiry 2023-2024; latent broker/customer effects are not observable; association only; not a production scoring model.",
+    "top_coefficients": {
+      "product_name_Commercial Auto": -0.252,
+      "size_band_Small": 0.239,
+      "hazard_group_High": 0.277,
+      "risk_tier_Standard": 0.28,
+      "size_band_Medium": 0.311,
+      "product_name_Business Owners Policy (BOP)": 0.351,
+      "risk_tier_Preferred": 0.372,
+      "product_name_Workers' Compensation": 0.427
+    }
+  }
+}

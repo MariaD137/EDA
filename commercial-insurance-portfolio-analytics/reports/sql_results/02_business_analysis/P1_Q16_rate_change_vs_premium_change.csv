@@ -1,0 +1,26 @@
+product_name,year,renewal_policies,premium_weighted_rate_change,premium_weighted_premium_change
+Business Owners Policy (BOP),2020,436,0.0529,0.0888
+Business Owners Policy (BOP),2021,901,0.0684,0.132
+Business Owners Policy (BOP),2022,1563,0.1019,0.1796
+Business Owners Policy (BOP),2023,2352,0.1103,0.1791
+Business Owners Policy (BOP),2024,3569,0.08,0.1261
+Commercial Auto,2020,521,0.0898,0.0867
+Commercial Auto,2021,1034,0.1113,0.136
+Commercial Auto,2022,1564,0.1447,0.1694
+Commercial Auto,2023,2122,0.1742,0.1876
+Commercial Auto,2024,2946,0.1332,0.1452
+Commercial Property,2020,672,0.0718,0.1017
+Commercial Property,2021,1436,0.1034,0.1692
+Commercial Property,2022,2280,0.1521,0.2446
+Commercial Property,2023,3186,0.1711,0.2519
+Commercial Property,2024,4459,0.1114,0.1542
+General Liability,2020,565,0.0643,0.0905
+General Liability,2021,1189,0.0754,0.112
+General Liability,2022,1987,0.0799,0.1079
+General Liability,2023,3055,0.0686,0.0977
+General Liability,2024,4506,0.0587,0.0917
+Workers' Compensation,2020,608,0.008,-0.0307
+Workers' Compensation,2021,1337,0.0167,0.0568
+Workers' Compensation,2022,2157,0.0295,0.0812
+Workers' Compensation,2023,3167,0.0364,0.0794
+Workers' Compensation,2024,4658,0.036,0.0678
