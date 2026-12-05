@@ -1,0 +1,150 @@
+{
+  "claims": 35000,
+  "incurred_total": 581687806.11,
+  "wc_mean_to_median": 5.93,
+  "gl_reserve_share": 0.4812,
+  "gl_days_to_close": 224.6,
+  "gl_report_lag": 40.94409678765123,
+  "large_loss_share_total": 0.3895771337815297,
+  "large_loss_count": 954,
+  "dev_12_24": {
+    "2019": 1.0777,
+    "2020": 1.0545,
+    "2021": 1.0496,
+    "2022": 1.0547,
+    "2023": 1.0442
+  },
+  "seasonal_peak_month": 8,
+  "seasonal_peak_index": 1.0639614330224103,
+  "seasonal_low_month": 4,
+  "seasonal_low_index": 0.9473484148177426,
+  "open_claims": 5700,
+  "open_reserve": 155106724.0,
+  "old_open_366": 894,
+  "wc_medical_share_2021_24": 0.6011542285768122,
+  "wc_lost_time_incurred_share": 0.8628,
+  "cat_incurred": 24294318.0,
+  "cat_share_of_total": 0.04176521794820953,
+  "outliers": [
+    {
+      "product": "Business Owners Policy (BOP)",
+      "claims": 2456,
+      "iqr_threshold_dollars": 137019,
+      "iqr_flagged": 5,
+      "iqr_flagged_share_of_incurred": 0.1556,
+      "mad_z_flagged": 3,
+      "both": 3,
+      "large_loss_ge_100k": 13
+    },
+    {
+      "product": "Commercial Auto",
+      "claims": 12680,
+      "iqr_threshold_dollars": 176738,
+      "iqr_flagged": 169,
+      "iqr_flagged_share_of_incurred": 0.2434,
+      "mad_z_flagged": 23,
+      "both": 23,
+      "large_loss_ge_100k": 369
+    },
+    {
+      "product": "Commercial Property",
+      "claims": 4699,
+      "iqr_threshold_dollars": 438415,
+      "iqr_flagged": 12,
+      "iqr_flagged_share_of_incurred": 0.1694,
+      "mad_z_flagged": 3,
+      "both": 3,
+      "large_loss_ge_100k": 166
+    },
+    {
+      "product": "General Liability",
+      "claims": 4794,
+      "iqr_threshold_dollars": 271347,
+      "iqr_flagged": 40,
+      "iqr_flagged_share_of_incurred": 0.2297,
+      "mad_z_flagged": 5,
+      "both": 5,
+      "large_loss_ge_100k": 132
+    },
+    {
+      "product": "Workers' Compensation",
+      "claims": 10371,
+      "iqr_threshold_dollars": 255070,
+      "iqr_flagged": 61,
+      "iqr_flagged_share_of_incurred": 0.2031,
+      "mad_z_flagged": 6,
+      "both": 6,
+      "large_loss_ge_100k": 274
+    }
+  ],
+  "tail_check": [
+    {
+      "product": "Business Owners Policy (BOP)",
+      "empirical_p99": 74904,
+      "lognormal_implied_p99": 477453,
+      "ratio": 0.16,
+      "hill_tail_index_100k": 1.35
+    },
+    {
+      "product": "Commercial Auto",
+      "empirical_p99": 206723,
+      "lognormal_implied_p99": 733363,
+      "ratio": 0.28,
+      "hill_tail_index_100k": 1.58
+    },
+    {
+      "product": "Commercial Property",
+      "empirical_p99": 212585,
+      "lognormal_implied_p99": 1589365,
+      "ratio": 0.13,
+      "hill_tail_index_100k": 1.61
+    },
+    {
+      "product": "General Liability",
+      "empirical_p99": 241979,
+      "lognormal_implied_p99": 376390,
+      "ratio": 0.64,
+      "hill_tail_index_100k": 1.39
+    },
+    {
+      "product": "Workers' Compensation",
+      "empirical_p99": 195215,
+      "lognormal_implied_p99": 363207,
+      "ratio": 0.54,
+      "hill_tail_index_100k": 1.59
+    }
+  ],
+  "severity_model": {
+    "train_n": 13500,
+    "test_n": 8430,
+    "results": {
+      "baseline: product mean": {
+        "r2_log": 0.0257,
+        "mae_log": 1.444
+      },
+      "ridge": {
+        "r2_log": 0.1835,
+        "mae_log": 1.2928
+      },
+      "gradient boosting": {
+        "r2_log": 0.1724,
+        "mae_log": 1.3018
+      }
+    },
+    "note": "EXPLORATORY: closed claims only (selection bias toward smaller claims in recent years); no hyper-parameter tuning; not for pricing or reserving."
+  },
+  "frequency_model": {
+    "train_terms": 41146,
+    "test_terms": 57940,
+    "deviance_null": 1.3185,
+    "deviance_glm": 0.9968,
+    "deviance_reduction": 0.244,
+    "note": "EXPLORATORY: Poisson GLM on policy-term frequency with exposure weights; holdout = terms effective 2023+ (claims immature for 2024); not a rating plan."
+  },
+  "tier_frequency_relativities_vs_mean": {
+    "High Hazard": 1.527,
+    "Preferred": 0.65,
+    "Select": 1.098,
+    "Standard": 0.959
+  }
+}

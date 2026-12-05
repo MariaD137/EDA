@@ -1,0 +1,59 @@
+[
+ {
+  "name": "P1_V01_gwp_policies_vs_transactions",
+  "question": "V1. Does policy written premium equal premium transaction totals?",
+  "kpi": "Reconciliation",
+  "action": "Any non-zero difference is a data defect.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.01
+ },
+ {
+  "name": "P1_V02_earned_vs_written_per_policy",
+  "question": "V2. Is cumulative earned premium never above written premium per policy?",
+  "kpi": "Reconciliation",
+  "action": "Earned above written would be an earning-pattern defect.",
+  "rows": 1,
+  "columns": [
+   "policies_with_earned_above_written"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P1_V03_claims_ledger_vs_snapshots",
+  "question": "V3. Do ledger incurred totals equal the 2024-12-31 reserve snapshot?",
+  "kpi": "Reconciliation",
+  "action": "Zero difference confirms paid + case = incurred end to end.",
+  "rows": 1,
+  "columns": [
+   "difference"
+  ],
+  "seconds": 0.03
+ },
+ {
+  "name": "P1_V04_orphan_policies",
+  "question": "V4. Are there policies without a valid customer, product or broker?",
+  "kpi": "Referential integrity",
+  "action": "Must be zero.",
+  "rows": 1,
+  "columns": [
+   "orphan_policies"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "name": "P1_V05_ay_view_vs_base_totals",
+  "question": "V5. Do the accident-year marts conserve premium and loss totals?",
+  "kpi": "Reconciliation",
+  "action": "Confirms the UNION ALL mart has no fan-out.",
+  "rows": 1,
+  "columns": [
+   "incurred_diff",
+   "earned_diff",
+   "written_diff"
+  ],
+  "seconds": 3.4
+ }
+]

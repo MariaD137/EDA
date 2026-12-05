@@ -1,0 +1,3 @@
+claim_type,claims,avg_severity,incurred,incurred_share
+Catastrophe,895,27144.0,24294318.0,0.1936
+Non-catastrophe,6260,16161.0,101165916.0,0.8064

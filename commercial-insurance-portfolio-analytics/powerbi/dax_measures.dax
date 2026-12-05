@@ -1,0 +1,94 @@
+// Commercial Insurance Portfolio & Profitability Analytics - DAX measures (fictional synthetic data). Paste into a blank measures table named _Measures.
+
+// [Premium] Gross written premium  | format: $#,##0
+GWP =
+    SUM(fact_product_state[written_premium])
+
+// [Premium] Earned premium (pro-rata)  | format: $#,##0
+Earned Premium =
+    SUM(fact_product_state[earned_premium])
+
+// [Premium] Year-over-year GWP growth  | format: 0.0%
+GWP Growth % =
+    VAR prev = CALCULATE([GWP], FILTER(ALL(dim_year), dim_year[year] = MAX(dim_year[year]) - 1))
+    RETURN DIVIDE([GWP] - prev, prev)
+
+// [Loss] Paid + case reserves (case-incurred)  | format: $#,##0
+Incurred Loss =
+    SUM(fact_product_state[incurred_loss])
+
+// [Loss] Cumulative loss payments  | format: $#,##0
+Paid Loss =
+    SUM(fact_product_state[paid_loss])
+
+// [Loss] Incurred / earned  | format: 0.0%
+Loss Ratio =
+    DIVIDE([Incurred Loss], [Earned Premium])
+
+// [Loss] Paid / earned  | format: 0.0%
+Paid Loss Ratio =
+    DIVIDE([Paid Loss], [Earned Premium])
+
+// [Loss] Claims by accident year  | format: #,##0
+Claim Count =
+    SUM(fact_product_state[claim_count])
+
+// [Expense] Broker commissions  | format: $#,##0
+Commissions =
+    SUM(fact_product_state[commissions])
+
+// [Expense] UW/admin/tech/ULAE/tax expense  | format: $#,##0
+Other Expenses =
+    SUM(fact_product_state[other_expenses])
+
+// [Expense] Expense / earned  | format: 0.0%
+Expense Ratio =
+    DIVIDE([Commissions] + [Other Expenses], [Earned Premium])
+
+// [Profitability] Loss + expense ratio  | format: 0.0%
+Combined Ratio =
+    [Loss Ratio] + [Expense Ratio]
+
+// [Profitability] EP - incurred - commissions - expenses  | format: $#,##0
+Underwriting Margin =
+    [Earned Premium] - [Incurred Loss] - [Commissions] - [Other Expenses]
+
+// [Profitability] Margin as % of EP  | format: 0.0%
+Underwriting Margin % =
+    DIVIDE([Underwriting Margin], [Earned Premium])
+
+// [Pricing] Reads the What-if parameter table (Modeling > New parameter: Target Margin, 0 to 0.10, step 0.005, default 0.03)  | format: 0.0%
+Selected Target Margin =
+    SELECTEDVALUE('Target Margin'[Target Margin], 0.03)
+
+// [Pricing] Loss ratio that leaves the target margin  | format: 0.0%
+Permissible Loss Ratio =
+    1 - [Expense Ratio] - [Selected Target Margin]
+
+// [Pricing] Directional; no IBNR/trend  | format: +0.0%;-0.0%
+Indicated Rate Change =
+    DIVIDE([Loss Ratio], [Permissible Loss Ratio]) - 1
+
+// [Concentration] Share of GWP  | format: 0.0%
+State GWP Share =
+    DIVIDE([GWP], CALCULATE([GWP], ALL(dim_state)))
+
+// [Concentration] Herfindahl index across states  | format: 0.0000
+State HHI =
+    SUMX(VALUES(dim_state[state_code]), [State GWP Share] ^ 2)
+
+// [Segment] From the segment fact  | format: $#,##0
+Segment Earned Premium =
+    SUM(fact_segment[earned_premium])
+
+// [Segment] Use for industry/tier/size cuts  | format: 0.0%
+Segment Loss Ratio =
+    DIVIDE(SUM(fact_segment[incurred_loss]), SUM(fact_segment[earned_premium]))
+
+// [Segment] Claims per earned policy-year  | format: 0.000
+Segment Frequency =
+    DIVIDE(SUM(fact_segment[claim_count]), SUM(fact_segment[earned_policy_years]))
+
+// [Segment] Average rate level  | format: $#,##0
+Segment Premium per Policy-Year =
+    DIVIDE(SUM(fact_segment[earned_premium]), SUM(fact_segment[earned_policy_years]))

@@ -1,0 +1,5 @@
+size_band,claims,frequency,avg_severity,loss_cost_per_policy_year
+Large,413,1.5211,15344.0,23340.0
+Medium,5326,0.9203,15407.0,14178.0
+Small,10418,0.4527,15710.0,7112.0
+Micro,3526,0.2091,17474.0,3655.0

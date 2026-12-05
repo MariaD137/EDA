@@ -1,0 +1,201 @@
+claim_number,product_name,coverage_part,cause_of_loss,state_code,incurred_loss,claim_status
+CLM-2024-028120,Commercial Property,Property Damage,Wind / Hail,TX,5832467.01,Open
+CLM-2024-026401,Commercial Property,Business Income,Fire,NJ,2594235.2700000005,Open
+CLM-2021-005385,Commercial Property,Business Income,Fire,CA,1913618.82,Closed
+CLM-2024-029704,Business Owners Policy (BOP),Property,Fire,FL,1885398.18,Open
+CLM-2024-025043,General Liability,Bodily Injury,Customer Injury,CA,1835037.31,Open
+CLM-2022-011913,Commercial Property,Property Damage,Equipment Breakdown,MI,1591695.6400000001,Closed
+CLM-2024-031821,Workers' Compensation,Lost Time,Strain / Overexertion,FL,1584225.01,Open
+CLM-2024-024524,Workers' Compensation,Lost Time,Motor Vehicle,CA,1560360.36,Open
+CLM-2021-006287,Workers' Compensation,Lost Time,Fall / Slip,CA,1521240.14,Closed
+CLM-2023-016672,Commercial Property,Property Damage,Hail / Tornado (CAT),TX,1442245.68,Closed
+CLM-2024-025214,Workers' Compensation,Lost Time,Struck By / Against,CA,1375267.75,Closed
+CLM-2022-012302,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,1143169.2099999997,Closed
+CLM-2023-022082,General Liability,Bodily Injury,Other Liability,CA,1117184.06,Open
+CLM-2021-004534,Workers' Compensation,Lost Time,Strain / Overexertion,NJ,1061634.09,Reopened
+CLM-2024-025847,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,IL,1030636.64,Closed
+CLM-2023-018357,General Liability,Bodily Injury,Products Liability,FL,1022538.3600000001,Open
+CLM-2024-032873,General Liability,Bodily Injury,Slip / Trip & Fall,VA,983146.39,Open
+CLM-2023-019979,General Liability,Bodily Injury,Products Liability,WA,916784.53,Closed
+CLM-2020-001188,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,MA,905181.1,Closed
+CLM-2022-007308,Workers' Compensation,Lost Time,Motor Vehicle,CA,899541.11,Closed
+CLM-2023-020823,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CO,886728.48,Open
+CLM-2024-026413,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,OH,862535.22,Closed
+CLM-2021-006046,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,831419.82,Closed
+CLM-2021-003451,Commercial Auto,Liability - Property Damage,Rear-End Collision,MO,828315.1399999999,Closed
+CLM-2024-032854,General Liability,Bodily Injury,Customer Injury,VA,814058.16,Open
+CLM-2023-014053,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,MA,799446.57,Closed
+CLM-2023-013655,Commercial Property,Property Damage,Winter Storm / Freeze (CAT),IL,738265.88,Closed
+CLM-2020-002796,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,MA,732585.99,Reopened
+CLM-2023-016163,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NC,725628.17,Open
+CLM-2024-034238,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TX,720271.93,Open
+CLM-2022-007862,Workers' Compensation,Lost Time,Motor Vehicle,TX,688872.7,Closed
+CLM-2021-006395,Workers' Compensation,Lost Time,Fall / Slip,NY,677779.1799999999,Open
+CLM-2023-016381,Commercial Auto,Liability - Bodily Injury,Cargo / Other,CO,674373.73,Closed
+CLM-2022-013106,Workers' Compensation,Lost Time,Struck By / Against,CA,656951.81,Closed
+CLM-2023-021133,Workers' Compensation,Lost Time,Fall / Slip,CA,635814.86,Open
+CLM-2023-015167,Commercial Property,Property Damage,Winter Storm / Freeze,GA,628595.65,Closed
+CLM-2021-007171,General Liability,Bodily Injury,Other Liability,IL,625054.63,Closed
+CLM-2024-030170,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TN,618768.63,Open
+CLM-2023-018302,General Liability,Bodily Injury,Customer Injury,MI,609380.63,Open
+CLM-2022-012396,Business Owners Policy (BOP),Property,Wind / Hail,VA,605129.51,Closed
+CLM-2023-020331,Commercial Auto,Physical Damage,Rear-End Collision,GA,595210.59,Open
+CLM-2023-022536,Workers' Compensation,Lost Time,Struck By / Against,FL,594397.99,Open
+CLM-2024-022784,Commercial Property,Property Damage,Fire,IL,592723.05,Closed
+CLM-2021-005243,Commercial Property,Property Damage,Fire,CA,583231.89,Closed
+CLM-2024-024251,Commercial Auto,Liability - Bodily Injury,Hit-and-Run / Uninsured Motorist,IL,580550.58,Open
+CLM-2024-025777,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,580217.7200000001,Open
+CLM-2024-025044,Workers' Compensation,Lost Time,Fall / Slip,GA,574695.81,Open
+CLM-2024-033642,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NJ,571382.56,Open
+CLM-2024-032385,Business Owners Policy (BOP),Property,Other,NY,561994.17,Open
+CLM-2024-034521,Workers' Compensation,Lost Time,Fall / Slip,CA,556599.05,Open
+CLM-2024-022780,Workers' Compensation,Lost Time,Strain / Overexertion,GA,553912.36,Open
+CLM-2023-015244,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TN,551174.41,Closed
+CLM-2021-005394,Workers' Compensation,Lost Time,Motor Vehicle,NJ,533168.3999999999,Closed
+CLM-2020-002497,General Liability,Bodily Injury,Customer Injury,TX,530579.02,Open
+CLM-2023-021938,Workers' Compensation,Lost Time,Burn / Chemical Exposure,MA,525598.66,Open
+CLM-2024-030520,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NC,524003.31,Open
+CLM-2024-022694,Commercial Auto,Liability - Bodily Injury,Parking / Low-Speed,MA,518101.17,Open
+CLM-2024-030117,General Liability,Bodily Injury,Customer Injury,FL,515647.54,Open
+CLM-2022-009966,Workers' Compensation,Lost Time,Motor Vehicle,CA,509293.12,Closed
+CLM-2024-028293,General Liability,Bodily Injury,Operations Negligence,WA,503032.7,Open
+CLM-2024-030166,Workers' Compensation,Lost Time,Repetitive Motion,IL,492734.42,Open
+CLM-2024-025822,Commercial Property,Property Damage,Equipment Breakdown,TN,491898.42,Closed
+CLM-2022-012892,Workers' Compensation,Lost Time,Strain / Overexertion,VA,491642.77,Closed
+CLM-2024-027777,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,MO,491489.12,Open
+CLM-2023-016670,Commercial Property,Property Damage,Hail / Tornado (CAT),TX,487073.7,Closed
+CLM-2024-029648,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,MI,476128.6,Open
+CLM-2020-002119,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,VA,475766.68,Closed
+CLM-2020-002301,General Liability,Bodily Injury,Slip / Trip & Fall,OH,471809.22,Open
+CLM-2024-030770,Workers' Compensation,Lost Time,Repetitive Motion,MO,471329.45,Open
+CLM-2024-032420,Commercial Property,Property Damage,Fire,NY,469085.53,Open
+CLM-2024-033430,General Liability,Bodily Injury,Other Liability,MI,467571.73,Open
+CLM-2024-032421,General Liability,Bodily Injury,Slip / Trip & Fall,MA,465269.76,Open
+CLM-2024-028362,General Liability,Bodily Injury,Customer Injury,CA,463317.1,Open
+CLM-2024-029307,General Liability,Bodily Injury,Customer Injury,VA,462647.23,Open
+CLM-2022-011751,Commercial Auto,Liability - Property Damage,Weather / Road Hazard,NC,462425.91,Closed
+CLM-2022-008580,Workers' Compensation,Lost Time,Strain / Overexertion,TN,453783.99,Closed
+CLM-2024-031148,General Liability,Bodily Injury,Slip / Trip & Fall,GA,451390.19,Open
+CLM-2024-034677,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,OH,443153.14,Open
+CLM-2024-030607,Workers' Compensation,Lost Time,Fall / Slip,CA,440370.56,Open
+CLM-2022-012752,Workers' Compensation,Lost Time,Struck By / Against,TX,436435.55,Closed
+CLM-2023-014687,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,MI,434777.17,Open
+CLM-2024-025449,Workers' Compensation,Lost Time,Fall / Slip,CA,432882.24,Open
+CLM-2023-018097,Workers' Compensation,Lost Time,Repetitive Motion,TX,430122.89,Closed
+CLM-2022-007630,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,427300.89,Closed
+CLM-2024-026551,Workers' Compensation,Lost Time,Struck By / Against,MI,425441.82,Open
+CLM-2021-006173,Workers' Compensation,Lost Time,Strain / Overexertion,MA,418651.12,Closed
+CLM-2021-003399,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,MA,417168.48,Closed
+CLM-2024-022719,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NC,417047.45999999996,Closed
+CLM-2024-034691,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NY,414821.08,Open
+CLM-2024-022662,General Liability,Bodily Injury,Customer Injury,NY,414474.92,Open
+CLM-2024-032518,Workers' Compensation,Lost Time,Strain / Overexertion,AZ,411105.55,Open
+CLM-2024-026921,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,AZ,409265.69,Open
+CLM-2024-030127,General Liability,Bodily Injury,Slip / Trip & Fall,VA,408470.91000000003,Open
+CLM-2022-009253,Workers' Compensation,Lost Time,Struck By / Against,CA,406355.02,Closed
+CLM-2024-034488,Workers' Compensation,Lost Time,Cut / Laceration,OH,402741.78,Open
+CLM-2024-029365,Workers' Compensation,Lost Time,Fall / Slip,FL,401845.76,Open
+CLM-2024-027235,General Liability,Bodily Injury,Customer Injury,GA,401657.35000000003,Open
+CLM-2023-020789,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,TX,399267.35,Closed
+CLM-2023-016869,Commercial Auto,Liability - Property Damage,Hit-and-Run / Uninsured Motorist,NY,396942.03,Closed
+CLM-2022-007409,General Liability,Bodily Injury,Customer Injury,AZ,395055.95999999996,Reopened
+CLM-2024-026039,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,CA,391699.41000000003,Open
+CLM-2020-002489,Commercial Auto,Liability - Property Damage,Cargo / Other,MO,388048.33,Closed
+CLM-2023-018418,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TN,384015.08999999997,Closed
+CLM-2022-011631,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NY,381781.70999999996,Closed
+CLM-2024-024305,Workers' Compensation,Lost Time,Other Injury,PA,377430.69,Closed
+CLM-2024-026256,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,TX,373757.83,Open
+CLM-2024-027057,Commercial Auto,Liability - Bodily Injury,Hit-and-Run / Uninsured Motorist,GA,372035.65,Open
+CLM-2023-015285,General Liability,Bodily Injury,Slip / Trip & Fall,TX,368093.25,Closed
+CLM-2024-024377,Workers' Compensation,Lost Time,Motor Vehicle,FL,362310.28,Open
+CLM-2024-032140,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NY,361349.15,Open
+CLM-2023-016896,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,FL,360921.12,Closed
+CLM-2023-015242,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TX,359835.82,Closed
+CLM-2022-007985,General Liability,Bodily Injury,Slip / Trip & Fall,IN,359307.07999999996,Closed
+CLM-2024-030206,Workers' Compensation,Lost Time,Repetitive Motion,OH,355416.53,Closed
+CLM-2022-010566,Workers' Compensation,Lost Time,Strain / Overexertion,IL,352419.92,Open
+CLM-2024-034116,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,GA,350126.2,Open
+CLM-2024-034613,General Liability,Bodily Injury,Slip / Trip & Fall,FL,349554.9,Open
+CLM-2022-013137,Workers' Compensation,Lost Time,Fall / Slip,NY,348717.82000000007,Closed
+CLM-2020-000968,Workers' Compensation,Lost Time,Struck By / Against,NY,346368.09,Closed
+CLM-2023-021792,Commercial Auto,Liability - Bodily Injury,Cargo / Other,MA,339571.78,Closed
+CLM-2024-027446,General Liability,Property Damage,Products Liability,AZ,339503.16,Open
+CLM-2022-009144,Commercial Auto,Liability - Property Damage,Backing,CA,338904.02,Closed
+CLM-2020-000868,Commercial Auto,Liability - Bodily Injury,Hit-and-Run / Uninsured Motorist,IL,337680.49,Closed
+CLM-2024-034972,General Liability,Bodily Injury,Products Liability,FL,334902.63,Open
+CLM-2024-031206,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,PA,333436.48,Open
+CLM-2024-032025,Workers' Compensation,Lost Time,Repetitive Motion,CA,332578.43,Open
+CLM-2024-028591,Workers' Compensation,Lost Time,Motor Vehicle,PA,332293.45,Open
+CLM-2024-029736,General Liability,Bodily Injury,Slip / Trip & Fall,MO,331333.85,Open
+CLM-2024-022900,Workers' Compensation,Lost Time,Fall / Slip,CA,329741.69,Closed
+CLM-2024-022609,Workers' Compensation,Lost Time,Struck By / Against,CA,328810.05,Open
+CLM-2021-004387,Workers' Compensation,Lost Time,Struck By / Against,CA,327220.89,Closed
+CLM-2024-033306,Commercial Auto,Liability - Bodily Injury,Backing,NC,326691.12,Open
+CLM-2021-005428,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,326386.07999999996,Closed
+CLM-2021-006977,Commercial Auto,Liability - Bodily Injury,Single-Vehicle / Loss of Control,NJ,326154.44,Closed
+CLM-2023-021318,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,IN,320900.6699999999,Open
+CLM-2022-011736,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,WA,319493.55,Closed
+CLM-2023-020599,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,PA,316783.55,Closed
+CLM-2024-031956,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NY,316208.3,Open
+CLM-2024-023377,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,316024.45999999996,Closed
+CLM-2021-006475,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TX,315966.04000000004,Closed
+CLM-2022-010455,Commercial Auto,Physical Damage,Intersection / Side-Impact,NY,314465.62,Closed
+CLM-2024-026116,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NY,314073.49,Closed
+CLM-2022-012760,Workers' Compensation,Lost Time,Burn / Chemical Exposure,NJ,312804.22,Closed
+CLM-2024-029399,General Liability,Property Damage,Third-Party Property Damage,NC,309949.70999999996,Open
+CLM-2021-006637,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CO,309316.02,Closed
+CLM-2022-008246,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,308507.44,Closed
+CLM-2024-024789,Commercial Auto,Liability - Bodily Injury,Cargo / Other,WA,308076.54,Closed
+CLM-2023-017417,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TX,305635.39,Closed
+CLM-2024-029186,Workers' Compensation,Lost Time,Motor Vehicle,CA,304715.88,Open
+CLM-2024-031393,General Liability,Bodily Injury,Slip / Trip & Fall,TX,304545.14,Open
+CLM-2023-016452,Workers' Compensation,Lost Time,Strain / Overexertion,MI,304184.66000000003,Open
+CLM-2022-009686,General Liability,Bodily Injury,Other Liability,MA,302613.67,Closed
+CLM-2024-032619,General Liability,Bodily Injury,Slip / Trip & Fall,CA,300374.46,Open
+CLM-2022-013248,Workers' Compensation,Lost Time,Fall / Slip,FL,299975.51,Closed
+CLM-2024-026143,Workers' Compensation,Lost Time,Repetitive Motion,NY,298191.93,Closed
+CLM-2024-024704,Workers' Compensation,Lost Time,Repetitive Motion,NJ,295827.66,Open
+CLM-2023-020141,Workers' Compensation,Lost Time,Fall / Slip,OH,294911.65,Open
+CLM-2022-009596,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NY,294332.44,Closed
+CLM-2020-001687,Commercial Auto,Physical Damage,Theft / Vandalism,NJ,294211.95,Closed
+CLM-2023-016870,General Liability,Bodily Injury,Products Liability,NJ,294092.14,Open
+CLM-2024-024811,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,AZ,294028.57,Closed
+CLM-2023-017669,General Liability,Bodily Injury,Slip / Trip & Fall,NJ,292942.79,Closed
+CLM-2023-016311,Workers' Compensation,Lost Time,Fall / Slip,TX,292319.37,Closed
+CLM-2021-004015,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,NY,292100.31,Closed
+CLM-2023-020402,Workers' Compensation,Lost Time,Fall / Slip,WA,292021.29,Closed
+CLM-2022-007961,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NJ,291329.77999999997,Closed
+CLM-2021-006144,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,IL,290672.73,Closed
+CLM-2023-018288,Commercial Auto,Liability - Bodily Injury,Hit-and-Run / Uninsured Motorist,PA,289589.95999999996,Closed
+CLM-2020-002880,Commercial Auto,Physical Damage,Theft / Vandalism,PA,289050.39,Closed
+CLM-2024-032327,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,OH,287609.28,Open
+CLM-2023-017670,General Liability,Bodily Injury,Slip / Trip & Fall,OH,287372.55,Open
+CLM-2022-010427,Workers' Compensation,Lost Time,Strain / Overexertion,CA,287175.69,Closed
+CLM-2024-030686,General Liability,Bodily Injury,Slip / Trip & Fall,IL,286183.96,Open
+CLM-2024-032280,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,PA,285919.81,Open
+CLM-2024-023263,Commercial Auto,Liability - Property Damage,Rear-End Collision,TX,284970.85,Closed
+CLM-2022-012979,Commercial Auto,Liability - Bodily Injury,Cargo / Other,NY,284764.2,Closed
+CLM-2023-018211,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,283987.5,Closed
+CLM-2024-027828,Workers' Compensation,Lost Time,Motor Vehicle,CA,283773.35,Open
+CLM-2024-027467,Workers' Compensation,Lost Time,Motor Vehicle,TN,282936.13,Open
+CLM-2022-008181,Commercial Auto,Liability - Bodily Injury,Backing,TN,282847.04000000004,Closed
+CLM-2021-003283,General Liability,Bodily Injury,Products Liability,CA,280865.68,Closed
+CLM-2021-004772,Commercial Auto,Physical Damage,Cargo / Other,TX,280764.92,Closed
+CLM-2022-009796,Commercial Auto,Physical Damage,Intersection / Side-Impact,NC,280502.45,Closed
+CLM-2023-015949,General Liability,Bodily Injury,Customer Injury,NY,279511.14,Closed
+CLM-2024-025851,Commercial Auto,Liability - Bodily Injury,Hit-and-Run / Uninsured Motorist,CA,278582.43,Closed
+CLM-2023-015011,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,MA,276553.36,Closed
+CLM-2024-033423,General Liability,Bodily Injury,Slip / Trip & Fall,CA,274681.14,Open
+CLM-2023-016812,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,FL,274477.03,Closed
+CLM-2021-005941,Workers' Compensation,Lost Time,Fall / Slip,AZ,274360.39,Closed
+CLM-2024-029898,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,IL,273614.0,Open
+CLM-2024-034464,General Liability,Property Damage,Operations Negligence,IL,273487.72,Open
+CLM-2023-021864,Workers' Compensation,Lost Time,Motor Vehicle,MO,273291.15,Open
+CLM-2024-030046,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,TN,272415.42,Open
+CLM-2024-028580,General Liability,Bodily Injury,Customer Injury,FL,271778.47,Open
+CLM-2024-034127,Workers' Compensation,Lost Time,Struck By / Against,OH,270747.28,Open
+CLM-2023-016798,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NY,269988.64,Closed
+CLM-2022-010123,Commercial Auto,Liability - Bodily Injury,Single-Vehicle / Loss of Control,IL,269256.45,Closed
+CLM-2023-017194,Commercial Auto,Liability - Bodily Injury,Rear-End Collision,NC,269100.76,Closed
+CLM-2023-016912,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,MN,268760.6,Closed
+CLM-2022-008428,Commercial Auto,Liability - Bodily Injury,Intersection / Side-Impact,CA,268726.66,Closed

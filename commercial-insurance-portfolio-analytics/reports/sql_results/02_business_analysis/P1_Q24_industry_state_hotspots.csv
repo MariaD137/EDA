@@ -1,0 +1,16 @@
+industry_name,state_code,earned_premium,claims,loss_ratio
+Mining & Extraction,NJ,428794.0,19,2.2575
+Accommodation & Food Services,MI,1018700.0,60,2.1448
+Educational Services,CA,1110604.0,35,1.9635
+Retail Trade,TN,503899.0,29,1.801
+Construction,MA,2733375.0,126,1.697
+Real Estate & Rental,WA,694141.0,24,1.6289
+"Agriculture, Forestry & Fishing",CA,1325082.0,85,1.6021
+Construction,MO,1621332.0,95,1.4522
+Other Services,IL,830998.0,51,1.4252
+Retail Trade,MA,962645.0,34,1.4088
+Manufacturing,VA,1431923.0,84,1.3237
+Real Estate & Rental,MI,507081.0,15,1.3067
+Retail Trade,CA,3655914.0,172,1.2332
+Wholesale Trade,CO,1228937.0,55,1.2013
+"Professional, Scientific & Technical Services",VA,594759.0,21,1.186

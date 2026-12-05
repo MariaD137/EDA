@@ -1,0 +1,31 @@
+product_name,quote_year,quotes,bound,quote_to_bind
+Business Owners Policy (BOP),2019,1528,531,0.368
+Business Owners Policy (BOP),2020,2284,699,0.3274
+Business Owners Policy (BOP),2021,3320,1017,0.3255
+Business Owners Policy (BOP),2022,4619,1365,0.3148
+Business Owners Policy (BOP),2023,5985,1894,0.3384
+Business Owners Policy (BOP),2024,5844,1725,0.3159
+Commercial Auto,2019,2247,771,0.3781
+Commercial Auto,2020,3228,934,0.3173
+Commercial Auto,2021,4119,1201,0.3232
+Commercial Auto,2022,5953,1693,0.3149
+Commercial Auto,2023,7781,2363,0.3346
+Commercial Auto,2024,8233,2333,0.3133
+Commercial Property,2019,2581,904,0.3756
+Commercial Property,2020,4053,1198,0.3211
+Commercial Property,2021,5475,1591,0.3155
+Commercial Property,2022,7682,2242,0.3163
+Commercial Property,2023,9582,2849,0.3222
+Commercial Property,2024,9692,2891,0.3224
+General Liability,2019,2127,733,0.3704
+General Liability,2020,3161,918,0.3154
+General Liability,2021,4439,1292,0.3151
+General Liability,2022,6159,1780,0.3111
+General Liability,2023,8003,2463,0.3337
+General Liability,2024,8082,2444,0.3283
+Workers' Compensation,2019,2198,744,0.3733
+Workers' Compensation,2020,3484,1031,0.3267
+Workers' Compensation,2021,4573,1274,0.3083
+Workers' Compensation,2022,6352,1770,0.3072
+Workers' Compensation,2023,7894,2404,0.3343
+Workers' Compensation,2024,8137,2417,0.3251

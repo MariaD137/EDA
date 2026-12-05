@@ -1,0 +1,36 @@
+Run 2026-12-05 with Python 3.13.18
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/EDA/commercial-insurance-retention-broker-analytics
+plugins: anyio-4.15.1
+collecting ... collected 24 items
+
+tests/test_p3_project.py::test_validation_queries_clean PASSED           [  4%]
+tests/test_p3_project.py::test_renewal_rate_matches_independent_calc PASSED [  8%]
+tests/test_p3_project.py::test_rates_sum_to_one PASSED                   [ 12%]
+tests/test_p3_project.py::test_pending_excluded_from_denominator PASSED  [ 16%]
+tests/test_p3_project.py::test_price_sensitivity_is_monotone PASSED      [ 20%]
+tests/test_p3_project.py::test_quote_to_bind_excludes_declines PASSED    [ 25%]
+tests/test_p3_project.py::test_broker_concentration_shares_ordered PASSED [ 29%]
+tests/test_p3_project.py::test_cohort_retention_starts_at_100_and_declines PASSED [ 33%]
+tests/test_p3_project.py::test_broker_credibility_and_models_labelled PASSED [ 37%]
+tests/test_p3_project.py::test_excel_matches_sql_scorecard PASSED        [ 41%]
+tests/test_p3_project.py::test_question_bank_deck_package PASSED         [ 45%]
+tests/test_shared_data_model.py::test_record_counts_match_targets PASSED [ 50%]
+tests/test_shared_data_model.py::test_foreign_key_check_clean PASSED     [ 54%]
+tests/test_shared_data_model.py::test_all_dq_checks_pass PASSED          [ 58%]
+tests/test_shared_data_model.py::test_incurred_equals_paid_plus_reserve_and_snapshot PASSED [ 62%]
+tests/test_shared_data_model.py::test_earned_never_exceeds_written PASSED [ 66%]
+tests/test_shared_data_model.py::test_no_negative_reserve_on_closed_claims PASSED [ 70%]
+tests/test_shared_data_model.py::test_renewal_denominator_excludes_pending_and_cancelled PASSED [ 75%]
+tests/test_shared_data_model.py::test_templates_render_with_no_leftover_macros PASSED [ 79%]
+tests/test_shared_data_model.py::test_every_named_sql_block_executes_and_returns_rows PASSED [ 83%]
+tests/test_shared_data_model.py::test_postgres_files_have_no_sqlite_only_functions PASSED [ 87%]
+tests/test_shared_data_model.py::test_public_sources_register_does_not_claim_access PASSED [ 91%]
+tests/test_shared_data_model.py::test_no_pbix_and_package_is_honest PASSED [ 95%]
+tests/test_shared_data_model.py::test_no_secrets_committed PASSED        [100%]
+
+- generated xml file: /home/user/EDA/commercial-insurance-retention-broker-analytics/reports/test_results.xml -
+============================= 24 passed in 49.74s ==============================

@@ -1,0 +1,19 @@
+industry_id,industry_name,hazard_group
+1,Construction,High
+2,Manufacturing,High
+3,Wholesale Trade,Moderate
+4,Retail Trade,Moderate
+5,Transportation & Warehousing,High
+6,Accommodation & Food Services,Moderate
+7,Health Care & Social Assistance,Moderate
+8,"Professional, Scientific & Technical Services",Low
+9,Real Estate & Rental,Low
+10,Administrative & Waste Services,Moderate
+11,Other Services,Moderate
+12,"Agriculture, Forestry & Fishing",High
+13,Finance & Insurance,Low
+14,Educational Services,Low
+15,"Arts, Entertainment & Recreation",Moderate
+16,Utilities,Moderate
+17,Mining & Extraction,High
+18,Information,Low

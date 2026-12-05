@@ -1,0 +1,16 @@
+product_name,rank,cause_of_loss,claims,incurred,avg_severity,share_of_line
+Business Owners Policy (BOP),1,Fire,244,5233646.0,21449.0,0.2278
+Business Owners Policy (BOP),2,Customer Slip / Fall,442,4551575.0,10298.0,0.1981
+Business Owners Policy (BOP),3,Other,351,2699144.0,7690.0,0.1175
+Commercial Auto,1,Rear-End Collision,2843,73114119.0,25717.0,0.3272
+Commercial Auto,2,Intersection / Side-Impact,2189,63718600.0,29109.0,0.2851
+Commercial Auto,3,Single-Vehicle / Loss of Control,1393,18970596.0,13619.0,0.0849
+Commercial Property,1,Fire,736,28150504.0,38248.0,0.2747
+Commercial Property,2,Wind / Hail,883,20479362.0,23193.0,0.1998
+Commercial Property,3,Water Damage / Pipe Burst,897,13592450.0,15153.0,0.1326
+General Liability,1,Slip / Trip & Fall,1454,30380838.0,20895.0,0.3539
+General Liability,2,Customer Injury,679,19857162.0,29245.0,0.2313
+General Liability,3,Products Liability,474,11775214.0,24842.0,0.1372
+Workers' Compensation,1,Strain / Overexertion,2785,40026893.0,14372.0,0.2725
+Workers' Compensation,2,Fall / Slip,1980,34379012.0,17363.0,0.234
+Workers' Compensation,3,Struck By / Against,1477,20649752.0,13981.0,0.1406

@@ -1,0 +1,455 @@
+[
+ {
+  "name": "P3_Q01_renewal_rates_by_expiry_year",
+  "question": "1. What are the renewal, insured-declined and carrier non-renewal rates by expiry year?",
+  "kpi": "Renewal Rate, Non-Renewal Rate",
+  "action": "Track the split between customer-driven and carrier-driven loss of business.",
+  "rows": 5,
+  "columns": [
+   "expiry_year",
+   "eligible_terms",
+   "renewed",
+   "renewal_rate",
+   "insured_declined_rate",
+   "carrier_nonrenewal_rate"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q02_renewal_by_product_year",
+  "question": "2. How does the renewal rate differ by line and year?",
+  "kpi": "Renewal Rate by Product",
+  "action": "Lines with falling retention need pricing or service attention.",
+  "rows": 25,
+  "columns": [
+   "product_name",
+   "expiry_year",
+   "eligible_terms",
+   "renewal_rate"
+  ],
+  "seconds": 0.25
+ },
+ {
+  "name": "P3_Q03_renewal_by_state_rank",
+  "question": "3. Which states retain best and worst (expiry 2022-2024), with ranking?",
+  "kpi": "Renewal Rate by State",
+  "action": "Investigate low-retention states for competitive pricing pressure or service gaps.",
+  "rows": 20,
+  "columns": [
+   "state_code",
+   "eligible_terms",
+   "renewal_rate",
+   "worst_rank"
+  ],
+  "seconds": 0.26
+ },
+ {
+  "name": "P3_Q04_renewal_by_industry",
+  "question": "4. Which industries have the lowest renewal rates (expiry 2022-2024)?",
+  "kpi": "Renewal Rate by Industry",
+  "action": "Pair with loss ratio to decide whether to defend or let go.",
+  "rows": 18,
+  "columns": [
+   "industry_name",
+   "hazard_group",
+   "eligible_terms",
+   "renewal_rate",
+   "carrier_nonrenewal_rate"
+  ],
+  "seconds": 0.39
+ },
+ {
+  "name": "P3_Q05_renewal_by_size_and_tier",
+  "question": "5. How do size band and risk tier affect retention?",
+  "kpi": "Renewal Rate by Segment",
+  "action": "Retention differences by segment shape service models.",
+  "rows": 16,
+  "columns": [
+   "size_band",
+   "risk_tier",
+   "eligible_terms",
+   "renewal_rate"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q06_price_change_vs_retention",
+  "question": "6. How strongly does the renewal premium increase predict non-renewal (price sensitivity)?",
+  "kpi": "Renewal Premium Change, Renewal Rate",
+  "action": "Quantify the retention cost of rate actions before filing them.",
+  "rows": 5,
+  "columns": [
+   "premium_change_band",
+   "eligible_terms",
+   "renewal_rate",
+   "insured_declined_rate"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q07_price_sensitivity_by_product",
+  "question": "7. Is price sensitivity different by line (renewal rate when increase >= 15% vs < 5%)?",
+  "kpi": "Renewal Rate by Price Band and Product",
+  "action": "Lines with steep drop-offs need gradual, targeted rate rather than blanket increases.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "renewal_rate_small_change",
+   "renewal_rate_large_increase",
+   "large_increase_terms"
+  ],
+  "seconds": 0.23
+ },
+ {
+  "name": "P3_Q08_prior_claims_vs_renewal",
+  "question": "8. How do prior claims on the expiring term relate to renewal outcome?",
+  "kpi": "Prior Claim Effect on Renewal",
+  "action": "Claims experience drives both carrier action and customer dissatisfaction; separate the two effects.",
+  "rows": 4,
+  "columns": [
+   "prior_claims",
+   "eligible_terms",
+   "renewal_rate",
+   "insured_declined_rate",
+   "carrier_nonrenewal_rate"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q09_prior_claim_and_price_interaction",
+  "question": "9. Do customers with claims who also get large increases leave more (interaction)?",
+  "kpi": "Renewal Rate by Claim x Price",
+  "action": "Customers with a claim and a 15%+ increase are the highest-attrition group.",
+  "rows": 4,
+  "columns": [
+   "claim_flag",
+   "price_flag",
+   "eligible_terms",
+   "renewal_rate"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q10_nonrenewal_reasons",
+  "question": "10. Why do customers and the carrier end relationships?",
+  "kpi": "Non-Renewal Reason Mix",
+  "action": "Premium-increase and competitor losses are addressable; business closures are not.",
+  "rows": 8,
+  "columns": [
+   "renewal_outcome",
+   "non_renewal_reason",
+   "terms",
+   "share_of_nonrenewals"
+  ],
+  "seconds": 0.09
+ },
+ {
+  "name": "P3_Q11_retained_premium_vs_count",
+  "question": "11. How does dollar-weighted retention compare to count-based retention by year?",
+  "kpi": "Retained Premium %",
+  "action": "A gap means larger or smaller accounts are leaving disproportionately.",
+  "rows": 5,
+  "columns": [
+   "expiry_year",
+   "count_retention",
+   "premium_retention",
+   "eligible_expiring_premium"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q12_cancellations_by_reason",
+  "question": "12. How many mid-term cancellations occur and why, by line?",
+  "kpi": "Mid-Term Cancellation Rate",
+  "action": "Non-payment is the largest driver in most books; address via payment plans.",
+  "rows": 25,
+  "columns": [
+   "product_name",
+   "cancellation_reason",
+   "initiated_by",
+   "cancellations",
+   "return_premium"
+  ],
+  "seconds": 0.01
+ },
+ {
+  "name": "P3_Q13_retention_by_term_number",
+  "question": "13. Does retention improve with customer tenure (term number)?",
+  "kpi": "Renewal Rate by Tenure",
+  "action": "Early-term attrition suggests onboarding/first-renewal focus.",
+  "rows": 5,
+  "columns": [
+   "term_number",
+   "eligible_terms",
+   "renewal_rate"
+  ],
+  "seconds": 0.17
+ },
+ {
+  "name": "P3_Q14_customer_value_deciles",
+  "question": "14. How is lifetime premium distributed across customers (deciles) and how do high-value customers behave?",
+  "kpi": "Customer Lifetime Premium",
+  "action": "Protect the top deciles with account management.",
+  "rows": 10,
+  "columns": [
+   "decile",
+   "customers",
+   "lifetime_premium",
+   "share_of_premium",
+   "active_share",
+   "avg_claims"
+  ],
+  "seconds": 0.72
+ },
+ {
+  "name": "P3_Q15_customer_cohort_retention",
+  "question": "15. How many customers from each start-year cohort still hold a policy in later years (cohort table)?",
+  "kpi": "Cohort Retention",
+  "action": "Cohort curves show whether newer cohorts retain better or worse than older ones.",
+  "rows": 20,
+  "columns": [
+   "cohort_year",
+   "active_year",
+   "years_since_start",
+   "active_customers",
+   "cohort_size",
+   "retention"
+  ],
+  "seconds": 1.04
+ },
+ {
+  "name": "P3_Q16_broker_production_ranking",
+  "question": "16. Who are the top 25 brokers by written premium (2022-2024) and what is their cumulative share?",
+  "kpi": "Broker Production, Cumulative Share",
+  "action": "Top producers deserve relationship management and performance reviews.",
+  "rows": 25,
+  "columns": [
+   "broker_id",
+   "broker_name",
+   "broker_type",
+   "appointment_tier",
+   "gwp_2022_24",
+   "production_rank",
+   "cumulative_share"
+  ],
+  "seconds": 1.52
+ },
+ {
+  "name": "P3_Q17_broker_concentration",
+  "question": "17. How concentrated is premium among brokers (top 10, top 100, HHI)?",
+  "kpi": "Broker Concentration",
+  "action": "Dependence on a few brokers is a business-continuity risk.",
+  "rows": 1,
+  "columns": [
+   "brokers_with_premium",
+   "top_10_share",
+   "top_100_share",
+   "top_200_share",
+   "hhi"
+  ],
+  "seconds": 1.52
+ },
+ {
+  "name": "P3_Q18_broker_loss_ratio_vs_production",
+  "question": "18. Which large producers (top 200) have the worst loss ratios (2021-2023)?",
+  "kpi": "Broker Loss Ratio, Production",
+  "action": "High production plus a high loss ratio is the priority review list.",
+  "rows": 20,
+  "columns": [
+   "broker_id",
+   "broker_name",
+   "broker_type",
+   "appointment_tier",
+   "gwp",
+   "earned_premium",
+   "claims",
+   "loss_ratio",
+   "commission_rate",
+   "premium_after_loss_and_commission",
+   "production_rank"
+  ],
+  "seconds": 1.44
+ },
+ {
+  "name": "P3_Q19_broker_type_scorecard",
+  "question": "19. How do broker channels compare on production, loss ratio, commission, quote-to-bind and decline rate (2021-2023)?",
+  "kpi": "Broker Scorecard",
+  "action": "Channel-level view for distribution strategy.",
+  "rows": 5,
+  "columns": [
+   "broker_type",
+   "brokers",
+   "gwp",
+   "loss_ratio",
+   "commission_rate",
+   "quote_to_bind",
+   "decline_rate"
+  ],
+  "seconds": 1.39
+ },
+ {
+  "name": "P3_Q20_quote_to_bind_by_product_year",
+  "question": "20. What is the quote-to-bind ratio by line and year?",
+  "kpi": "Quote-to-Bind Ratio",
+  "action": "Falling conversion signals pricing competitiveness issues.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "quote_year",
+   "quotes",
+   "bound",
+   "quote_to_bind"
+  ],
+  "seconds": 0.14
+ },
+ {
+  "name": "P3_Q21_decline_and_lost_reasons",
+  "question": "21. Why are quotes declined or lost?",
+  "kpi": "Decline Reason, Lost Reason Mix",
+  "action": "Lost-on-price is addressable by rate competitiveness; declines reflect appetite.",
+  "rows": 9,
+  "columns": [
+   "quote_status",
+   "reason",
+   "quotes",
+   "share_within_status"
+  ],
+  "seconds": 0.06
+ },
+ {
+  "name": "P3_Q22_broker_tier_performance",
+  "question": "22. Does broker appointment tier (Platinum..Bronze) track performance?",
+  "kpi": "Broker Tier Scorecard",
+  "action": "If tier is unrelated to loss ratio, tiering rules need redesign.",
+  "rows": 4,
+  "columns": [
+   "appointment_tier",
+   "brokers",
+   "gwp",
+   "gwp_per_broker",
+   "loss_ratio",
+   "commission_rate"
+  ],
+  "seconds": 1.38
+ },
+ {
+  "name": "P3_Q23_broker_renewal_rates",
+  "question": "23. Which brokers (at least 100 eligible renewals, expiry 2022-2024) retain best and worst?",
+  "kpi": "Broker Renewal Rate",
+  "action": "Low-retention brokers may be shopping the account; service-level conversations needed.",
+  "rows": 15,
+  "columns": [
+   "broker_id",
+   "broker_name",
+   "broker_type",
+   "eligible_terms",
+   "renewal_rate",
+   "worst_rank"
+  ],
+  "seconds": 0.4
+ },
+ {
+  "name": "P3_Q24_broker_growth_vs_loss_ratio",
+  "question": "24. Which brokers grew fastest (GWP 2022 to 2024, min $1M in 2024) and what are their loss ratios?",
+  "kpi": "Broker Growth, Loss Ratio",
+  "action": "Fast growth with a poor loss ratio flags adverse selection by the broker.",
+  "rows": 15,
+  "columns": [
+   "broker_id",
+   "broker_name",
+   "broker_type",
+   "gwp_2022",
+   "gwp_2024",
+   "growth",
+   "loss_ratio"
+  ],
+  "seconds": 2.89
+ },
+ {
+  "name": "P3_Q25_broker_commission_vs_quality",
+  "question": "25. Is higher commission paid to brokers with better loss ratios (commission band vs loss ratio)?",
+  "kpi": "Commission vs Quality",
+  "action": "Commission should reward quality; a flat or inverse relation suggests redesigning incentives.",
+  "rows": 4,
+  "columns": [
+   "commission_quartile",
+   "brokers",
+   "avg_commission_rate",
+   "premium_weighted_loss_ratio"
+  ],
+  "seconds": 1.41
+ },
+ {
+  "name": "P3_Q26_pending_renewal_pipeline_at_risk",
+  "question": "26. Which pending renewals (offer made, outcome unknown) carry large increases or prior claims and are at risk?",
+  "kpi": "Renewal Pipeline at Risk",
+  "action": "Prioritise retention outreach on high-premium pending accounts with 15%+ increases.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "pending_terms",
+   "pending_expiring_premium",
+   "large_increase_terms",
+   "premium_with_large_increase",
+   "with_prior_claim"
+  ],
+  "seconds": 0.09
+ },
+ {
+  "name": "P3_Q27_active_customers_by_year",
+  "question": "27. How many customers hold a policy in each year, and how many are new, retained and lost?",
+  "kpi": "Customer Counts",
+  "action": "Net customer growth decomposition (new + retained - lost).",
+  "rows": 6,
+  "columns": [
+   "year",
+   "active_customers",
+   "new_or_returning",
+   "retained_from_prior_year"
+  ],
+  "seconds": 0.25
+ },
+ {
+  "name": "P3_Q28_multi_product_customers",
+  "question": "28. Are customers who hold more than one line more loyal?",
+  "kpi": "Cross-sell vs Retention",
+  "action": "Cross-sell programs are a retention lever if multi-line customers retain better.",
+  "rows": 3,
+  "columns": [
+   "lines_held",
+   "customers",
+   "eligible_terms",
+   "renewal_rate"
+  ],
+  "seconds": 1.09
+ },
+ {
+  "name": "P3_Q29_rate_change_vs_retention_by_year",
+  "question": "29. How has the average renewal premium change moved with retention by expiry year?",
+  "kpi": "Renewal Premium Change",
+  "action": "Rising increases with falling retention indicates price-driven attrition.",
+  "rows": 5,
+  "columns": [
+   "expiry_year",
+   "premium_weighted_change",
+   "renewal_rate",
+   "share_with_15pct_plus"
+  ],
+  "seconds": 0.18
+ },
+ {
+  "name": "P3_Q30_broker_profitability_distribution",
+  "question": "30. What share of brokers (and of premium) is unprofitable after loss and commission (2021-2023, min $250K earned)?",
+  "kpi": "Broker Profitability",
+  "action": "Quantifies how many appointments to review.",
+  "rows": 1,
+  "columns": [
+   "brokers",
+   "unprofitable_brokers",
+   "share_of_brokers",
+   "share_of_earned_premium",
+   "total_negative_margin"
+  ],
+  "seconds": 1.46
+ }
+]

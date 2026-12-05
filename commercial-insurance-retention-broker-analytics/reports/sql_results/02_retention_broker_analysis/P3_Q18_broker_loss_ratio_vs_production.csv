@@ -1,0 +1,21 @@
+broker_id,broker_name,broker_type,appointment_tier,gwp,earned_premium,claims,loss_ratio,commission_rate,premium_after_loss_and_commission,production_rank
+1439,Ironwood Grove Insurance Group,Independent Agency,Platinum,1669899.0,1175511.0,84,2.3657,0.1358,-1832257.0,51
+772,Summit Bend Risk Advisors,Independent Agency,Silver,809137.0,593800.0,7,1.731,0.1145,-526679.0,182
+1382,Trident View Risk Advisors,Independent Agency,Gold,1027177.0,834225.0,55,1.6885,0.1243,-702092.0,131
+590,Westfield Canyon Benefits & Risk,Regional Brokerage,Gold,880400.0,698057.0,56,1.6483,0.1274,-564776.0,158
+902,Valley Glen Risk Advisors,Independent Agency,Platinum,2872115.0,2478113.0,111,1.5263,0.1305,-1678949.0,19
+897,Lantern Vista Risk Advisors,Affinity / Association,Silver,1508581.0,1252277.0,61,1.4487,0.1128,-732107.0,67
+340,Gateway Plains Benefits & Risk,Independent Agency,Gold,1173422.0,989542.0,41,1.3995,0.1364,-555300.0,108
+53,Elm Run Insurance Brokers,National Brokerage,Gold,893656.0,727068.0,39,1.3768,0.1371,-396543.0,153
+1920,Horizon Lake Benefits & Risk,National Brokerage,Gold,1089060.0,861015.0,59,1.3765,0.1526,-490335.0,119
+1214,Northgate Works Insurance Group,Independent Agency,Gold,817999.0,690429.0,33,1.3539,0.1317,-352096.0,178
+750,Timber Vista Benefits & Risk,National Brokerage,Gold,1532726.0,1066187.0,59,1.3419,0.129,-562321.0,64
+1388,Dover Hill Insurance Brokers,Independent Agency,Platinum,2747065.0,1880817.0,129,1.3262,0.1337,-980972.0,22
+868,Union Isle Insurance Brokers,Wholesale / MGA,Gold,918391.0,848253.0,41,1.3164,0.1471,-403452.0,149
+427,Foxglove Point Risk Advisors,Independent Agency,Platinum,1930634.0,1624855.0,156,1.3146,0.1322,-766251.0,42
+142,Ridgeway Landing Risk Advisors,Independent Agency,Silver,807796.0,661087.0,33,1.2878,0.1214,-288321.0,183
+549,Vanguard Brook Insurance Group,Independent Agency,Platinum,2994705.0,2370155.0,74,1.2877,0.1291,-1068632.0,17
+12,Alder Stone Risk Advisors,Independent Agency,Gold,880873.0,750493.0,34,1.2822,0.13,-326268.0,157
+251,Upland Landing Insurance Agency,Regional Brokerage,Platinum,2178253.0,1682001.0,92,1.2665,0.1337,-739536.0,33
+1827,Valley Vista Risk Advisors,Independent Agency,Silver,869852.0,707384.0,29,1.2053,0.1064,-237828.0,161
+1640,Delta Forge Benefits & Risk,Independent Agency,Silver,830171.0,816342.0,35,1.1687,0.1062,-225888.0,177

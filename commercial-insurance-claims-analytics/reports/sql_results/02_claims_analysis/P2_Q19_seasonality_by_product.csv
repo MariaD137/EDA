@@ -1,0 +1,61 @@
+product_name,month,claims,seasonality_index
+Business Owners Policy (BOP),1,79,0.7
+Business Owners Policy (BOP),2,92,0.815
+Business Owners Policy (BOP),3,87,0.77
+Business Owners Policy (BOP),4,84,0.744
+Business Owners Policy (BOP),5,132,1.169
+Business Owners Policy (BOP),6,96,0.85
+Business Owners Policy (BOP),7,89,0.788
+Business Owners Policy (BOP),8,145,1.284
+Business Owners Policy (BOP),9,172,1.523
+Business Owners Policy (BOP),10,112,0.992
+Business Owners Policy (BOP),11,108,0.956
+Business Owners Policy (BOP),12,159,1.408
+Commercial Auto,1,511,0.865
+Commercial Auto,2,475,0.804
+Commercial Auto,3,520,0.88
+Commercial Auto,4,515,0.872
+Commercial Auto,5,586,0.992
+Commercial Auto,6,579,0.98
+Commercial Auto,7,624,1.056
+Commercial Auto,8,620,1.049
+Commercial Auto,9,613,1.037
+Commercial Auto,10,708,1.198
+Commercial Auto,11,655,1.108
+Commercial Auto,12,685,1.159
+Commercial Property,1,165,0.745
+Commercial Property,2,178,0.804
+Commercial Property,3,196,0.886
+Commercial Property,4,179,0.809
+Commercial Property,5,268,1.211
+Commercial Property,6,194,0.877
+Commercial Property,7,190,0.858
+Commercial Property,8,255,1.152
+Commercial Property,9,295,1.333
+Commercial Property,10,204,0.922
+Commercial Property,11,229,1.035
+Commercial Property,12,303,1.369
+General Liability,1,182,0.831
+General Liability,2,183,0.835
+General Liability,3,205,0.936
+General Liability,4,208,0.949
+General Liability,5,219,1.0
+General Liability,6,207,0.945
+General Liability,7,232,1.059
+General Liability,8,220,1.004
+General Liability,9,211,0.963
+General Liability,10,255,1.164
+General Liability,11,251,1.146
+General Liability,12,256,1.169
+Workers' Compensation,1,426,0.859
+Workers' Compensation,2,427,0.861
+Workers' Compensation,3,438,0.883
+Workers' Compensation,4,434,0.875
+Workers' Compensation,5,497,1.002
+Workers' Compensation,6,488,0.984
+Workers' Compensation,7,479,0.966
+Workers' Compensation,8,505,1.018
+Workers' Compensation,9,523,1.054
+Workers' Compensation,10,557,1.123
+Workers' Compensation,11,599,1.208
+Workers' Compensation,12,579,1.167

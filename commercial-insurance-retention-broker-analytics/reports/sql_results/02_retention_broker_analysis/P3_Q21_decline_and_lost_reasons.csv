@@ -1,0 +1,10 @@
+quote_status,reason,quotes,share_within_status
+Declined by Underwriting,Hazard Class Outside Appetite,4629,0.3512
+Declined by Underwriting,Loss History,3935,0.2986
+Declined by Underwriting,Insufficient Information,1922,0.1458
+Declined by Underwriting,Fleet / Operations Risk,1591,0.1207
+Declined by Underwriting,Catastrophe Exposure Limit,1103,0.0837
+Quoted - Not Bound,Lost on Price,52384,0.5196
+Quoted - Not Bound,Lost to Competitor Coverage,20112,0.1995
+Quoted - Not Bound,Insured Withdrew,18226,0.1808
+Quoted - Not Bound,No Response,10093,0.1001

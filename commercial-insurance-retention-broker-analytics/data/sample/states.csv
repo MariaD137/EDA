@@ -1,0 +1,21 @@
+state_code,state_name,region,cat_zone
+CA,California,West,High
+TX,Texas,South,High
+FL,Florida,South,High
+NY,New York,Northeast,Moderate
+IL,Illinois,Midwest,Moderate
+PA,Pennsylvania,Northeast,Low
+OH,Ohio,Midwest,Low
+GA,Georgia,South,Moderate
+NC,North Carolina,South,Moderate
+NJ,New Jersey,Northeast,Moderate
+MI,Michigan,Midwest,Low
+VA,Virginia,South,Low
+WA,Washington,West,Moderate
+AZ,Arizona,West,Low
+MA,Massachusetts,Northeast,Moderate
+TN,Tennessee,South,Moderate
+IN,Indiana,Midwest,Low
+MO,Missouri,Midwest,Moderate
+CO,Colorado,West,Moderate
+MN,Minnesota,Midwest,Low

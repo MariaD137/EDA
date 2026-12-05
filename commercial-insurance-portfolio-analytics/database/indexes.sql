@@ -1,0 +1,27 @@
+-- Indexes for frequently joined / filtered columns (portable SQLite + PostgreSQL)
+CREATE INDEX ix_policies_customer   ON policies(customer_id);
+CREATE INDEX ix_policies_product    ON policies(product_id);
+CREATE INDEX ix_policies_broker     ON policies(broker_id);
+CREATE INDEX ix_policies_state      ON policies(state_code);
+CREATE INDEX ix_policies_effective  ON policies(effective_date);
+CREATE INDEX ix_policies_prior      ON policies(prior_policy_id);
+CREATE INDEX ix_prem_policy         ON premium_transactions(policy_id);
+CREATE INDEX ix_prem_date           ON premium_transactions(transaction_date);
+CREATE INDEX ix_comm_policy         ON commissions(policy_id);
+CREATE INDEX ix_comm_broker         ON commissions(broker_id);
+CREATE INDEX ix_quotes_broker       ON quotes(broker_id);
+CREATE INDEX ix_quotes_product      ON quotes(product_id);
+CREATE INDEX ix_quotes_date         ON quotes(quote_date);
+CREATE INDEX ix_claims_policy       ON claims(policy_id);
+CREATE INDEX ix_claims_loss_date    ON claims(loss_date);
+CREATE INDEX ix_claims_status       ON claims(claim_status);
+CREATE INDEX ix_ctx_claim           ON claims_transactions(claim_id);
+CREATE INDEX ix_ctx_date            ON claims_transactions(transaction_date);
+CREATE INDEX ix_snap_claim          ON claim_reserve_snapshots(claim_id);
+CREATE INDEX ix_snap_date           ON claim_reserve_snapshots(snapshot_date);
+CREATE INDEX ix_loc_policy          ON locations_exposures(policy_id);
+CREATE INDEX ix_exp_month           ON expenses(expense_month, product_id, state_code);
+CREATE INDEX ix_epm_month           ON earned_premium_monthly(earned_month);
+CREATE INDEX ix_customers_industry  ON customers(industry_id);
+CREATE INDEX ix_customers_state     ON customers(state_code);
+CREATE INDEX ix_renewals_renewed    ON renewals(renewed_policy_id);

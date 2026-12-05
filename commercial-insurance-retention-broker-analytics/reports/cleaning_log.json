@@ -1,0 +1,7 @@
+{
+  "customers.state_code standardised (trim + upper-case)": 160,
+  "customers.employee_count imputed with industry median (flagged)": 240,
+  "customers.annual_revenue imputed = employees x industry median revenue/employee (flagged)": 480,
+  "brokers.broker_name trimmed": 30,
+  "claims.cause_of_loss blank -> 'Unknown'": 87
+}

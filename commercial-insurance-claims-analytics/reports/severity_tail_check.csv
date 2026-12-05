@@ -1,0 +1,6 @@
+product,empirical_p99,lognormal_implied_p99,ratio,hill_tail_index_100k
+Business Owners Policy (BOP),74904,477453,0.16,1.35
+Commercial Auto,206723,733363,0.28,1.58
+Commercial Property,212585,1589365,0.13,1.61
+General Liability,241979,376390,0.64,1.39
+Workers' Compensation,195215,363207,0.54,1.59

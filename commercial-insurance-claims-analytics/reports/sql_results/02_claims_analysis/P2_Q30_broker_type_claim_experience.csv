@@ -1,0 +1,6 @@
+broker_type,claims,frequency,avg_severity,loss_cost_per_policy_year
+Independent Agency,11600,0.4291,16414.0,7043.0
+Affinity / Association,1289,0.459,15259.0,7004.0
+Regional Brokerage,2195,0.4129,16475.0,6803.0
+Wholesale / MGA,2556,0.4344,14509.0,6302.0
+National Brokerage,2043,0.418,14856.0,6210.0

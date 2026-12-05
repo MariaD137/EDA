@@ -1,0 +1,5 @@
+segment,customers,avg_lifetime_premium,tenure_years,claims_per_term,products_held,active_share,premium_share,label
+0,20097,6998.256,1.3821,0.126,1.0011,0.6907,0.1274,"Low-value, new, single-line, low-claim"
+1,6918,43614.1016,3.2988,0.3104,2.0882,0.8488,0.2732,"High-value, long-tenure, multi-line, low-claim"
+2,3909,85335.8375,1.6892,1.8649,1.046,0.5075,0.3021,"High-value, established, single-line, claim-heavy"
+3,9076,36175.7723,3.6328,0.2589,1.0,0.8018,0.2973,"High-value, long-tenure, single-line, low-claim"

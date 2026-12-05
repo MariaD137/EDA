@@ -1,0 +1,7 @@
+{
+  "seed": 20260131,
+  "targets": {
+    "customers": 40000, "policies": 100000, "premium_transactions": 100000, "claims": 35000,
+    "claims_transactions": 70000, "locations_exposures": 60000, "brokers": 2000, "renewals": 75000
+  }
+}

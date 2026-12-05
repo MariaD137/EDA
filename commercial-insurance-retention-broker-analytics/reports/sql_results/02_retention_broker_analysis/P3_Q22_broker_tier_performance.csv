@@ -1,0 +1,5 @@
+appointment_tier,brokers,gwp,gwp_per_broker,loss_ratio,commission_rate
+Silver,600,203738665.0,339564.0,0.6552,0.1212
+Gold,160,171502921.0,1071893.0,0.5936,0.1315
+Platinum,40,126964282.0,3174107.0,0.7122,0.134
+Bronze,1098,102727344.0,93559.0,0.6483,0.1134

@@ -1,0 +1,6 @@
+product_name,loss_ratio,expense_ratio,permissible_loss_ratio,indicated_rate_change
+Commercial Auto,0.7428,0.3963,0.5737,0.2946
+General Liability,0.5954,0.4095,0.5605,0.0622
+Commercial Property,0.5795,0.3888,0.5812,-0.0029
+Business Owners Policy (BOP),0.5144,0.4511,0.5189,-0.0088
+Workers' Compensation,0.633,0.3082,0.6618,-0.0435

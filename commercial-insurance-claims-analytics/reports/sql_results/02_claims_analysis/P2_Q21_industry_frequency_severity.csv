@@ -1,0 +1,19 @@
+industry_name,claims,frequency,avg_severity,loss_cost_per_policy_year
+Transportation & Warehousing,2790,0.9727,16679.0,16225.0
+Construction,4233,0.8415,18793.0,15814.0
+Mining & Extraction,494,0.8333,17688.0,14739.0
+"Agriculture, Forestry & Fishing",846,0.7338,16761.0,12299.0
+Manufacturing,2011,0.5353,16298.0,8724.0
+Wholesale Trade,1274,0.4737,16652.0,7889.0
+Administrative & Waste Services,1166,0.555,13019.0,7226.0
+Utilities,286,0.4555,13250.0,6035.0
+Accommodation & Food Services,1157,0.2948,16215.0,4780.0
+Educational Services,288,0.2102,20245.0,4255.0
+Retail Trade,1402,0.2961,14164.0,4194.0
+"Arts, Entertainment & Recreation",420,0.322,10841.0,3490.0
+Other Services,747,0.2619,13108.0,3433.0
+Real Estate & Rental,654,0.2167,15091.0,3270.0
+Health Care & Social Assistance,934,0.2661,12133.0,3229.0
+"Professional, Scientific & Technical Services",585,0.1627,13131.0,2137.0
+Information,230,0.1719,8621.0,1482.0
+Finance & Insurance,166,0.1136,12325.0,1400.0

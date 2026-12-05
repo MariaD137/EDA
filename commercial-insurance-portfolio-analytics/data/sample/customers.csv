@@ -1,0 +1,401 @@
+customer_id,customer_name,industry_id,state_code,employee_count,annual_revenue,years_in_business,legal_entity_type,customer_since,size_band,revenue_imputed_flag,employee_imputed_flag
+100,Pioneer Bridge Properties Holdings,9,NJ,23,6435000,15,Corporation,2021-05-14,Small,1,0
+200,Kingsley Ash Solutions Holdings,11,CO,25,2230000,11,Corporation,2023-03-08,Small,0,0
+300,Apex Forge Academy Co.,14,IN,6,401000,25,Corporation,2022-09-21,Micro,0,0
+400,Orchard Brook Care Services LLC,7,CA,17,1435000,7,Limited Liability Company,2022-01-14,Small,0,0
+500,Crestview Trail Academy & Sons,14,GA,8,898000,3,Sole Proprietorship,2022-01-04,Micro,0,0
+600,Orchard Wood Consulting Group,8,FL,7,1042000,16,Partnership,2022-08-26,Micro,0,0
+700,Union Field Solutions Enterprises,11,OH,24,1753000,19,Corporation,2022-09-14,Small,0,0
+800,Harbor Hollow Builders Holdings,1,NJ,3,646000,10,Corporation,2023-10-18,Micro,0,0
+900,Timber Landing Hospitality Inc.,6,IL,5,452000,13,Corporation,2023-04-13,Micro,0,0
+1000,Anchor Shore Builders Group,1,TX,19,5181000,6,Partnership,2024-07-16,Small,0,0
+1100,Foxglove Creek Builders LLC,1,CO,35,7380000,21,Limited Liability Company,2022-07-20,Small,0,0
+1200,Union Works Builders Inc.,1,IN,9,2692000,14,Corporation,2021-06-11,Micro,0,0
+1300,Sterling Bay Builders Partners,1,FL,45,11136000,2,Corporation,2023-06-12,Small,0,0
+1400,Gateway Trail Solutions Inc.,11,IL,18,1904000,6,Corporation,2023-03-19,Small,0,0
+1500,Maple Trail Properties & Sons,9,TX,20,7047000,16,Sole Proprietorship,2024-10-05,Small,0,0
+1600,Iron Canyon Consulting Inc.,8,PA,42,9068000,5,Corporation,2024-08-17,Small,0,0
+1700,Oakridge Stone Financial Group,13,IL,20,6956000,7,Partnership,2022-03-23,Small,0,0
+1800,Quarry Gate Hospitality Inc.,6,TN,14,1116000,8,Corporation,2024-10-28,Small,0,0
+1900,Birch Meadow Financial Enterprises,13,FL,35,15529000,6,Corporation,2023-05-27,Small,0,0
+2000,Granite Canyon Resources Group,17,MA,2,695000,4,Partnership,2024-02-07,Micro,0,0
+2100,Meridian Haven Properties Group,9,CA,7,1484000,18,Partnership,2024-02-20,Micro,0,0
+2200,Upland Dale Services Holdings,10,TN,24,2239000,22,Corporation,2022-06-10,Small,0,0
+2300,Birch Crossing Retail Enterprises,4,VA,77,20651000,10,Corporation,2023-09-16,Medium,0,0
+2400,Beacon Ridge Consulting Enterprises,8,TN,6,1424000,18,Corporation,2024-10-22,Micro,0,0
+2500,Ironwood Haven Retail Inc.,4,GA,3,432000,7,Corporation,2020-09-15,Micro,0,0
+2600,Meridian Landing Academy Holdings,14,IN,5,1050000,2,Corporation,2020-08-10,Micro,0,0
+2700,Lakeview Forge Care Services Inc.,7,NJ,14,1325000,10,Corporation,2021-04-08,Small,0,0
+2800,Evergreen Forge Distributors Group,3,OH,11,7919000,3,Partnership,2023-05-11,Small,0,0
+2900,Cedar Peak Distributors Enterprises,3,VA,8,4261000,10,Corporation,2020-05-25,Micro,0,0
+3000,Lakeview Brook Properties Inc.,9,IL,15,2983000,15,Corporation,2022-11-19,Small,0,0
+3100,Mosaic Isle Financial Inc.,13,CA,6,2016000,9,Corporation,2021-06-03,Micro,0,0
+3200,Dover Bridge Builders & Sons,1,NY,3,696000,5,Sole Proprietorship,2024-10-06,Micro,1,0
+3300,Alder Stone Hospitality & Sons,6,TX,30,2143000,6,Sole Proprietorship,2019-07-15,Small,0,0
+3400,Keystone Haven Consulting Holdings,8,AZ,31,6891000,3,Corporation,2022-10-09,Small,0,0
+3500,Larkspur Brook Retail Co.,4,OH,41,12021000,2,Corporation,2021-03-19,Small,0,0
+3600,Jasper Shore Hospitality Co.,6,MN,4,425000,17,Corporation,2019-10-25,Micro,0,0
+3700,Union Landing Consulting Co.,8,FL,21,4355000,11,Corporation,2023-01-07,Small,0,0
+3800,Quarry Plains Care Services Enterprises,7,PA,5,501000,21,Corporation,2023-07-18,Micro,0,0
+3900,Redwood Field Properties Inc.,9,CA,7,1725000,15,Corporation,2020-10-17,Micro,0,0
+4000,Vanguard Lake Retail Holdings,4,CO,70,14625000,7,Corporation,2023-06-19,Medium,0,0
+4100,Quarry Peak Solutions Inc.,11,TX,10,1112000,17,Corporation,2023-06-28,Small,0,0
+4200,Dover Cove Care Services & Sons,7,CA,3,273000,31,Sole Proprietorship,2023-10-27,Micro,0,0
+4300,Harbor Springs Academy Partners,14,FL,29,3315000,9,Corporation,2024-09-24,Small,0,0
+4400,Hollis Isle Hospitality Group,6,MI,17,2092000,5,Partnership,2024-10-05,Small,0,0
+4500,Harbor Lake Consulting Co.,8,PA,9,1374000,10,Corporation,2024-10-24,Micro,0,0
+4600,Redwood Mesa Builders Partners,1,CA,15,3691000,25,Corporation,2023-12-08,Small,0,0
+4700,Keystone Brook Consulting Group,8,CA,82,12544000,9,Partnership,2023-03-04,Medium,0,0
+4800,Mosaic Creek Builders Co.,1,CA,5,1318000,18,Corporation,2019-05-10,Micro,0,0
+4900,Alder Isle Manufacturing Group,2,NY,7,1751000,7,Partnership,2024-04-06,Micro,0,0
+5000,Dover Bridge Care Services Co.,7,NJ,129,9592000,6,Corporation,2024-10-04,Medium,0,0
+5100,Oakridge Canyon Hospitality Holdings,6,PA,4,298000,8,Corporation,2024-06-01,Micro,0,0
+5200,Anchor Hill Builders LLC,1,IN,105,19084000,3,Limited Liability Company,2019-12-02,Medium,0,0
+5300,Kingsley Shore Farms Holdings,12,NJ,4,916000,9,Corporation,2023-03-03,Micro,0,0
+5400,Oakridge Trail Builders Inc.,1,IN,57,8116000,19,Corporation,2020-04-14,Medium,0,0
+5500,Dover Park Care Services Enterprises,7,MO,7,1354000,26,Corporation,2024-10-22,Micro,0,0
+5600,Delta Bend Retail Group,4,TX,25,5385000,1,Partnership,2021-02-15,Small,0,0
+5700,Upland Mesa Properties Co.,9,GA,14,3877000,12,Corporation,2023-04-05,Small,0,0
+5800,Northgate Point Solutions LLC,11,NY,31,2632000,4,Limited Liability Company,2023-08-21,Small,0,0
+5900,Northgate Bridge Manufacturing Enterprises,2,VA,4,1641000,4,Corporation,2023-05-23,Micro,0,0
+6000,Nova Gate Retail Enterprises,4,NY,71,16311000,9,Corporation,2020-04-04,Medium,0,0
+6100,Valley Hollow Care Services Holdings,7,FL,21,2463000,13,Corporation,2021-09-11,Small,0,0
+6200,Gateway Hill Entertainment & Sons,15,TX,13,1414000,4,Sole Proprietorship,2022-06-23,Small,0,0
+6300,Elm Dale Properties Enterprises,9,GA,48,15044000,5,Corporation,2024-05-24,Small,0,0
+6400,Northgate Canyon Hospitality Holdings,6,CA,13,1961000,14,Corporation,2021-07-12,Small,0,0
+6500,Sterling Park Entertainment Co.,15,TX,33,2964000,13,Corporation,2024-01-18,Small,0,0
+6600,Anchor Bend Entertainment LLC,15,CA,18,1603000,6,Limited Liability Company,2023-07-08,Small,0,0
+6700,Harbor Ash Retail Partners,4,TN,3,722000,14,Corporation,2022-05-23,Micro,0,0
+6800,Iron Ridge Retail Inc.,4,CA,34,5541000,10,Corporation,2020-06-25,Small,0,0
+6900,Redwood Brook Distributors Inc.,3,NY,8,6833000,13,Corporation,2022-06-27,Micro,0,0
+7000,Zenith Works Academy LLC,14,NJ,1,104000,10,Limited Liability Company,2024-08-20,Micro,0,0
+7100,Alder Haven Builders Co.,1,TX,6,1097000,2,Corporation,2023-08-25,Micro,0,0
+7200,Beacon Works Manufacturing Holdings,2,FL,6,3811000,32,Corporation,2022-05-07,Micro,0,0
+7300,Sterling Ash Builders LLC,1,FL,15,4962000,25,Limited Liability Company,2019-11-11,Small,0,0
+7400,Foxglove Glen Hospitality Enterprises,6,NY,10,879000,14,Corporation,2021-01-15,Small,0,0
+7500,Hollis Bend Retail Holdings,4,OH,53,13239000,7,Corporation,2024-01-21,Medium,0,0
+7600,Frontier Shore Properties Partners,9,NJ,6,1679000,11,Corporation,2023-05-22,Micro,0,0
+7700,Driftwood Point Utility Group,16,NY,10,10320000,7,Partnership,2021-07-18,Small,0,0
+7800,Kestrel Bend Retail Co.,4,CA,33,8746000,22,Corporation,2022-07-18,Small,0,0
+7900,Nova Stone Care Services LLC,7,FL,10,739000,6,Limited Liability Company,2022-05-14,Small,0,0
+8000,Iron Works Utility Group,16,NJ,42,34710000,16,Partnership,2022-06-27,Small,0,0
+8100,Meridian Stone Hospitality LLC,6,CA,19,1345000,11,Limited Liability Company,2024-10-11,Small,0,0
+8200,Gateway Hill Financial & Sons,13,CA,22,8042000,7,Sole Proprietorship,2023-11-01,Small,0,0
+8300,Horizon Isle Logistics & Sons,5,MA,69,11548000,29,Sole Proprietorship,2023-11-05,Medium,0,0
+8400,Birch Creek Systems Holdings,18,MO,11,3312000,5,Corporation,2019-08-22,Small,1,0
+8500,Elm Station Properties LLC,9,TN,7,2519000,17,Limited Liability Company,2024-10-18,Micro,0,0
+8600,Iron Ash Builders Inc.,1,GA,8,1991000,2,Corporation,2022-07-04,Micro,0,0
+8700,Foxglove Ash Solutions Partners,11,NC,17,1307000,18,Corporation,2019-06-26,Small,0,0
+8800,Glenwood Harbor Retail Inc.,4,TX,51,7572000,14,Corporation,2019-04-28,Medium,0,0
+8900,Apex Springs Systems Holdings,18,NC,14,4062000,7,Corporation,2022-12-09,Small,0,1
+9000,Granite Meadow Solutions Group,11,TN,9,565000,7,Partnership,2020-05-04,Micro,0,0
+9100,Ivory Field Manufacturing & Sons,2,VA,1,447000,8,Sole Proprietorship,2020-05-25,Micro,0,0
+9200,Mosaic Hollow Consulting LLC,8,MI,117,15147000,7,Limited Liability Company,2024-10-25,Medium,0,0
+9300,Hollis Point Builders Holdings,1,CO,13,3553000,27,Corporation,2021-09-22,Small,0,0
+9400,Apex Works Care Services Enterprises,7,AZ,12,2357000,6,Corporation,2023-10-02,Small,0,0
+9500,Birch Cove Manufacturing Enterprises,2,NJ,24,8655000,16,Corporation,2024-03-13,Small,0,0
+9600,Northgate Vista Systems Co.,18,GA,9,2205000,10,Corporation,2021-08-23,Micro,0,0
+9700,Dover Crossing Builders Inc.,1,CA,69,17122000,5,Corporation,2021-07-02,Medium,0,0
+9800,Trident Mesa Hospitality Holdings,6,MI,7,948000,17,Corporation,2022-07-14,Micro,0,0
+9900,Timber Bend Entertainment LLC,15,NC,9,1003000,8,Limited Liability Company,2024-10-12,Micro,0,0
+10000,Horizon Field Builders Holdings,1,AZ,5,1160000,11,Corporation,2024-01-05,Micro,1,0
+10100,Hollis Mill Builders Group,1,FL,5,1306000,3,Partnership,2024-09-10,Micro,0,0
+10200,Jasper Haven Financial Partners,13,NY,11,3243000,15,Corporation,2020-01-06,Small,0,0
+10300,Falcon Bend Distributors & Sons,3,GA,14,12474000,21,Sole Proprietorship,2019-10-27,Small,0,0
+10400,Beacon Peak Retail Holdings,4,MO,1,232000,17,Corporation,2021-05-06,Micro,0,0
+10500,Northgate Brook Consulting Group,8,VA,4,822000,13,Partnership,2024-10-10,Micro,0,0
+10600,Harbor Gate Manufacturing LLC,2,WA,12,4192000,10,Limited Liability Company,2023-05-02,Small,0,0
+10700,Orchard Lake Manufacturing LLC,2,WA,11,4171000,7,Limited Liability Company,2020-09-15,Small,0,0
+10800,Ivory Bay Properties & Sons,9,CA,7,1816000,7,Sole Proprietorship,2023-02-07,Micro,0,0
+10900,Trident View Consulting Partners,8,MI,45,9320000,6,Corporation,2023-08-05,Small,0,0
+11000,Ironwood Hill Consulting LLC,8,VA,10,1497000,25,Limited Liability Company,2024-10-01,Small,0,0
+11100,Frontier Canyon Care Services Co.,7,NC,21,2425000,6,Corporation,2019-05-23,Small,0,0
+11200,Driftwood Isle Care Services Holdings,7,MO,12,1575000,12,Corporation,2024-03-01,Small,0,0
+11300,Pioneer Grove Consulting Holdings,8,TX,6,1177000,6,Corporation,2020-01-04,Micro,0,0
+11400,Pioneer Cove Care Services & Sons,7,NJ,32,4350000,20,Sole Proprietorship,2022-09-06,Small,0,0
+11500,Pinecrest Haven Solutions & Sons,11,MN,14,1694000,4,Sole Proprietorship,2024-10-08,Small,0,0
+11600,Frontier Stone Hospitality Holdings,6,GA,19,2600000,19,Corporation,2023-03-16,Small,0,0
+11700,Falcon Point Retail Enterprises,4,NY,15,4815000,3,Corporation,2023-02-26,Small,0,0
+11800,Bluebird Hill Hospitality LLC,6,CA,10,629000,4,Limited Liability Company,2023-11-20,Small,0,0
+11900,Sterling Bridge Builders Co.,1,FL,31,5714000,16,Corporation,2022-04-09,Small,0,0
+12000,Trident Run Solutions Holdings,11,NJ,11,1169000,3,Corporation,2023-04-24,Small,0,0
+12100,Trident View Manufacturing Partners,2,NJ,55,16515000,11,Corporation,2023-09-24,Medium,0,0
+12200,Jasper Hollow Logistics LLC,5,NJ,2,349000,17,Limited Liability Company,2021-04-09,Micro,0,0
+12300,Gateway Springs Retail Holdings,4,NC,8,1967000,6,Corporation,2022-09-26,Micro,0,0
+12400,Delta Peak Consulting & Sons,8,PA,8,1151000,13,Sole Proprietorship,2021-12-28,Micro,0,0
+12500,Yarrow Mesa Financial Co.,13,FL,15,5724000,3,Corporation,2024-10-16,Small,0,0
+12600,Oakridge Hollow Logistics Co.,5,IL,33,7217000,4,Corporation,2023-01-26,Small,0,0
+12700,Evergreen Hollow Academy Enterprises,14,NJ,10,734000,15,Corporation,2023-09-06,Small,0,0
+12800,Birch Station Builders Holdings,1,OH,150,34491000,7,Corporation,2022-08-11,Medium,0,0
+12900,Ridgeway Forge Academy LLC,14,FL,2,162000,19,Limited Liability Company,2021-08-05,Micro,0,0
+13000,Jasper Harbor Logistics Partners,5,IN,10,2302000,14,Corporation,2020-02-09,Small,0,0
+13100,Westfield Meadow Consulting Enterprises,8,TX,5,917000,21,Corporation,2023-06-13,Micro,0,0
+13200,Beacon Wood Properties Partners,9,FL,12,3837000,6,Corporation,2024-05-05,Small,0,0
+13300,Crestview Hollow Utility Inc.,16,CA,31,25774000,2,Corporation,2023-05-05,Small,0,0
+13400,Eastbrook Crossing Services Partners,10,OH,17,2280000,6,Corporation,2019-10-04,Small,0,0
+13500,Frontier Hollow Manufacturing & Sons,2,NJ,5,1369000,7,Sole Proprietorship,2023-09-11,Micro,0,0
+13600,Evergreen Works Retail Holdings,4,FL,10,2017000,14,Corporation,2023-12-05,Small,0,0
+13700,Birch Field Hospitality Group,6,WA,9,998000,16,Partnership,2019-03-01,Micro,0,0
+13800,Iron Gate Manufacturing Inc.,2,FL,9,3267000,25,Corporation,2022-06-05,Micro,0,0
+13900,Horizon Park Consulting Enterprises,8,WA,30,5923000,7,Corporation,2023-03-05,Small,0,0
+14000,Northgate Canyon Consulting Holdings,8,TX,7,1325000,9,Corporation,2019-05-11,Micro,0,0
+14100,Dover Forge Financial Group,13,TX,16,9286000,4,Partnership,2022-12-27,Small,0,0
+14200,Beacon Isle Distributors Holdings,3,FL,7,4131000,4,Corporation,2023-08-10,Micro,0,0
+14300,Westfield Park Consulting Co.,8,CA,44,6954000,12,Corporation,2024-07-09,Small,0,0
+14400,Nova Station Farms LLC,12,GA,36,5010000,1,Limited Liability Company,2019-06-04,Small,0,0
+14500,Evergreen View Financial Holdings,13,MI,6,2459000,16,Corporation,2021-02-24,Micro,0,0
+14600,Iron Mill Hospitality Inc.,6,MA,9,627000,24,Corporation,2024-04-12,Micro,0,0
+14700,Cobalt View Manufacturing Group,2,WA,19,7053000,23,Partnership,2020-05-19,Small,0,0
+14800,Orchard Bay Logistics & Sons,5,NY,9,1656000,6,Sole Proprietorship,2021-05-13,Micro,0,0
+14900,Gateway Dale Manufacturing LLC,2,GA,2,501000,14,Limited Liability Company,2023-06-14,Micro,0,0
+15000,Harbor Shore Services & Sons,10,CA,13,1329000,2,Sole Proprietorship,2020-12-24,Small,0,0
+15100,Timber Mill Consulting Partners,8,TX,13,1291000,6,Corporation,2021-03-09,Small,0,0
+15200,Zenith Mill Entertainment LLC,15,NJ,15,1455000,26,Limited Liability Company,2020-02-20,Small,0,0
+15300,Glenwood Meadow Solutions Co.,11,CO,6,440000,7,Corporation,2022-10-27,Micro,0,0
+15400,Lantern Brook Retail LLC,4,MI,13,1942000,11,Limited Liability Company,2020-08-19,Small,0,0
+15500,Ridgeway Run Retail Co.,4,IL,7,1874000,14,Corporation,2024-10-15,Micro,0,0
+15600,Granite Wood Solutions Enterprises,11,NY,4,350000,4,Corporation,2020-07-11,Micro,0,0
+15700,Horizon Point Distributors Inc.,3,TX,15,8980000,7,Corporation,2024-07-13,Small,0,0
+15800,Kestrel Canyon Retail Enterprises,4,GA,18,3290000,21,Corporation,2022-08-14,Small,0,0
+15900,Cedar Canyon Manufacturing Partners,2,WA,6,2180000,12,Corporation,2023-07-05,Micro,0,0
+16000,Cedar Trail Builders Enterprises,1,TX,3,747000,12,Corporation,2024-07-03,Micro,0,0
+16100,Driftwood Brook Care Services Enterprises,7,CA,131,20634000,34,Corporation,2021-10-16,Medium,0,0
+16200,Cedar Lake Solutions Partners,11,OH,21,1268000,8,Corporation,2023-12-23,Small,0,0
+16300,Valley Stone Financial Partners,13,MA,13,5324000,4,Corporation,2022-08-25,Small,0,0
+16400,Kingsley Grove Properties Inc.,9,FL,22,5458000,13,Corporation,2020-09-14,Small,0,0
+16500,Ivory Landing Retail & Sons,4,NJ,3,615000,10,Sole Proprietorship,2022-07-23,Micro,0,0
+16600,Keystone Landing Distributors Enterprises,3,NJ,5,4330000,3,Corporation,2024-06-28,Micro,0,0
+16700,Zenith Ash Manufacturing Partners,2,FL,15,5894000,5,Corporation,2023-06-25,Small,0,0
+16800,Quarry Dale Consulting Inc.,8,NJ,12,1458000,18,Corporation,2024-07-07,Small,0,0
+16900,Birch Hill Systems & Sons,18,NY,26,5613000,4,Sole Proprietorship,2023-06-09,Small,0,0
+17000,Cedar Mill Hospitality Holdings,6,MN,77,10557000,16,Corporation,2020-05-09,Medium,0,0
+17100,Trident Isle Solutions Enterprises,11,FL,4,377000,6,Corporation,2022-10-11,Micro,0,0
+17200,Union Meadow Manufacturing Group,2,FL,13,3549000,12,Partnership,2019-07-06,Small,0,0
+17300,Lakeview Plains Builders & Sons,1,OH,12,2016000,9,Sole Proprietorship,2023-07-03,Small,0,0
+17400,Westfield Run Properties Inc.,9,MA,20,7732000,12,Corporation,2021-04-23,Small,0,0
+17500,Alder Peak Builders LLC,1,NJ,4,956000,6,Limited Liability Company,2021-12-16,Micro,0,0
+17600,Larkspur Run Solutions & Sons,11,NJ,12,1241000,11,Sole Proprietorship,2022-06-23,Small,0,0
+17700,Driftwood View Consulting Holdings,8,VA,13,2540000,9,Corporation,2023-01-07,Small,0,0
+17800,Cobalt View Distributors Group,3,AZ,16,13669000,18,Partnership,2023-12-08,Small,0,0
+17900,Union Vista Logistics Group,5,MI,27,5090000,3,Partnership,2022-03-06,Small,0,0
+18000,Pioneer View Manufacturing Holdings,2,NY,8,3730000,31,Corporation,2023-09-06,Micro,0,0
+18100,Kingsley Glen Properties LLC,9,IL,6,1478000,29,Limited Liability Company,2024-10-04,Micro,0,0
+18200,Redwood Ash Manufacturing Holdings,2,AZ,1,350000,6,Corporation,2024-09-19,Micro,0,0
+18300,Cedar Grove Manufacturing LLC,2,CO,39,13665000,11,Limited Liability Company,2022-09-22,Small,0,0
+18400,Timber Trail Builders Partners,1,NC,8,3017000,2,Corporation,2021-09-11,Micro,0,0
+18500,Orchard Mill Properties Holdings,9,TX,6,1974000,4,Corporation,2023-02-13,Micro,0,0
+18600,Redwood Vista Consulting Partners,8,FL,11,2068000,19,Corporation,2023-07-28,Small,0,0
+18700,Cobalt Lake Builders LLC,1,OH,3,601000,12,Limited Liability Company,2024-02-22,Micro,0,0
+18800,Frontier Springs Logistics Partners,5,MA,11,1673000,14,Corporation,2020-05-26,Small,0,0
+18900,Summit Gate Builders Inc.,1,CO,58,20235000,6,Corporation,2020-07-08,Medium,0,0
+19000,Oakridge Station Consulting Group,8,MA,16,2414000,14,Partnership,2024-10-10,Small,0,0
+19100,Cedar Trail Solutions Holdings,11,PA,15,875000,4,Corporation,2024-09-10,Small,0,0
+19200,Oakridge Mill Retail Co.,4,MI,6,1191000,13,Corporation,2023-10-10,Micro,0,0
+19300,Larkspur Vista Hospitality Group,6,PA,16,1320000,11,Partnership,2022-10-03,Small,0,0
+19400,Pinecrest Bend Systems Inc.,18,IL,12,4642000,29,Corporation,2023-03-07,Small,0,0
+19500,Granite Creek Builders Group,1,WA,20,2636000,1,Partnership,2024-05-19,Small,0,0
+19600,Elm Trail Care Services Holdings,7,MI,33,3060000,9,Corporation,2022-11-05,Small,0,0
+19700,Oakridge Harbor Resources Partners,17,NY,7,3448000,2,Corporation,2021-11-09,Micro,0,0
+19800,Upland Isle Properties Partners,9,OH,14,141000,6,Corporation,2023-11-22,Small,0,1
+19900,Upland Ridge Logistics Partners,5,TN,23,2852000,13,Corporation,2023-08-22,Small,0,0
+20000,Keystone Hill Retail Inc.,4,AZ,17,4493000,12,Corporation,2023-09-11,Small,0,0
+20100,Beacon Springs Builders Enterprises,1,AZ,13,2984000,7,Corporation,2019-11-23,Small,0,0
+20200,Larkspur Gate Builders LLC,1,MI,14,5196000,3,Limited Liability Company,2022-12-03,Small,0,0
+20300,Elm Peak Properties Inc.,9,FL,11,2657000,4,Corporation,2022-09-23,Small,0,0
+20400,Falcon Ridge Properties Enterprises,9,CA,19,5385000,5,Corporation,2023-08-24,Small,0,0
+20500,Horizon Ridge Care Services Co.,7,NY,1,130000,11,Corporation,2019-06-15,Micro,0,0
+20600,Bluebird Peak Services Inc.,10,TX,1,154000,14,Corporation,2024-01-13,Micro,0,0
+20700,Summit Bend Entertainment Inc.,15,IL,7,550000,10,Corporation,2022-05-24,Micro,0,0
+20800,Union Lake Manufacturing Inc.,2,IL,152,40963000,31,Corporation,2021-01-22,Medium,0,0
+20900,Lakeview Shore Consulting Group,8,VA,4,616000,6,Partnership,2024-06-12,Micro,0,0
+21000,Gateway Isle Solutions Holdings,11,NJ,5,352000,18,Corporation,2021-08-19,Micro,0,0
+21100,Dover Springs Manufacturing Enterprises,2,CA,21,4695000,5,Corporation,2021-09-16,Small,0,0
+21200,Maple Crossing Resources Inc.,17,IN,19,10571000,6,Corporation,2024-04-03,Small,0,0
+21300,Zenith Bay Care Services Partners,7,VA,1,106000,7,Corporation,2020-03-06,Micro,0,0
+21400,Cedar Ash Care Services Inc.,7,AZ,10,921000,5,Corporation,2023-03-12,Small,0,0
+21500,Ivory Hill Builders Holdings,1,IL,168,43970000,4,Corporation,2021-04-25,Medium,0,0
+21600,Oakridge Plains Farms Holdings,12,MN,9,2592000,6,Corporation,2023-12-22,Micro,0,0
+21700,Northgate Creek Hospitality Group,6,MI,13,1385000,9,Partnership,2022-11-16,Small,0,0
+21800,Hollis Point Consulting LLC,8,MO,5,1320000,1,Limited Liability Company,2024-10-25,Micro,0,0
+21900,Cedar Dale Hospitality LLC,6,NJ,80,5524000,28,Limited Liability Company,2022-12-13,Medium,0,0
+22000,Dover Bay Manufacturing LLC,2,FL,7,2494000,15,Limited Liability Company,2024-10-12,Micro,0,0
+22100,Sterling Brook Builders Group,1,VA,129,23148000,5,Partnership,2024-03-10,Medium,0,0
+22200,Apex Landing Services & Sons,10,GA,2,291000,4,Sole Proprietorship,2023-09-19,Micro,0,0
+22300,Mosaic Canyon Academy Holdings,14,TN,25,2223000,7,Corporation,2024-01-11,Small,0,0
+22400,Lantern Wood Retail Co.,4,AZ,6,1314000,12,Corporation,2021-04-10,Micro,0,0
+22500,Orchard Mesa Academy Partners,14,MA,28,2874000,2,Corporation,2022-03-13,Small,0,0
+22600,Gateway Mesa Financial Group,13,NY,79,21470000,12,Partnership,2019-06-28,Medium,0,0
+22700,Frontier Forge Hospitality LLC,6,NJ,21,2270000,34,Limited Liability Company,2024-02-27,Small,0,0
+22800,Foxglove Creek Consulting Holdings,8,NJ,13,1906000,4,Corporation,2023-09-24,Small,0,0
+22900,Quail Trail Logistics LLC,5,WA,60,15197000,19,Limited Liability Company,2020-06-07,Medium,0,0
+23000,Summit View Retail Inc.,4,TX,14,2020000,3,Corporation,2023-12-13,Small,0,0
+23100,Union Vista Manufacturing Enterprises,2,CA,7,2551000,12,Corporation,2022-11-02,Micro,0,0
+23200,Kingsley Ridge Consulting Holdings,8,NY,28,5193000,17,Corporation,2019-03-19,Small,0,0
+23300,Alder Isle Resources & Sons,17,MI,26,12710000,16,Sole Proprietorship,2024-05-18,Small,0,0
+23400,Elm Crossing Farms Group,12,NY,26,5310000,6,Partnership,2022-10-20,Small,0,0
+23500,Juniper Mill Farms Enterprises,12,MI,3,346000,17,Corporation,2023-03-06,Micro,0,0
+23600,Yarrow Park Manufacturing & Sons,2,OH,9,3760000,5,Sole Proprietorship,2023-03-05,Micro,0,0
+23700,Pinecrest Plains Academy Inc.,14,NC,30,2823000,22,Corporation,2019-07-17,Small,0,0
+23800,Falcon Springs Care Services & Sons,7,FL,39,3891000,19,Sole Proprietorship,2021-02-09,Small,0,0
+23900,Anchor Ash Properties Inc.,9,TX,5,1390000,2,Corporation,2023-04-27,Micro,0,0
+24000,Crestview Stone Manufacturing Group,2,NY,6,2394000,3,Partnership,2023-01-05,Micro,0,0
+24100,Lakeview Forge Distributors Group,3,FL,13,9563000,16,Partnership,2024-09-16,Small,0,0
+24200,Quarry Dale Manufacturing LLC,2,NC,3,940000,10,Limited Liability Company,2022-06-10,Micro,0,0
+24300,Ironwood Canyon Financial Group,13,IL,7,2419000,8,Partnership,2019-09-13,Micro,0,0
+24400,Bluebird Isle Academy Holdings,14,CA,98,11006000,21,Corporation,2024-06-01,Medium,0,0
+24500,Iron Hollow Properties Enterprises,9,CO,19,5408000,8,Corporation,2024-02-02,Small,0,0
+24600,Redwood Works Consulting Partners,8,NC,4,647000,9,Corporation,2023-09-20,Micro,0,0
+24700,Timber Stone Consulting Inc.,8,PA,19,3335000,2,Corporation,2022-01-06,Small,0,0
+24800,Zenith Point Consulting Enterprises,8,WA,5,1466000,21,Corporation,2021-05-26,Micro,0,0
+24900,Lantern Run Care Services Group,7,IN,20,3002000,7,Partnership,2020-01-04,Small,0,0
+25000,Cedar Springs Properties Holdings,9,MI,1,230000,4,Corporation,2019-06-20,Micro,0,0
+25100,Ridgeway Field Retail Inc.,4,TX,30,5142000,6,Corporation,2024-10-28,Small,0,0
+25200,Redwood Lake Logistics Enterprises,5,TX,3,800000,8,Corporation,2023-01-16,Micro,0,0
+25300,Harbor Bay Logistics Holdings,5,OH,12,2541000,5,Corporation,2020-04-10,Small,0,0
+25400,Ivory Mesa Properties Enterprises,9,OH,18,5298000,9,Corporation,2023-01-16,Small,0,0
+25500,Granite Stone Manufacturing Partners,2,IN,5,1370000,11,Corporation,2024-07-07,Micro,0,0
+25600,Willow Stone Properties LLC,9,TX,33,12418000,2,Limited Liability Company,2024-10-08,Small,0,0
+25700,Meridian Dale Services Co.,10,FL,9,1151000,4,Corporation,2022-03-08,Micro,0,0
+25800,Ridgeway Ridge Academy & Sons,14,CA,108,8812000,5,Sole Proprietorship,2024-09-05,Medium,0,0
+25900,Beacon Crossing Builders Partners,1,IN,3,805000,4,Corporation,2021-06-02,Micro,0,0
+26000,Iron Vista Properties Enterprises,9,OH,14,2745000,3,Corporation,2022-01-24,Small,0,0
+26100,Kingsley Brook Solutions Holdings,11,TX,6,761000,5,Corporation,2022-07-05,Micro,0,0
+26200,Granite View Manufacturing LLC,2,CA,14,5317000,10,Limited Liability Company,2023-02-13,Small,0,0
+26300,Pioneer Mesa Hospitality Enterprises,6,CA,11,1069000,5,Corporation,2023-04-27,Small,0,0
+26400,Trident Hill Hospitality Partners,6,MO,6,640000,12,Corporation,2020-11-06,Micro,0,0
+26500,Pinecrest Field Academy LLC,14,CO,2,183000,12,Limited Liability Company,2024-06-20,Micro,0,0
+26600,Oakridge Bridge Services LLC,10,GA,18,1542000,7,Limited Liability Company,2020-01-12,Small,0,0
+26700,Jasper Mill Care Services Enterprises,7,CA,9,823000,24,Corporation,2024-10-25,Micro,0,0
+26800,Beacon Bend Builders & Sons,1,VA,8,1587000,8,Sole Proprietorship,2022-05-24,Micro,0,0
+26900,Hollis Bay Distributors Enterprises,3,TX,49,30483000,13,Corporation,2024-05-01,Small,0,0
+27000,Keystone Canyon Hospitality Partners,6,MA,6,490000,4,Corporation,2023-11-17,Micro,0,0
+27100,Ivory Plains Properties Co.,9,FL,48,12387000,4,Corporation,2022-01-28,Small,0,0
+27200,Trident Park Solutions Group,11,WA,40,2742000,18,Partnership,2023-03-25,Small,0,0
+27300,Oakridge Bend Logistics Holdings,5,PA,21,3628000,4,Corporation,2021-01-03,Small,0,0
+27400,Vanguard Mill Care Services Holdings,7,CA,2,233000,19,Corporation,2022-01-20,Micro,0,0
+27500,Driftwood Hollow Manufacturing Partners,2,NJ,227,74961000,7,Corporation,2020-12-24,Medium,0,0
+27600,Anchor Harbor Properties Group,9,FL,26,5682000,5,Partnership,2024-08-05,Small,0,0
+27700,Pinecrest Station Farms Enterprises,12,CA,4,542000,8,Corporation,2023-12-24,Micro,0,0
+27800,Nova Gate Retail Co.,4,NY,1,158000,20,Corporation,2023-05-08,Micro,0,0
+27900,Dover Canyon Builders & Sons,1,NY,33,9232000,7,Sole Proprietorship,2021-04-05,Small,0,0
+28000,Summit Point Academy Partners,14,NY,118,10603000,6,Corporation,2023-11-10,Medium,0,0
+28100,Maple View Solutions Inc.,11,CA,14,876000,5,Corporation,2024-07-20,Small,0,0
+28200,Elm Shore Distributors Enterprises,3,CA,2,1289000,6,Corporation,2022-04-06,Micro,0,0
+28300,Willow Hollow Builders & Sons,1,NJ,6,1618000,5,Sole Proprietorship,2022-09-27,Micro,0,0
+28400,Vanguard Creek Systems Holdings,18,VA,2,552000,10,Corporation,2024-03-27,Micro,0,0
+28500,Pioneer Dale Farms LLC,12,MI,24,4937000,10,Limited Liability Company,2022-04-20,Small,0,0
+28600,Gateway Works Entertainment Enterprises,15,IL,117,6317000,9,Corporation,2023-06-11,Medium,0,0
+28700,Eastbrook Bay Manufacturing Group,2,TX,10,3947000,5,Partnership,2024-03-02,Small,0,0
+28800,Lantern Haven Hospitality Partners,6,VA,15,1430000,11,Corporation,2020-08-03,Small,0,0
+28900,Driftwood Gate Care Services Holdings,7,FL,4,564000,12,Corporation,2022-04-24,Micro,0,0
+29000,Valley Harbor Retail Holdings,4,MA,183,28190000,2,Corporation,2024-07-27,Medium,0,0
+29100,Kingsley Mesa Retail Group,4,TX,9,1107000,9,Partnership,2023-08-25,Micro,0,0
+29200,Granite Gate Logistics Group,5,IN,12,1814000,21,Partnership,2020-04-19,Small,0,0
+29300,Granite Peak Builders Partners,1,IL,2,380000,9,Corporation,2020-01-04,Micro,0,0
+29400,Upland Stone Services Co.,10,NC,73,9270000,4,Corporation,2024-05-01,Medium,0,0
+29500,Ridgeway Ash Solutions Group,11,MA,13,1160000,6,Partnership,2023-10-27,Small,0,0
+29600,Granite Glen Care Services Inc.,7,CA,20,2812000,5,Corporation,2024-02-19,Small,0,0
+29700,Crestview Hill Care Services Inc.,7,GA,11,1033000,10,Corporation,2024-08-26,Small,0,0
+29800,Ridgeway Haven Farms Enterprises,12,AZ,3,469000,11,Corporation,2022-02-27,Micro,0,0
+29900,Pioneer Stone Builders Co.,1,MN,7,2051000,4,Corporation,2023-06-15,Micro,0,0
+30000,Harbor Springs Retail Holdings,4,PA,25,4570000,16,Corporation,2022-02-03,Small,0,0
+30100,Apex Haven Logistics LLC,5,GA,21,3766000,10,Limited Liability Company,2020-02-23,Small,0,0
+30200,Northgate Isle Manufacturing Enterprises,2,IL,60,14049000,7,Corporation,2024-06-15,Medium,0,0
+30300,Harbor Glen Logistics Enterprises,5,VA,8,1387000,29,Corporation,2019-07-15,Micro,0,0
+30400,Falcon Hill Care Services Holdings,7,TN,9,1261000,3,Corporation,2024-10-27,Micro,0,0
+30500,Jasper Canyon Builders & Sons,1,CA,18,4508000,3,Sole Proprietorship,2022-03-10,Small,0,0
+30600,Foxglove Bend Academy LLC,14,VA,14,1659000,19,Limited Liability Company,2024-09-25,Small,0,0
+30700,Redwood Shore Properties Co.,9,NY,10,2106000,11,Corporation,2023-07-19,Small,0,0
+30800,Northgate Plains Financial LLC,13,NY,8,4604000,7,Limited Liability Company,2020-04-06,Micro,0,0
+30900,Nova Mesa Builders Enterprises,1,NJ,13,3031000,12,Corporation,2019-10-12,Small,0,0
+31000,Glenwood Trail Academy Holdings,14,CA,2,170000,14,Corporation,2023-02-17,Micro,1,0
+31100,Eastbrook Stone Hospitality LLC,6,NY,29,2679000,23,Limited Liability Company,2021-04-11,Small,0,0
+31200,Summit Works Builders & Sons,1,NY,199,39758000,17,Sole Proprietorship,2024-06-09,Medium,0,0
+31300,Anchor Cove Services Co.,10,CA,24,2153000,14,Corporation,2024-10-20,Small,0,0
+31400,Crestview Canyon Builders & Sons,1,TX,6,1438000,7,Sole Proprietorship,2023-11-25,Micro,0,0
+31500,Ironwood Grove Consulting Inc.,8,PA,24,4712000,20,Corporation,2020-09-17,Small,0,0
+31600,Delta Meadow Retail Enterprises,4,VA,20,2976000,3,Corporation,2024-01-17,Small,0,0
+31700,Sterling Bridge Solutions Inc.,11,MA,5,532000,6,Corporation,2024-09-24,Micro,0,0
+31800,Harbor Lake Hospitality LLC,6,OH,18,1331000,22,Limited Liability Company,2022-07-08,Small,0,0
+31900,Nova Hill Builders Enterprises,1,IN,35,8159000,0,Corporation,2024-03-11,Small,0,0
+32000,Jasper Dale Manufacturing Enterprises,2,NJ,10,3763000,5,Corporation,2024-05-18,Small,0,0
+32100,Lakeview Park Retail Co.,4,NJ,37,5737000,0,Corporation,2023-11-05,Small,0,0
+32200,Westfield Cove Consulting Group,8,OH,17,3469000,24,Partnership,2023-02-23,Small,0,0
+32300,Hollis Mill Hospitality Co.,6,CA,29,2599000,17,Corporation,2019-11-28,Small,0,0
+32400,Westfield View Financial Inc.,13,AZ,16,9956000,8,Corporation,2023-12-22,Small,0,0
+32500,Union Creek Hospitality Group,6,TX,14,1356000,5,Partnership,2021-09-02,Small,0,0
+32600,Horizon Trail Care Services Enterprises,7,OH,1,140000,7,Corporation,2023-12-02,Micro,0,0
+32700,Gateway Creek Solutions LLC,11,NY,4,367000,8,Limited Liability Company,2024-10-28,Micro,0,0
+32800,Foxglove Cove Systems Inc.,18,OH,3,1021000,14,Corporation,2023-10-09,Micro,0,0
+32900,Kingsley Landing Consulting Holdings,8,CA,9,1529000,6,Corporation,2024-01-18,Micro,0,0
+33000,Jasper Brook Properties Group,9,TN,20,6042000,9,Partnership,2020-03-17,Small,0,0
+33100,Ridgeway Station Logistics Inc.,5,PA,4,493000,3,Corporation,2022-06-16,Micro,0,0
+33200,Pinecrest Run Builders LLC,1,NY,43,11488000,6,Limited Liability Company,2023-07-16,Small,0,0
+33300,Union Springs Properties LLC,9,MA,15,2710000,12,Limited Liability Company,2019-07-19,Small,0,0
+33400,Birch Mesa Care Services Enterprises,7,AZ,4,262000,8,Corporation,2021-04-11,Micro,0,0
+33500,Sterling Glen Consulting Inc.,8,MN,17,3216000,9,Corporation,2021-01-02,Small,0,0
+33600,Nova Ridge Academy Holdings,14,WA,33,4801000,6,Corporation,2024-09-13,Small,0,0
+33700,Juniper Bridge Logistics Co.,5,FL,21,3394000,8,Corporation,2023-10-03,Small,0,0
+33800,Willow Run Consulting Partners,8,NJ,13,2477000,22,Corporation,2021-08-15,Small,0,0
+33900,Frontier Creek Logistics Co.,5,NY,9,1713000,12,Corporation,2024-10-11,Micro,0,0
+34000,Cobalt Bridge Retail Holdings,4,NC,104,17964000,8,Corporation,2024-04-22,Medium,0,0
+34100,Driftwood Grove Solutions Co.,11,TX,7,782000,3,Corporation,2022-10-03,Micro,0,0
+34200,Kestrel Ridge Distributors LLC,3,FL,23,13735000,19,Limited Liability Company,2024-09-26,Small,0,0
+34300,Valley Mesa Hospitality Partners,6,OH,7,537000,2,Corporation,2021-01-10,Micro,0,0
+34400,Pinecrest Bridge Retail & Sons,4,CA,4,1356000,12,Sole Proprietorship,2021-05-13,Micro,0,0
+34500,Trident Mesa Care Services LLC,7,IL,4,646000,9,Limited Liability Company,2021-11-16,Micro,0,0
+34600,Delta Bend Systems Inc.,18,PA,73,18455000,17,Corporation,2024-05-05,Medium,0,0
+34700,Redwood Meadow Financial Group,13,WA,4,1245000,7,Partnership,2021-02-14,Micro,0,0
+34800,Summit Harbor Care Services LLC,7,PA,11,1665000,12,Limited Liability Company,2022-06-07,Small,0,0
+34900,Maple Bridge Manufacturing LLC,2,FL,3,1400000,9,Limited Liability Company,2024-09-25,Micro,0,0
+35000,Delta Peak Manufacturing Partners,2,WA,13,5966000,1,Corporation,2020-04-04,Small,0,0
+35100,Nova Brook Distributors & Sons,3,CO,7,5025000,18,Sole Proprietorship,2020-01-27,Micro,0,0
+35200,Bluebird Ash Care Services Enterprises,7,IL,23,4612000,7,Corporation,2023-05-04,Small,0,0
+35300,Granite Cove Hospitality Holdings,6,MN,6,404000,5,Corporation,2021-05-15,Micro,0,0
+35400,Falcon Ridge Distributors Inc.,3,AZ,34,25824000,13,Corporation,2024-08-16,Small,0,0
+35500,Anchor Isle Properties & Sons,9,NY,13,3124000,18,Sole Proprietorship,2023-03-12,Small,0,0
+35600,Meridian Hollow Services Holdings,10,IL,45,7632000,5,Corporation,2020-08-23,Small,0,0
+35700,Maple Hollow Builders & Sons,1,NJ,8,3277000,8,Sole Proprietorship,2024-02-26,Micro,0,0
+35800,Cobalt Field Distributors & Sons,3,NC,25,22771000,27,Sole Proprietorship,2024-03-16,Small,0,0
+35900,Orchard Grove Builders Enterprises,1,TX,11,2553000,5,Corporation,2020-03-15,Small,1,0
+36000,Timber Bend Systems & Sons,18,MA,35,10539000,4,Sole Proprietorship,2024-01-10,Small,1,0
+36100,Willow Hill Properties Holdings,9,TX,5,1152000,7,Corporation,2022-12-05,Micro,0,0
+36200,Pinecrest Canyon Financial LLC,13,GA,10,3878000,7,Limited Liability Company,2021-08-06,Small,0,0
+36300,Alder Canyon Retail Inc.,4,NY,12,2106000,6,Corporation,2023-03-07,Small,0,0
+36400,Falcon Bay Retail Enterprises,4,NC,4,656000,9,Corporation,2022-03-17,Micro,0,0
+36500,Nova View Distributors Enterprises,3,MN,13,9907000,14,Corporation,2024-07-09,Small,0,0
+36600,Driftwood Park Care Services & Sons,7,TX,20,2522000,10,Sole Proprietorship,2024-09-02,Small,0,0
+36700,Cobalt Shore Properties Enterprises,9,VA,10,2919000,9,Corporation,2024-04-10,Small,0,0
+36800,Oakridge Cove Consulting Enterprises,8,CA,2,237000,10,Corporation,2023-10-01,Micro,0,0
+36900,Eastbrook Crossing Solutions Inc.,11,CA,21,1954000,22,Corporation,2023-04-25,Small,0,0
+37000,Summit Mesa Hospitality Co.,6,TN,267,20941000,21,Corporation,2023-01-24,Large,0,0
+37100,Orchard Dale Hospitality Partners,6,PA,7,555000,1,Corporation,2022-09-25,Micro,0,0
+37200,Orchard Meadow Manufacturing Partners,2,GA,400,116286000,9,Corporation,2021-07-01,Large,0,0
+37300,Kingsley Point Systems Co.,18,MO,5,1846000,4,Corporation,2023-05-07,Micro,0,0
+37400,Union Mesa Care Services Enterprises,7,TX,239,21935000,17,Corporation,2023-05-11,Medium,0,0
+37500,Anchor Bend Logistics & Sons,5,GA,13,1933000,15,Sole Proprietorship,2022-02-07,Small,0,0
+37600,Dover Wood Builders & Sons,1,CA,11,1976000,12,Sole Proprietorship,2022-06-02,Small,0,0
+37700,Elm Shore Builders Holdings,1,GA,16,5832000,10,Corporation,2024-04-15,Small,0,0
+37800,Horizon Hollow Retail Inc.,4,GA,1,241000,11,Corporation,2022-01-09,Micro,0,0
+37900,Willow Field Logistics Inc.,5,FL,18,2840000,18,Corporation,2024-10-11,Small,0,0
+38000,Kingsley Peak Consulting Partners,8,AZ,31,3703000,13,Corporation,2023-12-12,Small,0,0
+38100,Anchor Wood Care Services & Sons,7,NJ,6,502000,8,Sole Proprietorship,2021-02-22,Micro,0,0
+38200,Vanguard Ridge Distributors Group,3,PA,17,12791000,5,Partnership,2022-07-03,Small,0,0
+38300,Glenwood Lake Hospitality Holdings,6,NJ,161,13215000,1,Corporation,2023-02-12,Medium,0,0
+38400,Summit Meadow Hospitality Holdings,6,TX,82,7213000,31,Corporation,2024-10-20,Medium,0,0
+38500,Falcon Vista Consulting Holdings,8,CA,21,5887000,11,Corporation,2022-09-24,Small,0,0
+38600,Alder Station Systems Partners,18,IL,40,9456000,8,Corporation,2019-04-09,Small,0,0
+38700,Lakeview Run Retail Group,4,NC,16,3440000,6,Partnership,2023-01-04,Small,0,0
+38800,Vanguard Ridge Properties Co.,9,CA,12,3809000,11,Corporation,2023-08-07,Small,0,0
+38900,Horizon Forge Manufacturing Co.,2,MI,26,5109000,11,Corporation,2019-03-06,Small,0,0
+39000,Maple Works Builders Group,1,IL,4,1109000,5,Partnership,2023-11-22,Micro,0,0
+39100,Kingsley Hill Retail Holdings,4,CA,5,1097000,17,Corporation,2022-02-19,Micro,0,0
+39200,Union Landing Retail Partners,4,FL,13,2699000,3,Corporation,2019-08-11,Small,0,0
+39300,Willow Mill Consulting Holdings,8,MI,10,2062000,13,Corporation,2024-05-05,Small,0,0
+39400,Ivory Hollow Logistics LLC,5,NJ,8,1264000,3,Limited Liability Company,2024-04-02,Micro,0,0
+39500,Yarrow Glen Retail Inc.,4,TX,41,10058000,14,Corporation,2022-04-16,Small,0,0
+39600,Nova Station Care Services Partners,7,WA,5,658000,9,Corporation,2023-03-02,Micro,0,0
+39700,Redwood Point Logistics Co.,5,FL,32,5841000,11,Corporation,2020-05-07,Small,0,0
+39800,Vanguard Canyon Care Services Partners,7,FL,3,377000,8,Corporation,2022-02-20,Micro,0,0
+39900,Redwood Landing Academy Enterprises,14,WA,19,1144000,16,Corporation,2020-04-14,Small,0,0
+40000,Foxglove Isle Solutions Holdings,11,GA,7,619000,4,Corporation,2024-09-21,Micro,0,0

@@ -1,0 +1,97 @@
+// Commercial Insurance Customer Retention & Broker Performance Analytics - DAX measures (fictional synthetic data). Paste into a blank measures table named _Measures.
+
+// [Renewal] Decided expiring terms  | format: #,##0
+Eligible Renewals =
+    SUM(fact_renewals[is_eligible])
+
+// [Renewal] Renewed terms  | format: #,##0
+Renewed =
+    SUM(fact_renewals[is_renewed])
+
+// [Renewal] Renewed / eligible  | format: 0.0%
+Renewal Rate =
+    DIVIDE([Renewed], [Eligible Renewals])
+
+// [Renewal] Customer-driven loss  | format: 0.0%
+Insured Declined Rate =
+    DIVIDE(SUM(fact_renewals[is_insured_declined]), [Eligible Renewals])
+
+// [Renewal] Carrier-driven loss  | format: 0.0%
+Carrier Non-Renewal Rate =
+    DIVIDE(SUM(fact_renewals[is_carrier_nonrenewed]), [Eligible Renewals])
+
+// [Renewal] Dollar-weighted retention  | format: 0.0%
+Retained Premium % =
+    DIVIDE(CALCULATE(SUM(fact_renewals[expiring_premium]), fact_renewals[is_renewed] = 1), CALCULATE(SUM(fact_renewals[expiring_premium]), fact_renewals[is_eligible] = 1))
+
+// [Renewal] Premium-weighted  | format: 0.0%
+Avg Renewal Premium Change =
+    DIVIDE(SUMX(FILTER(fact_renewals, NOT ISBLANK(fact_renewals[renewal_premium_change])), fact_renewals[renewal_premium_change] * fact_renewals[expiring_premium]), CALCULATE(SUM(fact_renewals[expiring_premium]), NOT ISBLANK(fact_renewals[renewal_premium_change])))
+
+// [Renewal] Offers with 15%+ increase  | format: 0.0%
+Renewal Rate Large Increase =
+    CALCULATE([Renewal Rate], fact_renewals[renewal_premium_change] >= 0.15)
+
+// [Renewal] Offers with < 5% change  | format: 0.0%
+Renewal Rate Small Change =
+    CALCULATE([Renewal Rate], fact_renewals[renewal_premium_change] < 0.05)
+
+// [Renewal] Prior claim on expiring term  | format: 0.0%
+Renewal Rate with Prior Claim =
+    CALCULATE([Renewal Rate], fact_renewals[prior_claim_count] > 0)
+
+// [Renewal] Outcome unknown at valuation  | format: $#,##0
+Pending Premium =
+    CALCULATE(SUM(fact_renewals[expiring_premium]), fact_renewals[renewal_outcome] = "Pending")
+
+// [Broker] Written premium  | format: $#,##0
+Broker GWP =
+    SUM(fact_broker_year[written_premium])
+
+// [Broker] Earned premium  | format: $#,##0
+Broker Earned Premium =
+    SUM(fact_broker_year[earned_premium])
+
+// [Broker] Incurred / earned  | format: 0.0%
+Broker Loss Ratio =
+    DIVIDE(SUM(fact_broker_year[incurred_loss]), [Broker Earned Premium])
+
+// [Broker] Commission / written  | format: 0.0%
+Broker Commission Rate =
+    DIVIDE(SUM(fact_broker_year[commission_amount]), [Broker GWP])
+
+// [Broker] Premium after loss and commission  | format: $#,##0
+Broker Margin =
+    [Broker Earned Premium] - SUM(fact_broker_year[incurred_loss]) - SUM(fact_broker_year[commission_amount])
+
+// [Broker] Bound / decided quotes  | format: 0.0%
+Quote-to-Bind =
+    DIVIDE(SUM(fact_broker_year[quotes_bound]), SUM(fact_broker_year[quotes_bound]) + SUM(fact_broker_year[quotes_quoted_not_bound]))
+
+// [Broker] UW declines / all quotes  | format: 0.0%
+Decline Rate =
+    DIVIDE(SUM(fact_broker_year[quotes_declined]), SUM(fact_broker_year[quotes]))
+
+// [Broker] Share of GWP  | format: 0.00%
+GWP Share =
+    DIVIDE([Broker GWP], CALCULATE([Broker GWP], ALL(dim_broker)))
+
+// [Broker] Pareto cumulative share  | format: 0.0%
+Cumulative GWP Share =
+    VAR cur = [Broker GWP] RETURN DIVIDE(SUMX(FILTER(ALL(dim_broker), CALCULATE([Broker GWP]) >= cur), CALCULATE([Broker GWP])), CALCULATE([Broker GWP], ALL(dim_broker)))
+
+// [Customer] Customer count  | format: #,##0
+Customers =
+    DISTINCTCOUNT(fact_customers[customer_id])
+
+// [Customer] Total written premium to date  | format: $#,##0
+Lifetime Premium =
+    SUM(fact_customers[lifetime_premium])
+
+// [Customer] Hold an in-force policy  | format: #,##0
+Active Customers =
+    CALCULATE(DISTINCTCOUNT(fact_customers[customer_id]), fact_customers[terms_in_force] > 0)
+
+// [Customer] Active / all  | format: 0.0%
+Active Share =
+    DIVIDE([Active Customers], [Customers])

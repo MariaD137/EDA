@@ -1,0 +1,6 @@
+product_name,closed_claims,mean_days,median_days,p90_days
+General Liability,3165,224.6,177,435
+Workers' Compensation,8536,143.7,102,303
+Commercial Auto,11143,98.9,71,202
+Business Owners Policy (BOP),2188,69.1,51,139
+Commercial Property,4268,64.3,46,130

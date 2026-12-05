@@ -1,0 +1,21 @@
+claim_number,product_name,state_code,industry_name,coverage_part,cause_of_loss,accident_year,claim_status,paid,case_reserve,incurred
+CLM-2024-028120,Commercial Property,TX,Manufacturing,Property Damage,Wind / Hail,2024,Open,0.0,5832467.0,5832467.0
+CLM-2024-026401,Commercial Property,NJ,Manufacturing,Business Income,Fire,2024,Open,0.0,2594235.0,2594235.0
+CLM-2021-005385,Commercial Property,CA,Educational Services,Business Income,Fire,2021,Closed,1913619.0,0.0,1913619.0
+CLM-2024-029704,Business Owners Policy (BOP),FL,"Professional, Scientific & Technical Services",Property,Fire,2024,Open,0.0,1885398.0,1885398.0
+CLM-2024-025043,General Liability,CA,Construction,Bodily Injury,Customer Injury,2024,Open,0.0,1835037.0,1835037.0
+CLM-2022-011913,Commercial Property,MI,Accommodation & Food Services,Property Damage,Equipment Breakdown,2022,Closed,1591696.0,0.0,1591696.0
+CLM-2024-031821,Workers' Compensation,FL,Wholesale Trade,Lost Time,Strain / Overexertion,2024,Open,0.0,1584225.0,1584225.0
+CLM-2024-024524,Workers' Compensation,CA,Manufacturing,Lost Time,Motor Vehicle,2024,Open,0.0,1560360.0,1560360.0
+CLM-2021-006287,Workers' Compensation,CA,Construction,Lost Time,Fall / Slip,2021,Closed,1521240.0,0.0,1521240.0
+CLM-2023-016672,Commercial Property,TX,Wholesale Trade,Property Damage,Hail / Tornado (CAT),2023,Closed,1442246.0,0.0,1442246.0
+CLM-2024-025214,Workers' Compensation,CA,Construction,Lost Time,Struck By / Against,2024,Closed,1375268.0,0.0,1375268.0
+CLM-2022-012302,Commercial Auto,CA,Retail Trade,Liability - Bodily Injury,Intersection / Side-Impact,2022,Closed,1143169.0,0.0,1143169.0
+CLM-2023-022082,General Liability,CA,Construction,Bodily Injury,Other Liability,2023,Open,748023.0,369161.0,1117184.0
+CLM-2021-004534,Workers' Compensation,NJ,Construction,Lost Time,Strain / Overexertion,2021,Reopened,845876.0,215759.0,1061634.0
+CLM-2024-025847,Commercial Auto,IL,Manufacturing,Liability - Bodily Injury,Rear-End Collision,2024,Closed,1030637.0,0.0,1030637.0
+CLM-2023-018357,General Liability,FL,Manufacturing,Bodily Injury,Products Liability,2023,Open,0.0,1022538.0,1022538.0
+CLM-2024-032873,General Liability,VA,Retail Trade,Bodily Injury,Slip / Trip & Fall,2024,Open,0.0,983146.0,983146.0
+CLM-2023-019979,General Liability,WA,Real Estate & Rental,Bodily Injury,Products Liability,2023,Closed,916785.0,0.0,916785.0
+CLM-2020-001188,Commercial Auto,MA,Transportation & Warehousing,Liability - Bodily Injury,Intersection / Side-Impact,2020,Closed,905181.0,0.0,905181.0
+CLM-2022-007308,Workers' Compensation,CA,Retail Trade,Lost Time,Motor Vehicle,2021,Closed,899541.0,0.0,899541.0

@@ -1,0 +1,5 @@
+risk_tier,claims,frequency,avg_severity,loss_cost_per_policy_year
+Preferred,3056,0.2418,14227.0,3440.0
+Standard,7862,0.4064,15278.0,6209.0
+Select,3705,0.4958,15643.0,7755.0
+High Hazard,5060,0.7819,18205.0,14235.0

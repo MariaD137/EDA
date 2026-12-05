@@ -1,0 +1,461 @@
+[
+ {
+  "name": "P2_Q01_claim_frequency_by_product_year",
+  "question": "1. What is claim frequency (claims per earned policy-year) by line and accident year?",
+  "kpi": "Claim Frequency",
+  "action": "Rising frequency with flat severity points to underwriting/mix; compare with exposure growth.",
+  "rows": 30,
+  "columns": [
+   "product_name",
+   "accident_year",
+   "earned_policy_years",
+   "claims",
+   "frequency"
+  ],
+  "seconds": 0.89
+ },
+ {
+  "name": "P2_Q02_severity_mean_median_by_product",
+  "question": "2. What are mean and median incurred severity by line (median via window function)?",
+  "kpi": "Claim Severity",
+  "action": "A mean far above the median signals a heavy tail; manage large losses separately.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "claims",
+   "mean_severity",
+   "median_severity",
+   "mean_to_median",
+   "max_claim"
+  ],
+  "seconds": 0.24
+ },
+ {
+  "name": "P2_Q03_paid_reserve_incurred_by_product",
+  "question": "3. How are incurred dollars split between paid and outstanding case reserves by line?",
+  "kpi": "Paid, Case Reserve, Incurred",
+  "action": "A high reserve share marks long-tail lines whose ultimate cost is more uncertain.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "paid",
+   "case_reserve",
+   "incurred",
+   "reserve_share_of_incurred"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "name": "P2_Q04_status_mix_by_accident_year",
+  "question": "4. What share of claims is open, closed or reopened by accident year?",
+  "kpi": "Open Claim Rate, Reopen Rate",
+  "action": "Open share decays with age; a high share on old years signals slow closure.",
+  "rows": 6,
+  "columns": [
+   "accident_year",
+   "claims",
+   "closed",
+   "open_claims",
+   "reopened",
+   "open_rate"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q05_open_rate_by_product",
+  "question": "5. Which lines have the highest open-claim rate for developed years (AY2019-2022)?",
+  "kpi": "Open Claim Rate",
+  "action": "Persistent openness (GL) drives reserve uncertainty and ULAE cost.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "claims",
+   "open_rate",
+   "case_reserve"
+  ],
+  "seconds": 0.07
+ },
+ {
+  "name": "P2_Q06_report_lag_distribution",
+  "question": "6. How long do claims take to be reported (lag buckets) by line?",
+  "kpi": "Report Lag",
+  "action": "Long lag lines (GL) need IBNR-style provisions and late-report monitoring.",
+  "rows": 25,
+  "columns": [
+   "product_name",
+   "lag_bucket",
+   "claims",
+   "share"
+  ],
+  "seconds": 0.13
+ },
+ {
+  "name": "P2_Q07_days_to_close_by_product",
+  "question": "7. How many days from report to close for closed claims (mean, 90th percentile via window)?",
+  "kpi": "Days to Close",
+  "action": "Slow-closing lines tie up reserves and adjuster capacity.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "closed_claims",
+   "mean_days",
+   "median_days",
+   "p90_days"
+  ],
+  "seconds": 0.14
+ },
+ {
+  "name": "P2_Q08_settlement_by_coverage",
+  "question": "8. How does time-to-close differ by coverage part?",
+  "kpi": "Days to Close",
+  "action": "Bodily-injury and lost-time coverages settle slowest; set reserving and staffing accordingly.",
+  "rows": 12,
+  "columns": [
+   "product_name",
+   "coverage_part",
+   "closed_claims",
+   "mean_days_to_close",
+   "mean_severity"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q09_large_loss_by_product",
+  "question": "9. How much incurred comes from large losses (>= $100,000) by line?",
+  "kpi": "Large Loss Count, Large Loss Share",
+  "action": "Large-loss share above 40% means results hinge on a few claims; consider per-risk limits or reinsurance.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "large_losses",
+   "claims",
+   "large_loss_frequency",
+   "large_incurred",
+   "large_loss_share"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q10_top_20_claims",
+  "question": "10. What are the 20 largest claims?",
+  "kpi": "Largest Losses",
+  "action": "Review each for cause, coverage, and whether it was a cat or a single severe event.",
+  "rows": 20,
+  "columns": [
+   "claim_number",
+   "product_name",
+   "state_code",
+   "industry_name",
+   "coverage_part",
+   "cause_of_loss",
+   "accident_year",
+   "claim_status",
+   "paid",
+   "case_reserve",
+   "incurred"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "name": "P2_Q11_top_causes_by_product",
+  "question": "11. What are the top 3 causes of loss by incurred dollars within each line?",
+  "kpi": "Loss by Cause",
+  "action": "Target loss-control programs at the dominant causes.",
+  "rows": 15,
+  "columns": [
+   "product_name",
+   "rank",
+   "cause_of_loss",
+   "claims",
+   "incurred",
+   "avg_severity",
+   "share_of_line"
+  ],
+  "seconds": 0.14
+ },
+ {
+  "name": "P2_Q12_wc_medical_vs_indemnity",
+  "question": "12. In workers' compensation, what share of paid loss is medical versus indemnity, by accident year?",
+  "kpi": "Medical vs Indemnity Mix",
+  "action": "Medical-heavy growth calls for medical management and provider-network actions.",
+  "rows": 6,
+  "columns": [
+   "accident_year",
+   "medical_paid",
+   "indemnity_paid",
+   "medical_share"
+  ],
+  "seconds": 0.13
+ },
+ {
+  "name": "P2_Q13_wc_lost_time_vs_medical_only",
+  "question": "13. How do lost-time and medical-only WC claims differ in count, severity and total cost?",
+  "kpi": "Frequency / Severity by Coverage Part",
+  "action": "A small lost-time share drives most cost; prioritize return-to-work programs.",
+  "rows": 2,
+  "columns": [
+   "coverage_part",
+   "claims",
+   "claim_share",
+   "avg_severity",
+   "incurred",
+   "incurred_share"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q14_gl_bodily_injury_vs_property_damage",
+  "question": "14. In general liability, how do bodily-injury and property-damage claims compare?",
+  "kpi": "BI vs PD Mix",
+  "action": "BI has higher severity and longer tail; watch BI reserves.",
+  "rows": 3,
+  "columns": [
+   "coverage_part",
+   "claims",
+   "avg_severity",
+   "incurred",
+   "avg_report_lag",
+   "open_rate"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "name": "P2_Q15_auto_liability_vs_physical_damage",
+  "question": "15. In commercial auto, how do liability and physical-damage coverages compare?",
+  "kpi": "Frequency / Severity by Coverage Part",
+  "action": "Liability severity drives the underwriting loss; fleet safety programs target it.",
+  "rows": 3,
+  "columns": [
+   "coverage_part",
+   "claims",
+   "avg_severity",
+   "incurred",
+   "large_loss_frequency"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q16_property_cat_vs_noncat",
+  "question": "16. How do catastrophe and non-catastrophe property claims compare?",
+  "kpi": "Cat Loss",
+  "action": "Cat claims are correlated; price and reinsure them separately from attritional losses.",
+  "rows": 2,
+  "columns": [
+   "claim_type",
+   "claims",
+   "avg_severity",
+   "incurred",
+   "incurred_share"
+  ],
+  "seconds": 0.07
+ },
+ {
+  "name": "P2_Q17_cat_event_summary",
+  "question": "17. Which (fictional) catastrophe events were most costly and how many claims did each generate?",
+  "kpi": "Cat Loss",
+  "action": "Events concentrated in few states highlight geographic accumulation.",
+  "rows": 10,
+  "columns": [
+   "cat_event_code",
+   "event_type",
+   "event_date",
+   "claims",
+   "states",
+   "incurred",
+   "avg_severity"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q18_monthly_claims_rolling",
+  "question": "18. What is the monthly claim count with a trailing 12-month total and month-over-month change?",
+  "kpi": "Claim Count trend",
+  "action": "Separates trend from seasonality; the latest months are incomplete (reporting lag).",
+  "rows": 72,
+  "columns": [
+   "ym",
+   "claims",
+   "incurred",
+   "trailing_12m_claims",
+   "mom_change"
+  ],
+  "seconds": 0.14
+ },
+ {
+  "name": "P2_Q19_seasonality_by_product",
+  "question": "19. Which calendar months have the most claims by line (seasonality index vs average month)?",
+  "kpi": "Seasonality Index",
+  "action": "Staff adjusters and plan catastrophe response around seasonal peaks. Uses AY2021-2023 to reduce growth distortion.",
+  "rows": 60,
+  "columns": [
+   "product_name",
+   "month",
+   "claims",
+   "seasonality_index"
+  ],
+  "seconds": 0.09
+ },
+ {
+  "name": "P2_Q20_state_frequency_severity",
+  "question": "20. How do states compare on claim frequency, severity and rank (AY2021-2023)?",
+  "kpi": "Frequency, Severity by State",
+  "action": "High-severity states may need local legal/medical cost analysis.",
+  "rows": 20,
+  "columns": [
+   "state_code",
+   "claims",
+   "frequency",
+   "avg_severity",
+   "loss_cost_per_policy_year",
+   "loss_cost_rank"
+  ],
+  "seconds": 0.74
+ },
+ {
+  "name": "P2_Q21_industry_frequency_severity",
+  "question": "21. Which industries have the highest loss cost per policy-year (AY2021-2023)?",
+  "kpi": "Frequency x Severity by Industry",
+  "action": "Refer high-loss-cost industries to underwriting for appetite review.",
+  "rows": 18,
+  "columns": [
+   "industry_name",
+   "claims",
+   "frequency",
+   "avg_severity",
+   "loss_cost_per_policy_year"
+  ],
+  "seconds": 0.73
+ },
+ {
+  "name": "P2_Q22_risk_tier_frequency_severity",
+  "question": "22. Do frequency and severity increase with risk tier?",
+  "kpi": "Frequency, Severity by Risk Tier",
+  "action": "Validates (or challenges) tier relativities.",
+  "rows": 4,
+  "columns": [
+   "risk_tier",
+   "claims",
+   "frequency",
+   "avg_severity",
+   "loss_cost_per_policy_year"
+  ],
+  "seconds": 0.72
+ },
+ {
+  "name": "P2_Q23_reopen_analysis",
+  "question": "23. Which lines and coverages reopen most often, and what reserve is added on reopening?",
+  "kpi": "Reopen Rate",
+  "action": "Frequent reopening suggests premature closure or latent injury development.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "closed_or_reopened",
+   "ever_reopened",
+   "reopen_rate",
+   "reopen_reserve_added"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P2_Q24_incurred_development_triangle",
+  "question": "24. How does case-incurred develop by accident year at each year-end evaluation (with link ratios)?",
+  "kpi": "Case-Incurred Development",
+  "action": "Positive link ratios show reserve strengthening after first report; this is case-incurred development only (no IBNR).",
+  "rows": 21,
+  "columns": [
+   "accident_year",
+   "evaluation_year",
+   "claims_reported",
+   "paid",
+   "case_reserve",
+   "incurred",
+   "link_ratio"
+  ],
+  "seconds": 0.17
+ },
+ {
+  "name": "P2_Q25_reserve_movements",
+  "question": "25. How often are reserves raised versus lowered after initial setting, by line?",
+  "kpi": "Reserve Development",
+  "action": "Systematic upward revisions suggest initial reserves are set too low.",
+  "rows": 5,
+  "columns": [
+   "product_name",
+   "increases",
+   "decreases",
+   "total_increase",
+   "total_decrease"
+  ],
+  "seconds": 0.11
+ },
+ {
+  "name": "P2_Q26_open_inventory_aging",
+  "question": "26. How old is the open-claim inventory and how much reserve sits in each age bucket?",
+  "kpi": "Open Inventory Aging",
+  "action": "Old open claims with large reserves deserve file reviews.",
+  "rows": 4,
+  "columns": [
+   "age_bucket",
+   "open_claims",
+   "case_reserve",
+   "avg_reserve"
+  ],
+  "seconds": 0.05
+ },
+ {
+  "name": "P2_Q27_paid_to_incurred_by_age",
+  "question": "27. How much of incurred has been paid by claim age at valuation (all claims)?",
+  "kpi": "Paid-to-Incurred",
+  "action": "Shows the payment pattern used for cash-flow and reserving diagnostics.",
+  "rows": 4,
+  "columns": [
+   "claim_age",
+   "claims",
+   "paid_to_incurred"
+  ],
+  "seconds": 0.12
+ },
+ {
+  "name": "P2_Q28_size_band_loss_cost",
+  "question": "28. How does loss cost differ by customer size band?",
+  "kpi": "Frequency x Severity by Size Band",
+  "action": "Informs minimum-premium and large-account strategy.",
+  "rows": 4,
+  "columns": [
+   "size_band",
+   "claims",
+   "frequency",
+   "avg_severity",
+   "loss_cost_per_policy_year"
+  ],
+  "seconds": 0.74
+ },
+ {
+  "name": "P2_Q29_loss_timing_in_policy_term",
+  "question": "29. When in the policy term do losses occur (quartiles of term elapsed)?",
+  "kpi": "Loss timing",
+  "action": "Early-term skew here is partly an artefact: terms still in force at 2024-12-31 are right-censored (their late-term losses have not happened yet). Do not read it as an inception problem without excluding in-force terms.",
+  "rows": 4,
+  "columns": [
+   "term_quarter",
+   "claims",
+   "share"
+  ],
+  "seconds": 0.13
+ },
+ {
+  "name": "P2_Q30_broker_type_claim_experience",
+  "question": "30. Do claim frequency and severity differ by broker channel?",
+  "kpi": "Frequency x Severity by Broker Type",
+  "action": "Feeds broker-quality conversations (see Project 3 for broker-level analysis).",
+  "rows": 5,
+  "columns": [
+   "broker_type",
+   "claims",
+   "frequency",
+   "avg_severity",
+   "loss_cost_per_policy_year"
+  ],
+  "seconds": 0.74
+ }
+]

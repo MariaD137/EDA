@@ -1,0 +1,26 @@
+product_name,expiry_year,eligible_terms,renewal_rate
+Business Owners Policy (BOP),2020,497,0.8773
+Business Owners Policy (BOP),2021,1061,0.8492
+Business Owners Policy (BOP),2022,1822,0.8578
+Business Owners Policy (BOP),2023,2739,0.8587
+Business Owners Policy (BOP),2024,4076,0.8756
+Commercial Auto,2020,689,0.7562
+Commercial Auto,2021,1382,0.7482
+Commercial Auto,2022,2092,0.7476
+Commercial Auto,2023,3019,0.7029
+Commercial Auto,2024,4195,0.7023
+Commercial Property,2020,831,0.8087
+Commercial Property,2021,1779,0.8072
+Commercial Property,2022,2893,0.7881
+Commercial Property,2023,4332,0.7355
+Commercial Property,2024,5811,0.7673
+General Liability,2020,665,0.8496
+General Liability,2021,1422,0.8361
+General Liability,2022,2338,0.8499
+General Liability,2023,3627,0.8423
+General Liability,2024,5297,0.8507
+Workers' Compensation,2020,688,0.8837
+Workers' Compensation,2021,1547,0.8643
+Workers' Compensation,2022,2488,0.867
+Workers' Compensation,2023,3698,0.8564
+Workers' Compensation,2024,5340,0.8723

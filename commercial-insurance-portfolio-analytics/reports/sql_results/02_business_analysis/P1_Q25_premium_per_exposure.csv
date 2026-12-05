@@ -1,0 +1,31 @@
+product_name,exposure_basis,year,premium_per_exposure_unit
+Business Owners Policy (BOP),Total insured value ($100s),2019,0.3352
+Business Owners Policy (BOP),Total insured value ($100s),2020,0.3477
+Business Owners Policy (BOP),Total insured value ($100s),2021,0.3759
+Business Owners Policy (BOP),Total insured value ($100s),2022,0.4104
+Business Owners Policy (BOP),Total insured value ($100s),2023,0.4511
+Business Owners Policy (BOP),Total insured value ($100s),2024,0.4833
+Commercial Auto,Power units (vehicles),2019,1591.6805
+Commercial Auto,Power units (vehicles),2020,1657.6361
+Commercial Auto,Power units (vehicles),2021,1825.8746
+Commercial Auto,Power units (vehicles),2022,2031.886
+Commercial Auto,Power units (vehicles),2023,2301.9887
+Commercial Auto,Power units (vehicles),2024,2521.4517
+Commercial Property,Total insured value ($100s),2019,0.4123
+Commercial Property,Total insured value ($100s),2020,0.4436
+Commercial Property,Total insured value ($100s),2021,0.4875
+Commercial Property,Total insured value ($100s),2022,0.5578
+Commercial Property,Total insured value ($100s),2023,0.6491
+Commercial Property,Total insured value ($100s),2024,0.7134
+General Liability,"Annual revenue ($1,000s)",2019,0.9398
+General Liability,"Annual revenue ($1,000s)",2020,1.0226
+General Liability,"Annual revenue ($1,000s)",2021,1.0975
+General Liability,"Annual revenue ($1,000s)",2022,1.1761
+General Liability,"Annual revenue ($1,000s)",2023,1.227
+General Liability,"Annual revenue ($1,000s)",2024,1.2817
+Workers' Compensation,Payroll ($100s),2019,0.9438
+Workers' Compensation,Payroll ($100s),2020,0.9414
+Workers' Compensation,Payroll ($100s),2021,0.956
+Workers' Compensation,Payroll ($100s),2022,0.964
+Workers' Compensation,Payroll ($100s),2023,0.9569
+Workers' Compensation,Payroll ($100s),2024,0.971

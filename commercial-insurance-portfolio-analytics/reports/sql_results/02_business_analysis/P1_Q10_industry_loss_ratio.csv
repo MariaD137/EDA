@@ -1,0 +1,19 @@
+industry_name,hazard_group,earned_premium,claims,loss_ratio,vs_portfolio
+"Agriculture, Forestry & Fishing",High,16291617.0,846,0.8704,0.2221
+Accommodation & Food Services,Moderate,22150555.0,1157,0.847,0.1987
+Educational Services,Low,6950961.0,288,0.8388,0.1905
+Construction,High,95066791.0,4233,0.8368,0.1885
+Manufacturing,High,43231195.0,2011,0.7581,0.1099
+Retail Trade,Moderate,27887555.0,1402,0.7121,0.0638
+Administrative & Waste Services,Moderate,22600002.0,1166,0.6717,0.0234
+Other Services,Moderate,15037601.0,747,0.6511,0.0028
+Mining & Extraction,High,13708624.0,494,0.6374,-0.0109
+"Arts, Entertainment & Recreation",Moderate,7292300.0,420,0.6244,-0.0239
+Health Care & Social Assistance,Moderate,20792243.0,934,0.545,-0.1032
+Wholesale Trade,Moderate,39087353.0,1274,0.5428,-0.1055
+Real Estate & Rental,Low,18927157.0,654,0.5214,-0.1268
+Transportation & Warehousing,High,90569209.0,2790,0.5138,-0.1345
+"Professional, Scientific & Technical Services",Low,16611061.0,585,0.4625,-0.1858
+Finance & Insurance,Low,6706120.0,166,0.3051,-0.3432
+Utilities,Moderate,13632478.0,286,0.278,-0.3703
+Information,Low,7303021.0,230,0.2715,-0.3768

@@ -1,0 +1,19 @@
+industry_name,hazard_group,eligible_terms,renewal_rate,carrier_nonrenewal_rate
+Transportation & Warehousing,High,3323,0.759,0.0488
+Mining & Extraction,High,676,0.7633,0.0636
+"Agriculture, Forestry & Fishing",High,1353,0.7635,0.0636
+Construction,High,5827,0.7772,0.0589
+Utilities,Moderate,746,0.7922,0.0442
+Administrative & Waste Services,Moderate,2470,0.7988,0.0457
+Wholesale Trade,Moderate,3152,0.7995,0.0371
+Manufacturing,High,4420,0.8068,0.0432
+Real Estate & Rental,Low,3508,0.813,0.0316
+Retail Trade,Moderate,5471,0.8137,0.0347
+Other Services,Moderate,3336,0.8192,0.0315
+Educational Services,Low,1607,0.8233,0.0274
+"Arts, Entertainment & Recreation",Moderate,1505,0.8239,0.0372
+Accommodation & Food Services,Moderate,4626,0.8271,0.035
+Finance & Insurance,Low,1724,0.8318,0.0267
+Health Care & Social Assistance,Moderate,4142,0.8351,0.0319
+Information,Low,1600,0.8488,0.0294
+"Professional, Scientific & Technical Services",Low,4281,0.8512,0.0243
